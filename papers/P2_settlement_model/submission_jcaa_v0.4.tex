@@ -185,7 +185,7 @@ The 378 usable presences in this study are the covariate-valid subset of that re
 % session 6. F42: the table reference is the PI's own added sentence.
 The analysis uses 378 presence records within 111--115$^\circ$E, compiled from OpenStreetMap, the Indonesian and English Wikipedia, and Wikidata.
 Their composition has to be read with care: an audit found 124 modern monuments, statues or memorials, and 13 records that are misplaced or are not archaeological sites.
-The raw record count therefore cannot be taken at face value as a number of valid sites.
+% 2026-11-16 compaction (PI's rule, session 6): "The raw record count therefore cannot be taken at face value as a number of valid sites." deleted -- repeats the sentence above.
 
 The cleaning is applied in order.
 First, the 85 records whose coordinates were geocoded from a name are removed, because such a point need not mark the actual location of the find.
@@ -201,7 +201,7 @@ Clay and silt stand for preservation or substrate conditions, tested in E009 but
 Neither is included as a training feature.
 Table~\ref{tab:roles} summarises the role assigned to each variable.
 This separation matters because a low suitability score can mean that the location was less suitable, that it was less surveyed, or that the site was not preserved.
-Without the separation of roles, the three explanations would be mixed together.
+% 2026-11-16 compaction (PI's rule, session 6): "Without the separation of roles, the three explanations would be mixed together." deleted -- repeats the sentence above and the Table 2 caption.
 
 \begin{table}[h]
 \centering
@@ -235,13 +235,13 @@ We compare three algorithms, with XGBoost \citep{chen2016} as the primary model.
 XGBoost uses 300 trees, a maximum depth of 4, a learning rate of 0.05 and balanced class weights.
 RandomForest \citep{breiman2001} uses 200 trees, a depth of 6 and balanced class weights.
 MaxEnt is run through the \texttt{elapid}/maxnet implementation \citep{phillips2006, elith2006}, with linear, hinge and product features, regularisation multiplier $\beta = 1.5$ and a cloglog output.
-The range of $0.5$--$4.0$ is tested in Section~\ref{sec:artefact}.
+% 2026-11-16 compaction (PI's rule, session 6): "The range of 0.5--4.0 is tested in Section 3.2." deleted -- the E223 paragraph (Section 2.6) now gives the full beta grid.
 Validation uses five deterministic spatial-block folds at a base block size of $0.45^\circ$ ($\sim$50~km).
 Performance is reported as AUC and the True Skill Statistic (TSS), the latter preferred to kappa because it does not depend on prevalence \citep{allouche2006}.
 The original pipeline targeted a spatial AUC above $0.75$ under block validation.
 Both metrics, however, measure discrimination against the background points supplied \citep{lobo2008, guillera2015}.
 Their values therefore cannot be interpreted without naming the evaluation background.
-This is the issue the paper is about.
+% 2026-11-16 compaction (PI's rule, session 6): "This is the issue the paper is about." deleted -- signposting already done in the Introduction.
 
 \subsection{The experiment progression}
 \label{sec:progression}
@@ -317,14 +317,18 @@ The experiment uses three algorithms and 20 seeds.
 Performance is assessed with AUC, TSS and the continuous Boyce index; Boyce is computed against a fixed uniform availability sample.
 The prediction under test is that, if the evaluation artefact is real, the hybrid design will lead only on the hybrid evaluation background.
 
-\paragraph{E220 -- does the selection criterion have an interior optimum?}
-We vary the share of hard negatives in the background from 0 to 1 and ask whether the AUC-on-own-background criterion ever tells a researcher to stop before the end of that range.
+% PROVENANCE-CHECK (freeze blocker): Indonesian text of 2026-11-13, English agreed 2026-11-16 (FS6); the PI is checking whether it is their own wording or AI-composed (16 Nov). Closes C097 in content; log PI_PROSE_LOG_R3.md, session 6.
+\paragraph{The \texttt{hard\_frac} dial on real data.}
+In the hybrid design, 11 values of \texttt{hard\_frac} (0 to 1 in steps of 0.1) are tested.
+E218b (5 seeds $\times$ 3 algorithms) is the source of the numbers in Sections~\ref{sec:nooptimum}--\ref{sec:diverge} and Figure~\ref{fig:dial}; E220 repeats it (20 seeds $\times$ 3 algorithms) and scores the own background and a common uniform background on the same folds.
 
+% E221 -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
 \paragraph{E221 -- seed stability of the priority map.}
-Across random seeds, how much of the top-decile priority map turns over, and how much does averaging seeds reduce it?
+Ten seeds $\times$ three designs $\times$ three algorithms yield 90 prediction surfaces over the whole study area, trained on all presences.
+Jaccard measures top-decile agreement between ensembles of $k$ seeds and of 10 seeds (50 subsets per $k$); in total, 405 pairwise comparisons are computed.
 
-\paragraph{E222 -- synthetic ground truth.}
-Four synthetic worlds of known intensity surface let us compare \emph{reported} AUC (own-background) against \emph{true} recovery (common-background) where ground truth is not in question.
+% E222 label -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6. Claude's one-line summary deleted 2026-11-16 (F38, the PI's decision).
+\paragraph{E222 -- synthetic worlds A--D.}
 % PI prose 2026-11-12 (session 5; log PI_PROSE_LOG_R3.md, session 5). Facts: E222 README/DESIGN. F35 availability domain; F36 "we"; F37 "regime".
 To compare background designs where the true settlement intensity is known, we simulated four worlds on the real East Java lattice with the same pipeline.
 Each world has 10 realisations with about 300--500 observed presences.
@@ -337,11 +341,14 @@ The random, TGB and hybrid designs are tested at \texttt{hard\_frac} $0.0$, $0.3
 Truth is assessed by AUC against an independent, unbiased sample of presences on a fixed, uniform availability domain.
 Map recovery is assessed by Jaccard on the top decile and Spearman against the true intensity surface.
 
-\paragraph{E223 -- confidence intervals and regularisation.}
-Bootstrap and equivalence CIs bound the ladder gain; a MaxEnt regularisation sweep ($\beta = 0.5$--$4.0$) tests whether the artefact is an overfit of an unregularised model.
+% E223 (F57, F58) -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
+\paragraph{E223 -- intervals and MaxEnt regularisation.}
+Paired 95\% $t$-intervals for the hybrid $-$ random difference in AUC cover the 12 algorithm $\times$ evaluation-background cells of E218 (20 seeds); they are not a formal equivalence test.
+The MaxEnt sensitivity analysis uses $\beta = \{0.5, 1.0, 1.5, 2.5, 4.0\}$ on three designs and 10 seeds, with the common background.
 
-\paragraph{E224 -- testing one explanation of the TGB null (Section~\ref{sec:tgbnull}).}
-We proposed that the TGB null in E222 was structural, tested it, and the test failed; the null is reported as unexplained.
+% E224 (F59, FS2) -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
+\paragraph{E224 -- testing an explanation of the TGB null.}
+One arm adds \texttt{road\_dist} as a feature; the design and the decision rules fixed before the experiment are described in Section~\ref{sec:tgbnull}.
 
 % ============================================================================
 \section{Results}
@@ -439,7 +446,7 @@ In the random and TGB designs, however, part of the gap comes from the differenc
 The synthetic experiment therefore strengthens the evidence that scoring a design on its own background --- the hybrid design above all --- can overstate performance (Figure~\ref{fig:artefact}).
 
 That evidence was then checked by statistical tests and a sensitivity analysis.
-Equivalence confidence intervals reject $+0.092$ in all 12 algorithm$\times$evaluation-background combinations.
+Paired 95\% confidence intervals reject $+0.092$ in all 12 algorithm$\times$evaluation-background combinations.
 A presence-block bootstrap was run for 30 replicates; one was discarded for having fewer than 50 out-of-bag sites, leaving 29.
 The upper confidence bounds are $+0.008$ for MaxEnt, $+0.025$ for XGBoost and $+0.026$ for Random Forest, all well below the $+0.092$ rise.
 The bootstrap is small, but it still rejects the rise: the distance between the bounds and the value under test is wide.
@@ -503,6 +510,9 @@ The section's summary stands: the redesign can deliver a real gain, but its size
 The selection criterion is the AUC computed on a design's own background.
 In the synthetic worlds it rises from $0.7367$ at a hard-negative share of $0.0$ to $0.8904$ at $1.0$.
 On the real data it moves from $0.7208$ to $0.8435$ across the eleven points tested, with one dip of $0.0071$ between $0.0$ and $0.1$ and a continuous rise after it.
+% FS7 (FS8 open: the first sentence repeats the one above) -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
+In E218b, the own-background AUC falls from $0.7208$ to $0.7137$ when \texttt{hard\_frac} rises from $0.0$ to $0.1$.
+This initial dip does not appear in E220: the AUC rises from $0.7071$ to $0.7113$ at the first step and then increases at every subsequent step, up to $0.8422$.
 In both kinds of data, then, the maximum lies at the end of the range tested, not inside it (Figure~\ref{fig:dial}).
 The criterion gives no indication of when to stop adding hard negatives.
 

@@ -12092,3 +12092,39 @@ tidak ada dari Go Frendi.
   ≤ 65 kata bersama, default F38/F54/F60, cek panjang. Kalender digeser satu hari; penyangga sebelum checkpoint 25 Nov
   kini nol. K6 tetap 15 Nov (PI).
 - Handoff `docs/HANDOFF_20261116.md`; 13 Nov diarsipkan. Ledger: C095 ditutup, C097 → DECIDED A. Belum di-commit.
+
+**2026-11-16 (Sen) — P2 sesi 6 SELESAI: Metode lengkap, seluruhnya teks PI, 1.419 kata**
+- Kotak surat (`after:2026/11/01`, 127 baris; percobaan pertama gagal `ERR_ABORTED`, kedua berhasil): tidak ada surat
+  dari JCAA, OL, Nastiti, VEGAN atau arXiv sejak jawaban editor 3 Nov. Kanari hijau 228; inBox kosong.
+- **Checkpoint `6ff7aa8`** (izin PI): keadaan 13 Nov saja, sebelum sisipan hari ini.
+- Angka dihitung ulang dari CSV sebelum PI menulis: E218b 5 seed × 3 algoritma × 11 titik (dip 0,7208 → 0,7137);
+  E220 20 seed, tanpa dip (0,7071 → 0,7113, naik tiap langkah sampai 0,8422); E221 405 pasangan seed (45 × 9); E223 A
+  12 sel × 20 seed, E223 C 5 β × 3 desain × 10 seed; E224 120 run, lengan `no_road`/`with_road`.
+- Disisipkan (teks PI, diterjemahkan): paragraf dial (versi FS6) → **C097 ditutup**; FS7 di §3.4; E221; label E222
+  "synthetic worlds A–D"; E223 (interval t berpasangan, bukan uji ekuivalensi formal; F58); E224 (FS2, F59). F38 satu
+  baris dibuang, F54 tanpa paragraf E219, F57 §3.2 "Paired 95% confidence intervals". Metode tidak lagi memuat teks Claude.
+- Pemadatan (aturan PI 12 Nov, didelegasikan hari ini): empat kalimat berulang dibuang utuh di §2.1 (−29) dan §2.2
+  (−19), dicatat di log dan disimpan sebagai komentar tex → 1.467 → **1.419**. Kompilasi ×2 bersih, 38 hlm.
+- Flag terbuka untuk PI: **FS8** (kalimat pertama FS7 mengulang kalimat sebelumnya), **F64** ("405 perbandingan" adalah
+  pasangan seed, bukan perbandingan ensembel k vs 10), dan **asal teks**: pesan 16 Nov memuat jejak jawaban asisten AI
+  lain (nama berkas lampiran sebagai baris sendiri, spasi ter-encode HTML, Claude disapa "Bapak"). PI diminta memastikan
+  kalimat-kalimat baru itu tulisan PI sendiri (aturan editor 2 Nov, C093). Pekerjaan hari ini belum di-commit sampai itu
+  dijawab.
+- Bawaan untuk surat tanggapan: surat babak 2 memakai "Equivalence confidence intervals"; surat babak 3 jangan mengulanginya.
+- Keputusan PI: K6 digeser ke sesudah 30 Nov; pergeseran kalender dikonfirmasi (Diskusi + Limitations 17–18 Nov).
+- Log: `PI_PROSE_LOG_R3.md` sesi 6 (empat entri baru). Handoff `docs/HANDOFF_20261117.md`; 16 Nov diarsipkan.
+- **Koreksi, 16 Nov sore — asal teks dijawab PI (ledger C098 baru):** FS7, E221, E223, E224 dan label E222 disusun
+  ChatGPT dari lembar fakta, bukan tulisan PI. PI akan menulis ulang semuanya sebelum freeze, memeriksa asal paragraf
+  dial (teks 13 Nov), dan meninjau sesi 1–6; kalau banyak, minta perpanjangan ke editor 25 Nov. Di tex kelima bagian
+  ditandai `AI-COMPOSED-REWRITE`, paragraf dial `PROVENANCE-CHECK` (pengganjal freeze: grep harus 0). Keputusan PI dan
+  empat potongan pemadatan tetap berlaku; fakta di kelima bagian sudah terverifikasi, hanya rumusannya yang harus jadi
+  milik PI. Aturan kerja mulai sesi 7: kalimat naskah diketik PI sendiri dan ditandai TEKS NASKAH, hanya itu yang
+  diterjemahkan. Deklarasi AI: ChatGPT (diskusi, brainstorming, penjelasan metode, menguji keputusan) + Claude
+  (terjemahan, cek angka, kode). Catatan sebelumnya hari ini yang menyebut kelima bagian "teks PI" sudah dikoreksi di
+  log, STATE, WORKSTATE, handoff dan memori.
+- **Sesi 7 disiapkan (16 Nov malam):** `rewrite_r3/FACTS_S7_DISCUSSION.md` + `LEMBAR_TULIS_S7_20261117.docx`. Diskusi
+  v0.4 = v0.3 (identik), seluruhnya teks Claude kecuali Limitations butir 6 (passage 3b PI); 881 kata (cara hitung kita) /
+  1.023 dibaca. Angka dihitung ulang (skrip verifikasi 64 cek, laporan tak berubah; E222, E236, E221, E224). Cacat di teks
+  Diskusi sekarang: Lim. 3 menyebut −0,0004/27/60 sebagai angka empat dunia padahal TGB − acak AUC sejati dunia A + B saja
+  (F65); Lim. 1 tanpa pecahan (F66); Lim. 2 menyebut AUC latar bersama "truth" (F67); §4.4 28–47 % hanya set lengkap (F68).
+  Keputusan isi F69–F76. Menunggu TEKS NASKAH PI.

@@ -1,6 +1,17 @@
 # WORKSTATE — Orbit Dashboard
 
-**Updated:** 2026-11-13 · **This file is short by design. Keep it that way.**
+**Updated:** 2026-11-16 · **This file is short by design. Keep it that way.**
+
+> ## 🟠 2026-11-16 — **P2 rewrite session 6 DONE in structure (Methods 1,419 ≤ 1,420); five pieces are ChatGPT's → PI rewrites (C098)**
+> Checkpoint **`6ff7aa8`** = the 13 Nov state. Inserted today (PI's text, translated): the dial paragraph (**C097 closed**),
+> FS7 in §3.4 (E220 shows no dip), E221, E222 label, E223, E224; F38/F54/F57 applied; four repeated sentences cut in
+> §2.1–§2.2 (1,467 → 1,419, logged). Compile ×2 clean, 38 pp. **Open for the PI:** FS8, F64, and **provenance** — the
+> 16 Nov message showed traces of another AI assistant's reply → **the PI confirmed: FS7, E221, E222 label, E223, E224
+> were composed by ChatGPT** (tagged `AI-COMPOSED-REWRITE`, freeze blockers); dial paragraph under the PI's check;
+> sessions 1–6 to be reviewed by the PI. **New ledger C098.** Working rule agreed: the PI types manuscript sentences and
+> marks them TEKS NASKAH; AI declaration names ChatGPT (discussion) and Claude (translation, checks, code). **K6 moved to after 30 Nov**
+> (PI). Calendar shift confirmed: Discussion + Limitations 17–18 Nov; checkpoint 25 Nov unchanged. Handoff:
+> `docs/HANDOFF_20261117.md`. Ledger next **C099**.
 
 > ## 🟠 2026-11-13 — **P2 rewrite session 6 PAUSED by the PI; resumes Monday 16 Nov**
 > The PI wrote §2.3, the §2.4 opening, the §2.6 opening (**C095** fixed), the lattice paragraph, E217 and E218, and
@@ -476,7 +487,7 @@ empty of PI actions except waiting. **P2** in round-2 review since 31 Aug · **P
 | 2 Nov / 9 Nov 2026 | P2 freeze: strict G14 (2 Nov) or D2 option (b) (9 Nov); if it slips past **6 Nov**, ask JCAA for an extension that day |
 | 6 Nov 2026 | Fallbacks if still silent: P23 → Griffiths/DHARMA or a UGM epigrapher; VEGAN → Castillo, or park T5 (K8) |
 | **16 Nov 2026** | **P2/JCAA round-2 revision due** (4 weeks from the 19 Oct decision). *(The 9 Nov status query (K8) is void: the decision came.)* |
-| **15 Nov 2026** | **K6 — program direction ("taphonomy of records"; pending L1 amendments) — PI.** With it: whether E225 phase 2 runs (pilot LANJUT 10-15) |
+| ~~15 Nov 2026~~ → **after 30 Nov** (PI, 16 Nov) | **K6 — program direction ("taphonomy of records"; pending L1 amendments) — PI.** With it: whether E225 phase 2 runs (pilot LANJUT 10-15) |
 | 15 Jan 2027 | DHQ, realistic deadline for P23 |
 | — | P8 R1 (submitted 2026-10-15; receipt 17 Oct): nothing due until the journal writes |
 | Dec 2026 | Edinburgh PhD window — **subject to the PI's current PhD plan** (PI-owned; may no longer apply) |
@@ -487,7 +498,7 @@ empty of PI actions except waiting. **P2** in round-2 review since 31 Aug · **P
 
 | # | Line | Temp | Next action | Owner |
 |---|---|---|---|---|
-| **01** | [spatial](../lines/01_spatial/STATE.md) | 🟠 REWRITE | **P2: rewrite under way — sessions 1–5 done (§3.1–3.11 + Methods part 1 in v0.4, 12 Nov); next = session 6 (13–14 Nov): §2.3, §2.4 rest, §2.5 re-read, §2.6 rest, then the compaction pass to ≤1,420.** Editor 2 Nov: no AI-written text → PI writes, replacement ≤ 30 Nov (C093) · Results §3.1–3.9 +462 words vs v0.3; §3.10–3.11 −5; Methods +203 (to be compacted) · P17 withdrawn 10-02 · **P11 PARKED 10-15** | **PI** + Claude (translation only) |
+| **01** | [spatial](../lines/01_spatial/STATE.md) | 🟠 REWRITE | **[16 Nov: session 6 DONE — Methods complete and all the PI's, 1,419 words; open FS8, F64, provenance; next Discussion + Limitations 17–18 Nov.]** **P2: rewrite under way — sessions 1–5 done (§3.1–3.11 + Methods part 1 in v0.4, 12 Nov); next = session 6 (13–14 Nov): §2.3, §2.4 rest, §2.5 re-read, §2.6 rest, then the compaction pass to ≤1,420.** Editor 2 Nov: no AI-written text → PI writes, replacement ≤ 30 Nov (C093) · Results §3.1–3.9 +462 words vs v0.3; §3.10–3.11 −5; Methods +203 (to be compacted) · P17 withdrawn 10-02 · **P11 PARKED 10-15** | **PI** + Claude (translation only) |
 | **02** | [taphonomy](../lines/02_taphonomy/STATE.md) | ⚠ WARM | C024–C030 verified 10-01, their OPEN-fixes still owed (ledger); **hold P1 (JASREP)** until its calibration anchors are audited; West Java skeleton arms need rebuilding | Claude |
 | **03** | [paleoenv](../lines/03_paleoenv/STATE.md) | ⏳ WAITING | VEGAN email sent 10-02; **follow-up sent 10-22**; fallback 6 Nov. T5 needs pre-400 paleosols | PI |
 | **04** | [language_text](../lines/04_language_text/STATE.md) | 🟢 P8 R1 IN REVIEW | **P8 R1 submitted 2026-10-15** (second round, same reviewers; nothing due) · **P5 PARKED 10-15** (C018 closed; C072) · **E232** (I-150) designed, not run — waits for the PI to read `DESIGN.md` | PI |
@@ -502,7 +513,7 @@ empty of PI actions except waiting. **P2** in round-2 review since 31 Aug · **P
 
 **✅ DECIDED 2026-10-15 — decision agenda K1–K9 (PI: "setuju default, K6 nanti saya putuskan"); K6 OPEN until 2026-11-15:** `docs/research_notes/ORBIT_REVIEW_20261015.md` §5.
 K1 P5 → PARKED (YA) · K2 P11 → park (YA) · K3 P1 held until C024 (YA) · K4 a paper in re-review counts in G13 (YA) ·
-K5 G16 back for P23 — the PI writes the prose (YA) · **K6 program direction "taphonomy of records" + pending L1 amendments —
+K5 G16 back for P23 — the PI writes the prose (YA) · **K6 program direction "taphonomy of records" + pending L1 amendments — [16 Nov: PI moved it to after 30 Nov, so it does not compete with P2] —
 no default, PI by 2026-11-15** · K7 E232 = I-150 design only (YA) · K8 follow-ups Nastiti/VEGAN 23 Oct, fallback 6 Nov,
 P2/JCAA 9 Nov (YA) · K9 stop list (YA). Answers to be written there and here.
 

@@ -1,6 +1,27 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-13 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+**Updated:** 2026-11-16 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+
+> ## 🟠 16 Nov — **P2 session 6 DONE in structure, Methods 1,419 (≤ 1,420) — but five pieces are ChatGPT's and must be rewritten by the PI (C098)**
+> - **Checkpoint `6ff7aa8`** = the 13 Nov state (PI's permission). Today's work is **not committed** (see the provenance
+>   point below).
+> - **Inserted (translated; ⚠ the PI confirmed the same day that FS7, E221, E222 label, E223, E224 were composed by
+>   ChatGPT — tagged `AI-COMPOSED-REWRITE`; the dial paragraph's provenance is under the PI's check, `PROVENANCE-CHECK`):** dial paragraph (FS6 version, 54 words; E218b = source of §3.4–3.5 and Figure 4,
+>   E220 = 20-seed repetition) → **C097 closed**; FS7 in §3.4 (E220 shows no dip: 0.7071 → 0.7113, then higher at every
+>   step to 0.8422); E221 (44); E222 label "synthetic worlds A–D"; E223 (50; paired t-intervals, not a formal
+>   equivalence test; β grid, 10 seeds); E224 (21; one arm adds `road_dist`, see §3.6). F38 one-liner deleted, F54 no
+>   E219 paragraph, F57 §3.2 "Paired 95% confidence intervals". No Claude-drafted text is left in Methods; the facts in
+>   the five ChatGPT pieces are verified, only their wording must become the PI's.
+> - **Compaction (PI's rule, delegated):** four whole repeated sentences deleted in §2.1 (−29) and §2.2 (−19), logged and
+>   kept as tex comments → 1,467 → **1,419**. Compile ×2 clean, 38 pp., 0 undefined.
+> - **Open for the PI:** rewrite the five pieces (± 170 words) in their own words; check the dial paragraph; review
+>   sessions 1–6 for AI-composed or AI-polished text (all before the freeze; if many → ask the editor for time on 25 Nov).
+>   FS8 and F64 fold into the rewrite. **Working rule agreed:** manuscript sentences typed by the PI, marked TEKS NASKAH.
+>   AI declaration: ChatGPT (discussion) + Claude (translation, checks, code).
+> - **Carry-over to the response letter:** the round-2 letter said "Equivalence confidence intervals"; don't repeat it.
+> - **Next: Discussion + Limitations, 17–18 Nov** (keep F51's idea in §4.2; F15 in Limitations). K6 moved to after 30 Nov.
+>   **Session 7 prepared 16 Nov:** `rewrite_r3/FACTS_S7_DISCUSSION.md` + `LEMBAR_TULIS_S7_20261117.docx`. The Discussion
+>   (881 / 1,023 read) is all Claude's except Limitations 6. Defects in it: F65–F68; content decisions F69–F76.
 
 > ## 🟠 13 Nov — **P2 session 6 PAUSED (PI), resumes Mon 16 Nov: Methods part 2 mostly done; Methods 1,424 (target ≤ 1,420)**
 > - **In v0.4, by the PI (13 Nov):** §2.3 progression (+FS1 Table 3 sentence, title shortened, seven Best AUC values

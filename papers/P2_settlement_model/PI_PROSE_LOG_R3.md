@@ -1420,3 +1420,164 @@ and a re-read of §2.5 (58).
   FS2); defaults F38, F54, F60; length ≤ 1,420 (recount: 1,424 now); then close C097.
 - **Ledger:** C095 closed (fixed in text); C097 decided A, closes on insertion; C096 open (before freeze, F63).
 - Handoff: `docs/HANDOFF_20261116.md`.
+
+### Session 6 — resumed 2026-11-16: mailbox, checkpoint, numbers re-derived
+
+- **Mailbox** (`after:2026/11/01`, 127 rows): nothing from JCAA, OL, Nastiti, VEGAN or arXiv since the editor's 3 Nov
+  answer.
+- **Checkpoint commit `6ff7aa8`** (PI's permission, 16 Nov): the 13 Nov state only. Nothing from 16 Nov is in it.
+- **Re-derived from the CSVs before the PI wrote:** E218b = 5 seeds × 3 algorithms × 11 points, own AUC 0.7208 →
+  0.7137 → … → 0.8435 (`e218b_hardfrac_sweep.csv`); E220 = 20 seeds × 3 × 11, own 0.7071 → 0.7113 and higher at every
+  step to 0.8422 (`e220_sweep.csv`); E221 `e221_turnover_pairs.csv` 405 rows (45 seed pairs × 9 design–algorithm
+  combinations); E223 A `e223a_equivalence_ci.csv` 12 cells, n = 20; E223 C `e223c_maxent_beta.csv` 150 rows = 5 β ×
+  3 designs × 10 seeds; E224 `e224_runs.csv` 120 runs, arms `no_road` / `with_road`.
+
+### Session 6 — PI decisions and text of 2026-11-16 — **INSERTED** into v0.4 — ⚠ **corrected the same day: FS7, E221, E222 label, E223 and E224 were composed by ChatGPT, not by the PI (see "provenance answered" below)**
+
+- **Decisions:** FS6 agreed (56-word dial version, R-own/R-common/R-Boyce/Wilcoxon clause dropped); F57 yes; F38 yes;
+  F54 yes; F60 labels by the PI; checkpoint commit yes; K6 moved to after 30 Nov; calendar shift confirmed (session 6 =
+  16 Nov, Discussion 17–18 Nov, checkpoint 25 Nov unchanged).
+- **Dial paragraph** (PI's Indonesian of 13 Nov; English agreed 16 Nov), replaces Claude's E220 paragraph (32 words,
+  deleted, rule 6): "\paragraph{The \texttt{hard\_frac} dial on real data.} In the hybrid design, 11 values of hard_frac
+  (0 to 1 in steps of 0.1) are tested. E218b (5 seeds × 3 algorithms) is the source of the numbers in Sections
+  3.4--3.5 and Figure 4; E220 repeats it (20 seeds × 3 algorithms) and scores the own background and a common uniform
+  background on the same folds." Only change from the 13 Nov translation: ", scores" → "and scores", because the
+  clause after it was dropped (told to the PI before agreement). **Closes C097.** 54 words.
+- **FS7, §3.4** (PI): "Pada E218b, AUC pada latar sendiri turun dari 0,7208 menjadi 0,7137 ketika hard_frac naik dari 0,0 ke
+  0,1. Penurunan awal ini tidak muncul pada E220: AUC naik dari 0,7071 menjadi 0,7113 pada langkah pertama, lalu
+  meningkat pada setiap langkah berikutnya hingga 0,8422." → "In E218b, the own-background AUC falls from 0.7208 to
+  0.7137 when hard_frac rises from 0.0 to 0.1. This initial dip does not appear in E220: the AUC rises from 0.7071 to
+  0.7113 at the first step and then increases at every subsequent step, up to 0.8422." Choices: "AUC pada latar
+  sendiri" → "the own-background AUC"; "hingga" → "up to". Placed right after the sentence that states the dip.
+  - **Flag FS8 (open):** the first sentence repeats the sentence before it (0.7208 and the 0.0071 dip; 0.7137 =
+    0.7208 − 0.0071). Suggested: delete it (−18 words, Results); "This initial dip" then refers to "one dip" in the
+    sentence before. Inserted as written until the PI decides.
+- **E221** (PI): "Sepuluh seed × tiga desain × tiga algoritma menghasilkan 90 permukaan prediksi seluruh bingkai, dilatih pada
+  semua presensi. Jaccard mengukur kesepakatan desil teratas antara ensembel k seed dan 10 seed (50 subset per k);
+  total 405 perbandingan pasangan dihitung." → "Ten seeds × three designs × three algorithms yield 90 prediction
+  surfaces over the whole study area, trained on all presences. Jaccard measures top-decile agreement between
+  ensembles of k seeds and of 10 seeds (50 subsets per k); in total, 405 pairwise comparisons are computed." Choices:
+  "seluruh bingkai" → "over the whole study area" (the paper never says "frame"; the PI's E217 text uses "wilayah
+  studi" → "study area"). Label: PI "Stabilitas seed peta prioritas" → "seed stability of the priority map". Replaces
+  Claude's 20-word question (deleted). 44 words.
+  - **Flag F64 (open):** the 405 are E221 Part C, turnover between pairs of single seeds within a design (45 pairs × 3
+    designs × 3 algorithms), not the k-seed vs 10-seed comparisons of Part A (50 subsets per k). After the semicolon a
+    reader can take the 405 as the total of the comparisons just named. Suggested: the PI adds two or three words
+    saying they are between single seeds. §3.8 (l. 566) reads them correctly. Verified: E221 README §Method l. 17–22.
+- **E222 label** (PI, F60): "Dunia sintetis A–D" → "synthetic worlds A--D" (replaces Claude's "synthetic ground
+  truth"). **F38:** Claude's one-line summary deleted (24 words; it also misstated how `auc_true` is computed).
+- **E223** (PI): "Interval t berpasangan 95% untuk selisih AUC hybrid–random mencakup 12 sel algoritma × latar evaluasi E218
+  (20 seed), bukan sebagai uji ekuivalensi formal. Sensitivitas MaxEnt memakai β = {0,5; 1,0; 1,5; 2,5; 4,0} pada tiga
+  desain dan 10 seed, dengan latar bersama." → "Paired 95% t-intervals for the hybrid − random difference in AUC cover
+  the 12 algorithm × evaluation-background cells of E218 (20 seeds); they are not a formal equivalence test. The MaxEnt
+  sensitivity analysis uses β = {0.5, 1.0, 1.5, 2.5, 4.0} on three designs and 10 seeds, with the common background."
+  Choices: "bukan sebagai …" → a separate clause "; they are not …" (English grammar); "hybrid–random" → "hybrid −
+  random" (the minus form of §3.6); β = {…} kept as written. **F58 done** ("unregularised" gone). Label: PI "Interval
+  dan regularisasi MaxEnt" → "intervals and MaxEnt regularisation". Replaces Claude's 26 words (deleted). 50 words.
+  Verified: E223 README §A (95% t-CI on paired hybrid − random AUC per algorithm × evaluation background, 20 seeds,
+  `e218_stageA_raw.csv`) and §C (β multiplier × 3 designs × 10 seeds, common evaluation background); base β = 1.5 (§2.2).
+- **E224** (PI): "Satu lengan menambahkan road_dist sebagai fitur; desain dan aturan keputusan yang ditetapkan sebelum
+  eksperimen dijelaskan di Section 3.6." → "One arm adds road_dist as a feature; the design and the decision rules fixed
+  before the experiment are described in Section 3.6." **FS2 and F59 done.** Label: PI "Pengujian penjelasan null TGB" →
+  "testing an explanation of the TGB null" (the section reference in Claude's old label is gone; it is in the text).
+  Replaces Claude's 22 words (deleted). 21 words. Verified: arms in `e224_runs.csv`; §3.6 l. 544–549; E224's design in
+  git before the run (`d4f44af` → `c826b40`).
+- **F57, §3.2** (PI's permission): "Equivalence confidence intervals reject +0.092 …" → "Paired 95% confidence intervals
+  reject +0.092 …" (+1 word, Results). "Equivalence" now appears only in "not a formal equivalence test". **Carry-over:**
+  the round-2 letter (`revision_ammo/RESPONSE_TO_REVIEWERS_v0.2_UPLOAD.md` l. 128) said "Equivalence confidence
+  intervals"; the round-3 letter must not repeat it.
+- **F54:** no E219 paragraph.
+- ~~**Methods now holds no Claude text**: every sentence and every run-in label in §2.1–§2.6 is the PI's.~~ **Corrected 16 Nov:** no Claude-drafted text is left, but the E221, E223, E224 paragraphs and the E222 label are ChatGPT's (to be rewritten), and the dial paragraph's provenance is under the PI's check.
+- **Provenance — open, for the PI:** the 16 Nov message carried what look like traces of another AI assistant's
+  reply: the writing sheet's file name on a line of its own after two paragraphs (the way an attached-file citation
+  pastes), HTML-encoded spaces, and Claude addressed as "Bapak". The PI was asked to confirm that the Indonesian
+  sentences (FS7, E221, E223, E224, the E222 label) are the PI's own wording. If any of them was composed by an AI
+  tool, it comes out before the freeze (editor's 2 Nov ruling, C093). The comment above each inserted piece says
+  "PI prose 2026-11-16" so they are easy to find. **Not committed until this is answered.**
+- **PI's answer (16 Nov, paraphrased):** the PI uses another AI for discussion and sometimes copy-pastes from it.
+  Asked next: which of the five pieces (and which pieces from sessions 1–6, including the 13 Nov dial text) were
+  pasted from that AI's output; which tool it is (for the AI declaration); and whether the PI agrees a working rule:
+  discuss with any AI, paste decisions freely, but type the manuscript sentences in the PI's own words and mark them.
+
+### Session 6 — compaction 2026-11-16 (the PI's rule of 12 Nov; delegated 16 Nov: "pangkas pengulangan")
+
+After insertion Methods stood at **1,467** (47 over). Today's four pieces total 169 words against about 120 of room.
+Nothing in them is repetition, so the cuts were made elsewhere. There are four whole-sentence deletions in the PI's own
+earlier text. Nothing was reworded and no number, definition, procedure or limit was lost. Each deleted sentence is kept
+as a tex comment where it stood:
+1. §2.1: "The raw record count therefore cannot be taken at face value as a number of valid sites." (−17) — repeats the
+   sentence before it ("has to be read with care: an audit found 124 … and 13 …").
+2. §2.1: "Without the separation of roles, the three explanations would be mixed together." (−12) — repeats the
+   sentence before it and the Table 2 caption.
+3. §2.2: "The range of 0.5--4.0 is tested in Section 3.2." (−11) — the E223 paragraph now gives the full β grid.
+4. §2.2: "This is the issue the paper is about." (−8) — the Introduction states the aim (l. 79).
+
+§2.1 287 → 258, §2.2 171 → 152. **Methods 1,467 → 1,419.** The PI may restore any of the four; restoring one would need
+an equal cut elsewhere.
+
+### Session 6 — closed 2026-11-16: totals
+
+- **Methods v0.4:** §2.1 258 · §2.2 152 · §2.3 180 · §2.4 184 · §2.5 40 · §2.6 605 = **1,419** (target ≤ 1,420).
+  Same slicing method as on 13 Nov (comments, tables/figures, run-in labels and command arguments dropped). It gave
+  1,423 on today's starting text against the 1,424 logged, so the logged method may read 1,420. §2.6 by paragraph:
+  opening + lattice 122 · E217 66 · E218 70 · dial 54 · E221 44 · E222 178 · E223 50 · E224 21.
+- **Session 6 overall:** §2.3 244 → 180 · §2.4 259 → 184 · §2.5 58 → 40 · §2.6 604 → 605 (now entirely the PI's) ·
+  §2.1 −29 · §2.2 −19. *(Corrected 16 Nov: §2.6 is not "entirely the PI's": see the provenance entry below.)*
+- Compiled twice: clean, 38 pp., 0 undefined references. PDF text checked with `pdftotext`: dial, E221–E224, FS7 and
+  the §3.2 term all render (×, −, β, braces, en dashes).
+- **Ledger:** C097 closed; C096 open (F63, before freeze).
+- **Open for the PI:** FS8 (delete FS7's first sentence?), F64 (the wording of the 405 comparisons), and the provenance
+  confirmation; then the commit of today's work.
+- **Next:** Discussion + Limitations, 17–18 Nov (keep F51's idea in §4.2; F15 in Limitations).
+
+### Session 6 — provenance answered 2026-11-16 (PI) — five pieces are ChatGPT's; ledger **C098**
+
+- **The PI's answer (paraphrased):** FS7, E221, E223, E224 and the E222 label "Dunia sintetis A–D" were composed by
+  ChatGPT from the facts and numbers provided. They are not the PI's own writing, and the PI will rewrite all of them in
+  their own words before the freeze. The PI is checking the writing notes for the 56-word dial paragraph (Indonesian of
+  13 Nov) and will not claim it if its wording came from an AI. Sessions 1–6 will be reviewed against this log, and any
+  part composed or polished by an AI will be rewritten before the freeze. If there are many, the PI agrees to ask the
+  editor for more time on 25 Nov.
+- **What stands:** the decisions (FS6, F38, F54, F57, F60, checkpoint, K6, calendar) are the PI's and stay. The four
+  compaction cuts are deletions of the PI's earlier text, not new text, so they also stay. The facts in the five
+  pieces were verified against the CSVs and remain correct; only the wording has to change.
+- **In the tex:** the five pieces are tagged `AI-COMPOSED-REWRITE` and the dial paragraph `PROVENANCE-CHECK`, as
+  freeze blockers. `grep -c "AI-COMPOSED-REWRITE\|PROVENANCE-CHECK" submission_jcaa_v0.4.tex` must return 0 before the
+  freeze. They stay in place so the paper still reads and the length stays measurable. When the PI's own text arrives,
+  each one is replaced (rule 6).
+- **Working rule from session 7 (agreed 16 Nov):** the PI may discuss with any AI (understanding methods, brainstorming,
+  testing decisions) and paste decisions as they are. Sentences meant for the manuscript are typed by the PI and marked
+  **TEKS NASKAH**; only those are translated. Fact sheets stay bullets and numbers.
+- **AI declaration (to be written after the prose):** ChatGPT for discussion, brainstorming, explaining methods and
+  testing decisions; Claude for translation, number checks and code. It must match the actual use, including any
+  pieces from sessions 1–6 the PI finds were AI-composed.
+- **Process gap (C098):** the G16 route assumed that the Indonesian the PI pasted was the PI's own and never checked it.
+  From now on, pasted text is checked for AI traces before insertion, and the PI marks manuscript text.
+
+## Session 7 — Discussion §4.1–4.5 + Limitations — prepared 2026-11-16 (PI: "Silakan lanjutkan lembar fakta")
+
+- **Fact sheet:** `rewrite_r3/FACTS_S7_DISCUSSION.md`; **writing sheet:** `rewrite_r3/LEMBAR_TULIS_S7_20261117.docx`
+  (`build_writing_sheet_s7.py`). Both are bullets, numbers and questions only. Section titles are given as "current
+  title" in English, never as Indonesian renderings. The sheet opens with the 16 Nov rule (TEKS NASKAH; not to be fed to
+  another AI).
+- **Authorship map:** the Discussion in v0.4 is identical to v0.3 (diff 0 lines) and is entirely Claude's text, except
+  Limitations item 6 (the PI's passage 3b, 21 Oct). That includes the titles, the §4.5 lead-in and the bold item heads.
+  Passage 8 A–E went to §1–§3, none to §4.
+- **Length:** 881 by our method (which drops text inside `\textbf`, `\emph`, `\texttt`), 1,023 words as read. The PI
+  writes about 840 / 970. Default cap: Discussion ≤ 881 by our method.
+- **Numbers re-derived 16 Nov:** `verify_headline_numbers.py` run (64 checks; the 4 mismatches are the withdrawn
+  K5/K6/K7/G1c; the report file is unchanged). E222 Boyce medians +0.5009 / +0.5429 over 60 runs; hybrid 240/240
+  (median +0.2382). E236: full set redesign −0.0142, own +0.0316; clean +0.0507 (5 seeds), +0.0511 (10), own +0.0977
+  (10 seeds) = §3.3's +0.098 / +0.047 ✓; inflation 60/60 (+0.037) and 54/60 (+0.041); clean density ratios
+  2.54 / 8.51 / 5.30; turnover 41.6–54.8 %; disjoint J 0.70–0.77 against 0.76–0.86; clean fringe 5 / 15 / 5. E224
+  `road_dist`–`river_dist` +0.492 (run log).
+- **Defects found in the current Discussion text (for the PI's rewrite):**
+  - **F65:** Limitations 3 presents −0.0004 / 27/60 as four-world, any-design figures. They are TGB − random on
+    true AUC, Worlds A + B only; §3.6's 28/60 is Jaccard.
+  - **F66:** Limitations 1 has no fraction; random won 50/60 and TGB 10/60 on the synthetic E013 grid.
+  - **F67:** Limitations 2 calls the real-data common-background AUC "truth"; on the cleaned set it is not monotone.
+  - **F68:** §4.4's 28–47 % is the full set only.
+  - The rest are content decisions: **F69–F76** (seed floor, the cleaned-set hybrid result, the cleaned-set selection
+    result, F51, a new item for the TGB null + E224 caveat + F15, quota/diagnostics not discussed, §4.3 overlap,
+    titles).
+- **Status:** waiting for the PI's TEKS NASKAH. Nothing inserted.
