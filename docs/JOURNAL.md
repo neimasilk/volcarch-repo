@@ -12059,3 +12059,36 @@ tidak ada dari Go Frendi.
   F38 (satu baris E222, −26) dan lima kandidat lain (± −189) sudah diukur.
 - **Sisa:** sesi 6 (13–14 Nov) = §2.3 (244; ¶ hard negative milik PI), dua kalimat Claude di §2.4 (~103), §2.5 dibaca
   ulang (58), ¶ lattice + tujuh paragraf E217–E224 di §2.6 (~426), lalu pemadatan. Handoff `docs/HANDOFF_20261113.md`.
+
+**2026-11-13 (Jum) — P2 sesi 6 tulis ulang DISIAPKAN (Metode §2.3–2.6 sisa + pemadatan)**
+- Mulai: canary hijau 228; inBox kosong; kotak surat 1–13 Nov: tidak ada dari JCAA, OL, Nastiti, VEGAN, arXiv (jawaban
+  editor 3 Nov tetap yang terakhir). Catatan alat: `gmail_check.py list "after:2026/11/09"` mengembalikan 0 baris padahal
+  ada surat sesudah 9 Nov; `after:2026/11/01` berfungsi (89 baris) — pakai yang kedua.
+- **Lembar fakta + lembar tulis:** `papers/P2_settlement_model/rewrite_r3/FACTS_S6_METHODS_2R.md`,
+  `LEMBAR_TULIS_S6_20261113.docx` (`build_writing_sheet_s6.py`). Semua angka dicek ulang dari berkas hasil.
+- **Peta authorship dikoreksi:** kalimat ketiga ¶ hard negative (l. 282) dan satu anak kalimat 18 kata di §2.5 adalah
+  teks Claude yang tersimpan sejak 22 Okt, bukan tulisan PI (F49, F52).
+- **Anggaran:** bagian PI yang sudah jadi = 957 kata → semua yang ditulis sesi ini harus ≤ 463 (teks Claude di tempat
+  itu sekarang 664).
+- **Temuan baru (ledger):** **C095** — "E217 and E219 have no written design" salah (aturan keputusan E217 di README-nya;
+  desain E219 di `E218/DESIGN.md`; semua masuk git bersama hasil di `a433ab3`, hanya E224 desain dulu). **C096** — Tabel
+  S6 suplemen diketik tangan; empat baris bertentangan dengan CSV (E218 B 5 seed/3 algoritma, bukan 20/XGB; E218 C dan
+  E218b tiga algoritma; E220 own+common, 20 seed, tiga algoritma). **C097** — §3.4–3.5 + Gambar 4 memakai dial E218b
+  (5 seed) sedangkan Metode menyebut E220 (20 seed); E220 bentuknya sama tanpa dip 0,0→0,1; aturan line 01 #3 (≥ 7 seed)
+  terlewat oleh saran F2 sesi 2 (koreksi diri). C094 ditutup (Metode §2.4 ditulis ulang 12 Nov).
+- **Flag rinci ke PI:** "+0,036/−0,031" adalah best AUC (maks. XGB/RF; XGBoost saja +0,026/−0,021); uji kisi 150 m =
+  XGBoost saja; "equivalence CIs" E223 = interval t berpasangan; "unregularised" tidak tepat (β dasar 1,5); klaim
+  "per-iteration detail in the supplement" tidak didukung suplemen. Daftar keputusan F47–F63 + F38 dengan default.
+- Status: menunggu teks PI. Tidak ada yang disisipkan; tidak ada commit.
+
+**2026-11-13 (Jum, sore) — P2 sesi 6 DIJEDA oleh PI; dilanjutkan Senin 16 Nov**
+- Disisipkan hari ini (teks PI, diterjemahkan, dicek ke skrip/CSV): §2.3 (+ kalimat Tabel 3, judul dipendekkan, tujuh
+  nilai Best AUC dibuang karena mengulang Tabel 4); pembuka §2.4 (F50); penutup §2.4 (F51), passage 8B dan anak kalimat
+  Claude di §2.5 (F52) dibuang; pembuka §2.6 (F53, C095 ditutup); ¶ kisi (+ "(E218)", FS3 dibuang); E217 (FS5); E218.
+  F62 → A (C097 diputuskan; tutup saat paragraf dial masuk). Kompilasi bersih ×2, 0 rujukan tak terdefinisi.
+- Metode **1.424 kata** (target ≤ 1.420; dihitung ulang dengan metode slicing, sama dengan log). Sisa teks Claude di
+  §2.6: 124 kata (E220, E221, satu-baris E222, E223, E224).
+- Sisa untuk Senin: paragraf dial (bahasa Inggris menunggu persetujuan PI; FS6), kalimat dip FS7 di §3.4, E221/E223/E224
+  ≤ 65 kata bersama, default F38/F54/F60, cek panjang. Kalender digeser satu hari; penyangga sebelum checkpoint 25 Nov
+  kini nol. K6 tetap 15 Nov (PI).
+- Handoff `docs/HANDOFF_20261116.md`; 13 Nov diarsipkan. Ledger: C095 ditutup, C097 → DECIDED A. Belum di-commit.

@@ -1,6 +1,18 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-12 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+**Updated:** 2026-11-13 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+
+> ## 🟠 13 Nov — **P2 session 6 PAUSED (PI), resumes Mon 16 Nov: Methods part 2 mostly done; Methods 1,424 (target ≤ 1,420)**
+> - **In v0.4, by the PI (13 Nov):** §2.3 progression (+FS1 Table 3 sentence, title shortened, seven Best AUC values
+>   cut as a repeat of Table 4); §2.4 opening "In the main series…" (F50), closing deleted (F51), passage 8B deleted;
+>   §2.5 Claude clause deleted (F52); §2.6 opening (F53, **C095 closed**); lattice paragraph (+ "(E218)", FS3 dropped);
+>   E217 (feature sets named, FS5); E218 Stage A. Every number checked against scripts/CSVs; compile clean ×2.
+> - **New ledger:** C095 (closed), **C096** Table S6 typed by hand, four rows wrong (open, before freeze, F63 needs
+>   permission), **C097** dial source E218b vs E220 → **decided A** (closes when the dial paragraph goes in).
+> - **Left for Monday:** dial paragraph (English awaiting the PI's OK; FS6 drop the R-own/… clause → 56 words), FS7 dip
+>   sentence in §3.4, E221 / E223 (F57, F58) / E224 (F59 + FS2) within **≤ 65 words together**, defaults F38/F54/F60,
+>   length check ≤ 1,420. Claude's leftovers in §2.6 = 124 words. Not committed.
+> - Handoff: **`docs/HANDOFF_20261116.md`** (calendar shifted one day; buffer before the 25 Nov checkpoint now zero).
 
 > ## 🟠 12 Nov — **P2 session 5 DONE: Methods part 1 — F12, C094, §2.1, §2.2 by the PI in v0.4; 5 of ~15 sittings**
 > - **F12:** the four synthetic worlds (A intensity fully observed + road survey bias; B + clay withheld → misspecified;

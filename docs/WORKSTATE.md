@@ -1,6 +1,14 @@
 # WORKSTATE — Orbit Dashboard
 
-**Updated:** 2026-11-12 · **This file is short by design. Keep it that way.**
+**Updated:** 2026-11-13 · **This file is short by design. Keep it that way.**
+
+> ## 🟠 2026-11-13 — **P2 rewrite session 6 PAUSED by the PI; resumes Monday 16 Nov**
+> The PI wrote §2.3, the §2.4 opening, the §2.6 opening (**C095** fixed), the lattice paragraph, E217 and E218, and
+> deleted F51, F52, passage 8B and two repetitions. **F62 → A** (C097: Results/Figure 4 stay on E218b, Methods names
+> E220 as the 20-seed repetition). New open item **C096** (supplement Table S6 hand-typed, four rows wrong; before
+> freeze). **Methods 1,424** (target ≤ 1,420). Left: dial paragraph (OK on the English), FS7 dip sentence, E221/E223/E224
+> in ≤ 65 words, length check. **K6 due 15 Nov (PI).** Calendar shifted one day; zero buffer before the 25 Nov
+> checkpoint. **Handoff: `docs/HANDOFF_20261116.md`** (the 13 Nov one is archived). Ledger next **C098**. Not committed.
 
 > ## 🟠 2026-11-12 — **P2 rewrite session 5 DONE (Methods part 1: F12, C094, §2.1, §2.2); 5 of ~15 sittings**
 > The PI rewrote the four synthetic worlds (**F12**) and Test 1's three verdict levels (**C094**, PASS ≤ 0.30 /

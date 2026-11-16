@@ -243,12 +243,16 @@ Both metrics, however, measure discrimination against the background points supp
 Their values therefore cannot be interpreted without naming the evaluation background.
 This is the issue the paper is about.
 
-\subsection{The experiment progression, as the object under examination}
+\subsection{The experiment progression}
 \label{sec:progression}
 
-Seven iterative experiments (E007--E013) built the model whose evaluation we now examine.
-They are the object of the analysis, not its result, so we summarise them in one table and two paragraphs and move the per-iteration detail to the supplement.
-Table~\ref{tab:inclusion} states exactly which covariates each experiment used, read from the analysis scripts.
+% PI prose 2026-11-13 (session 6, written in Indonesian, translated by Claude; log PI_PROSE_LOG_R3.md, session 6; F47, F48, FS1).
+E007--E013 form a sequence of pipeline development that is the object of examination in this study, not seven stand-alone results.
+Table~\ref{tab:inclusion} summarises the covariates of each experiment as read from the analysis scripts.
+The \emph{Best AUC} column of Table~\ref{tab:progression} gives the higher of the XGBoost and Random Forest values at each step.
+Adding \texttt{river\_dist} from E007 to E008 raised the best AUC by 0.036, whereas adding the soil variables in E009 lowered it by 0.031.
+E010--E013 then changed the background design, and the best value rose from 0.711 to 0.768.
+In E013 the hybrid design was tested over 12 combinations of \texttt{region\_blend} (0.0, 0.3, 0.5, 0.7) and \texttt{hard\_frac} (0.0, 0.15, 0.30).
 
 \begin{table}[h]
 \centering
@@ -270,51 +274,48 @@ E013 v7  & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & bg    & hybrid 
 \label{tab:inclusion}
 \end{table}
 
-Two paragraphs of interpretation.
-Feature-only expansion plateaued (E007--E009): adding river distance helped ($+0.036$) and adding soil covariates hurt ($-0.031$).
-Background redesign then delivered the monotone rise (E010--E013) that we initially read as evidence that pseudo-absence realism dominates feature accumulation.
-The remainder of this paper asks whether that rise is real.
-
-The hybrid design of E013 blends a TGB candidate pool with a regional quota and a fraction of `hard negatives', sweeping \texttt{region\_blend} $\in \{0.0,0.3,0.5,0.7\}$ and \texttt{hard\_frac} $\in \{0.0,0.15,0.30\}$.
-% PI prose 2026-10-22 (written in Indonesian, translated by Claude; log: PI_PROSE_LOG_R2.md, passage 7; ledger C080).
-In this study, hard negatives are defined as points at a standardised environmental distance ($z$) of 2--5 from the mean site environment (Table~\ref{tab:keyterms}); although the targeted proportion in the hybrid design is 30\%, the realised proportion reached 0.62.
+% PI prose 2026-10-22 (written in Indonesian, translated by Claude; log: PI_PROSE_LOG_R2.md, passage 7; ledger C080). Definition of hard negatives cut to a Table 1 reference 2026-11-13 (PI, session 6 compaction).
+Although the targeted proportion of hard negatives ($z$ of 2--5; Table~\ref{tab:keyterms}) in the hybrid design is 30\%, the realised proportion reached 0.62.
 This happens because the remaining 70\% of points are drawn from a background pool in which about half of the members already have $z \geq 2$, not because of a particular bias of the TGB, whose proportion of such points (0.485) is close to that of the random background (0.503).
-This pool-composition effect bears on the absolute AUC values and is part of why a common evaluation background matters (Section~\ref{sec:artefact}).
 
 \subsection{The four roles of \texttt{road\_dist}}
 \label{sec:fourroles}
 
-\texttt{road\_dist} is deliberately never a training feature, yet it does four jobs at once: it (i) defines the TGB acceptance probability, (ii) defines the hybrid background pool, (iii) defines the accessibility-proxy holdout split (E014, Section~\ref{sec:holdout}), and (iv) serves as a visibility proxy in the diagnostic suite.
-% PI prose 2026-10-22 (passage 8B) and 2026-11-12 (the Test 1 / Test 3 sentences, session 5, C094; log PI_PROSE_LOG_R3.md, session 5).
+% PI prose 2026-11-13 (the opening, session 6, F50) and 2026-11-12 (the Test 1 / Test 3 sentences, session 5, C094); passage 8B (2026-10-22) deleted by the PI 2026-11-13 for the word cap; log PI_PROSE_LOG_R3.md, sessions 5 and 6.
+In the main series, \texttt{road\_dist} is not used as a training feature.
+It sets the TGB acceptance probability, forms the candidate pool of the hybrid background, defines the split between sites near to and far from roads in the E014 test, and serves as a visibility proxy in Tests 1 and 3.
 The original pipeline's Test 1 examines the Spearman correlation between predicted suitability and three proxies: distance to a volcanic centre, to roads and to the nearest site. The verdict is taken on the maximum $|\rho|$: PASS if it is at most $0.30$, GREY\_ZONE if it is above $0.30$ but not above $0.50$, and FAIL if it is above $0.50$. In the original pipeline the verdict was GREY\_ZONE, because the correlation with road distance reached $0.307$. The correlations with volcano distance ($-0.243$ with seven centres and $-0.281$ with 13 centres) remain below $0.30$ (Section~\ref{sec:diagnostics}). Test 3 divides the study area by road-distance quartiles and runs a 50/50 hold-out within each quartile, but its result is not used because predictions are scored on the design's own background.
-Because the variable used to build the background can also affect the reported metric values, the role of \texttt{road\_dist} in building the background and in the diagnostics needs to be explained here, in the Methods, together with the other covariates.
-This is also what makes the approach specifically archaeological: the archaeological content is not in the label set, it is in the background design: a claim about where a survey could plausibly have detected a site had one been present.
 
 \subsection{The accessibility-proxy holdout (E014)}
 \label{sec:holdout}
 
-% PI prose 2026-10-22 (passage 8C).
-E014 is an \emph{accessibility-proxy holdout}: the model is trained on sites $\leq 1$~km from a road and tested on sites $>1$~km away, with road accessibility standing in for discovery order (sites far from roads stand in for sites found late), so the split reflects differences in accessibility, not differences in time.
+% PI prose 2026-10-22 (passage 8C); Claude clause on discovery order removed 2026-11-13 (F52, session 6).
+E014 is an \emph{accessibility-proxy holdout}: the model is trained on sites $\leq 1$~km from a road and tested on sites $>1$~km away, so the split reflects differences in accessibility, not differences in time.
 The model yields an AUC of 0.755.
 
 \subsection{The refutation design: E217--E224}
 \label{sec:refutation}
 
-The eight experiments E217--E224 are the paper's centrepiece. E218 and E220--E224 were run from written designs with decision rules; only for E224 was the design committed to the public repository before the run (for the others, design and results were committed together), and E217 and E219 have no written design.
+% PI prose 2026-11-13 (session 6, F53, C095; log PI_PROSE_LOG_R3.md, session 6).
+The eight experiments E217--E224 have written designs with decision rules.
+However, only the design of E224 was recorded in Git before the experiment was run; the designs of E217--E223 were added only together with their results.
 
-One deviation from the original pipeline must be stated before the results, because it bears on how they should be read.
-E217--E224 draw background points from a decimated raster lattice ($\sim$300~m spacing) rather than by the continuous-coordinate rejection sampling used in E007--E013.
-This was a deliberate choice: it gives every background design a single shared sampling frame, which is a precondition for the common-background comparison, and it keeps a factorial benchmark tractable.
-The cost is that absolute AUCs in E217--E224 are not directly comparable to the original E007--E013 values.
-The quantities we interpret are therefore \emph{within-benchmark contrasts} (design against design, and own-background against common-background, under identical folds), not the absolute levels.
-Because the lattice is a departure from the original pipeline, E218 re-ran the comparison at half that spacing ($\sim$150~m, 5 seeds): the ladder persists on own backgrounds (random $0.711 \rightarrow$ hybrid $0.757$) and stays flat on the common background (random $0.705 \rightarrow$ hybrid $0.704$), so the conclusion does not depend on the lattice.
+% PI prose 2026-11-13 (session 6, lattice paragraph, F55, FS3 dropped, FS4; log PI_PROSE_LOG_R3.md, session 6).
+In E217--E224, background points are drawn from a raster lattice decimated tenfold (about 300~m), not from continuous coordinates by rejection sampling as in E007--E013.
+A single shared lattice allows backgrounds to be compared on an equal footing and keeps the factorial benchmark tractable, but makes the absolute AUCs of the two series not directly comparable.
+A 150~m lattice test (E218) with XGBoost and five seeds keeps the random-to-hybrid rise on own backgrounds (0.711 to 0.757) but not on the common background (0.705 to 0.704).
 
+% PI prose 2026-11-13 (session 6, F56; log PI_PROSE_LOG_R3.md, session 6).
 \paragraph{E217 -- common-background benchmark.}
-MaxEnt, XGBoost and RandomForest are run under \emph{identical} spatial-block folds and \emph{identical} background designs as E007--E013, but each design is scored against a \emph{common} evaluation background shared across designs, so that the comparison is identified.
-A second feature set (\texttt{terrain} alone, 5 vars vs \texttt{terrain\_river}, 6 vars) lets us compare a feature effect against a background-design effect.
+The three background designs of E007--E013 are drawn on the lattice and tested with two feature sets (terrain, five variables; terrain plus \texttt{river\_dist}, six variables), three algorithms, five seeds and five spatial-block folds of 0.45\textdegree{}.
+In E217b, each seed is also scored on one common background, uniform over the whole study area and five times the number of sites in size, with the same folds.
 
-\paragraph{E218 -- the evaluation artefact, isolated.}
-Three training designs are each scored against four evaluation backgrounds (own + three foreign), exposing how much of each design's apparent lead comes from being scored on its own background.
+% PI prose 2026-11-13 (session 6; log PI_PROSE_LOG_R3.md, session 6).
+\paragraph{E218 -- isolating the artefact.}
+In Stage A, three training designs are compared on four fixed evaluation backgrounds: uniform, TGB, hybrid and spatially stratified.
+The experiment uses three algorithms and 20 seeds.
+Performance is assessed with AUC, TSS and the continuous Boyce index; Boyce is computed against a fixed uniform availability sample.
+The prediction under test is that, if the evaluation artefact is real, the hybrid design will lead only on the hybrid evaluation background.
 
 \paragraph{E220 -- does the selection criterion have an interior optimum?}
 We vary the share of hard negatives in the background from 0 to 1 and ask whether the AUC-on-own-background criterion ever tells a researcher to stop before the end of that range.

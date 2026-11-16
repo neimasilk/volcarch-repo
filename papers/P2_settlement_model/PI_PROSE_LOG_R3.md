@@ -1146,3 +1146,277 @@ linear–hinge–product, β 1.5, cloglog; β swept 0.5–4.0 in §3.2 (`sec:art
 → 1,623 (+203)**. Still to be written in session 6: §2.3 (244, of which the hard-negative paragraph ~72 is the PI's),
 the two Claude sentences left in §2.4 (~103), the lattice paragraph and the seven experiment paragraphs in §2.6 (~426),
 and a re-read of §2.5 (58).
+
+## Session 6 — Methods §2.3–2.6 (what is left) + compaction — prepared 2026-11-13
+
+- **Fact sheet:** `rewrite_r3/FACTS_S6_METHODS_2R.md`; **writing sheet:** `rewrite_r3/LEMBAR_TULIS_S6_20261113.docx`
+  (`build_writing_sheet_s6.py`). Mailbox checked first: nothing from JCAA, OL, Nastiti, VEGAN or arXiv since 3 Nov.
+- **Two corrections to the handoff's authorship map:** (1) the third sentence of the hard-negative paragraph
+  ("This pool-composition effect bears on the absolute AUC values…", l. 282) is Claude's v0.2 text, kept on 22 Oct
+  (R2 log, passage 7) — not the PI's; (2) §2.5 contains an 18-word Claude clause ("with road accessibility standing in
+  for discovery order…") kept inside the PI's passage-8C sentence (R2 log, C1). Both go to the PI (F49, F52).
+- **Budget arithmetic:** the PI's finished pieces (§2.1 287, §2.2 171, Test 1 133, 8B 39, F12 178, passage 7 91,
+  §2.5 58) = 957, so everything written in this session must fit in **≤ 463** words (Claude's text there now: 664).
+- **Numbers re-derived 13 Nov:** ladder = `best_auc = max(xgb, rf)` per experiment (E008 0.695 is RF; XGBoost alone
+  +0.026 / −0.021 for river / soil); E013 grid 4 × 3 = 12 configurations; 0.751 ± 0.013 over 20 seeds (XGBoost);
+  E218 Stage D = XGBoost only, 5 seeds, decimate 5: own 0.7106 → 0.7574, common 0.7052 → 0.7038; E217b common
+  background = one per seed, uniform over the frame, 5 × presences.
+- **New ledger items:** **C095** (§2.6 "E217 and E219 have no written design" is wrong — E217's decision rules are in
+  its README, E219's design is in `E218/DESIGN.md`; all entered git with results in `a433ab3`, only E224's design
+  first); **C096** (supplement Table S6 is typed by hand in `build_supplement.py` and four rows contradict the CSVs:
+  E218 B, E218 C, E218b, E220); **C097** (§3.4–3.5 and Figure 4 take the real-data dial from **E218b, 5 seeds**,
+  while Methods describes E220, 20 seeds; E220 has the same shape without the 0.0 → 0.1 dip; line 01 rule 3 asks
+  ≥ 7 seeds for a published AUC — session 2's F2 advice missed that rule).
+- **Decisions for the PI:** F47–F63 + F38 (sheet p. 7, all with defaults).
+- **Status:** waiting for the PI's first part. Nothing inserted; nothing committed.
+
+### Session 6 — §2.3 inserted (2026-11-13) — the experiment ladder
+
+- **PI text (Indonesian, received 2026-11-13):** "Tangga eksperimen. E007–E013 membentuk rangkaian pengembangan pipeline
+  yang menjadi objek pemeriksaan dalam penelitian ini, bukan tujuh hasil yang berdiri sendiri. Kolom Best AUC pada
+  Tabel 4 menunjukkan nilai terbaik dari XGBoost dan RandomForest pada tiap langkah: 0,659; 0,695; 0,664; 0,711; 0,725;
+  0,730; dan 0,768. Penambahan river_dist dari E007 ke E008 menaikkan best AUC sebesar 0,036, sedangkan penambahan
+  variabel tanah pada E009 menurunkannya sebesar 0,031. E010–E013 kemudian mengubah desain latar, dengan nilai terbaik
+  meningkat dari 0,711 menjadi 0,768. Pada E013, desain hybrid diuji melalui 12 kombinasi region_blend (0,0; 0,3; 0,5;
+  0,7) dan hard_frac (0,0; 0,15; 0,30)."
+- **PI decisions:** F47 (drop the supplement clause), F48 (keep +0.036 / −0.031 as best-AUC changes, Table 4),
+  F49 (keep passage 7's first two sentences, drop Claude's third).
+- **Translation (inserted at the head of §2.3, before Table 3):** "\paragraph{The experiment ladder.} E007--E013 form a
+  sequence of pipeline development that is the object of examination in this study, not seven stand-alone results. The
+  Best AUC column of Table 4 gives the higher of the XGBoost and Random Forest values at each step: 0.659, 0.695, 0.664,
+  0.711, 0.725, 0.730 and 0.768. Adding river_dist from E007 to E008 raised the best AUC by 0.036, whereas adding the
+  soil variables in E009 lowered it by 0.031. E010--E013 then changed the background design, and the best value rose
+  from 0.711 to 0.768. In E013 the hybrid design was tested over 12 combinations of region_blend (0.0, 0.3, 0.5, 0.7)
+  and hard_frac (0.0, 0.15, 0.30)."
+- **Choices inside translation (told to the PI):** "nilai terbaik dari XGBoost dan RandomForest" → "the higher of the
+  XGBoost and Random Forest values" (two values; for AUC best = higher); "Random Forest" spelled as in §3; the bold
+  "Tangga eksperimen." taken as a run-in label (`\paragraph`, 0 counted words) — PI to confirm or drop.
+- **Verified against Table 4 (`tab:progression`):** Best AUC column = 0.659 / 0.695 / 0.664 / 0.711 / 0.725 / 0.730 /
+  0.768, each = max(XGB, RF) of its row; 0.695 − 0.659 = +0.036; 0.664 − 0.695 = −0.031; grid 4 × 3 = 12
+  (`REGION_BLEND_GRID`, `HARD_FRAC_GRID`, E013 script).
+- **Deleted (Claude text, rule 6):** l. 249–251 opening (53 words, incl. "move the per-iteration detail to the
+  supplement", which was false — the supplement has no per-iteration detail; F47); "Two paragraphs of interpretation."
+  (4); the ladder paragraph (50); the E013 grid sentence (25); l. 282 "This pool-composition effect…" (21; F49).
+- **Nothing lost (compaction rule):** the hybrid's composition (TGB pool + regional quota + hard negatives) is defined
+  in Table 1 (`tab:keyterms`, "Background design") and in Table 3's E013 row; "initially read as evidence…" / "asks
+  whether that rise is real" is said in §3.1 (l. after Table 4) and in Figure 2's caption; the grid values and both
+  deltas are kept.
+- **Open flag (FS1):** the deleted opening held Table 3's only in-text citation and the provenance phrase "read from
+  the analysis scripts". Table 3 is now cited only in the supplement list. PI to decide: write a short clause, or let
+  Claude add a bare "(covariates: Table 3)" reference.
+- **Counts after insertion:** §2.3 244 → 192 (new paragraph ≈ 101 against a budget of 100); Methods 1,622 → **1,570**.
+  Compiled twice, no undefined references.
+
+### Session 6 — FS1, §2.3 title, F51 and the §2.4 opening inserted (2026-11-13)
+
+- **FS1 → (a), PI text:** "Table 3 merangkum kovariat tiap eksperimen sebagaimana dibaca dari skrip analisis." →
+  "Table 3 summarises the covariates of each experiment as read from the analysis scripts." Placed as §2.3's second
+  sentence (the position of the old Table 3 sentence) — placement told to the PI. Restores Table 3's in-text citation
+  and the provenance phrase.
+- **§2.3 title (PI):** shortened to "The experiment progression"; the run-in label "The experiment ladder." dropped
+  (it repeated the title). `\label{sec:progression}` unchanged, so every `\ref` still resolves.
+- **F51 (PI: approved):** §2.4 closing "This is also what makes the approach specifically archaeological…" deleted
+  (Claude text, 40 words, rule 6). PI's reason: covered by §1.3 and the §4.2 title. **Checked:** the idea is stated in
+  full in §4.2 (title + l. 670–671, "not the label set … the background design: a statement about where a survey could
+  plausibly have detected a site"), and its TGB half in §1.1 (l. 86); §1.3 does not state it. §4.2 is still Claude
+  text due for the Discussion rewrite (16–17 Nov) — the idea must stay there or it is lost (compaction rule).
+- **§2.4 opening, PI text (F50):** "Dalam rangkaian utama, road_dist tidak digunakan sebagai fitur pelatihan. Variabel
+  ini mengatur peluang penerimaan TGB, membentuk kolam kandidat latar hybrid, menentukan pembagian situs dekat dan jauh
+  dari jalan pada uji E014, serta menjadi proksi visibilitas dalam Test 1 dan Test 3." PI's reason for "dalam rangkaian
+  utama": E224 has an arm with `road_dist` as a feature.
+- **Translation (replaces Claude's "four jobs" sentence, 46 words):** "In the main series, road_dist is not used as a
+  training feature. It sets the TGB acceptance probability, forms the candidate pool of the hybrid background, defines
+  the split between sites near to and far from roads in the E014 test, and serves as a visibility proxy in Tests 1 and 3."
+  Choices: "Variabel ini" → "It"; "Test 1 dan Test 3" → "Tests 1 and 3"; the old cross-reference to §2.5 not carried
+  over (the PI did not write one; §2.5 follows directly).
+- **Verified in the scripts:** `road_dist` is a feature nowhere except E224's second arm — E007–E013 (Table 3), E014
+  (`FEAT_COLS` = terrain + river, `01_*.py` l. 65), E217 (`TERRAIN_COLS`/`FULL_COLS`, l. 81–82), E218–E223 (import
+  `FULL_COLS`), E224 (`FEAT_WITH_ROAD = base.FULL_COLS + ["road_dist"]`, l. 54). The four roles match Table 1 (TGB
+  decay by road distance; hybrid = TGB pool + quota + hard negatives) and the PI's Test 1 / Test 3 sentences.
+- **Flag (FS2):** "the main series" is not defined anywhere in the paper; the reader can resolve it only if the E224
+  paragraph in §2.6 says that one arm adds `road_dist` as a feature (F59). PI may keep it or name the exception.
+- **Side finding (C096 extended):** the S6 caption says "extending Table 2 of the manuscript"; the covariate table is
+  Table 3.
+- **Counts:** §2.3 192 → 205 (FS1 sentence 13); §2.4 258 → 223 (opening 51 against a budget of 40; closing −40);
+  Methods **1,548**. Written this session so far 165 words; to reach ≤ 1,420, §2.5's clause plus every §2.6 piece still
+  to write must total **≤ 316** words (the sheet's allocation for them was 323). Compiled twice, no undefined references.
+
+### Session 6 — F52 and FS2 (2026-11-13)
+
+- **F52 (PI: drop):** the Claude clause "with road accessibility standing in for discovery order (sites far from roads
+  stand in for sites found late)" (18 words, kept 22 Oct under R2 log C1) deleted from §2.5 (rule 6). PI's reason:
+  the claim that far-from-road sites stand for late-found sites is too strong an assumption; his own sentence already
+  says the split reflects accessibility, not time. The sentence now matches his 8C text exactly ("… diuji menggunakan
+  situs yang berjarak > 1 km, sehingga pemisahan data mencerminkan perbedaan aksesibilitas, bukan perbedaan waktu").
+  No number or definition lost.
+- **FS2 (PI):** "the main series" stays in §2.4; the exception is to be stated in the E224 paragraph of §2.6 (one arm
+  adds `road_dist` as a feature). Carry into the E224 text (F59).
+- **Counts:** §2.5 58 → 40; Methods **1,530**. Every §2.6 piece still to write (Claude text there now: 426) must total
+  **≤ 316** words. Compiled twice, no undefined references.
+
+### Session 6 — §2.6 opening inserted (2026-11-13) — F53, C095
+
+- **PI text:** "Delapan eksperimen E217–E224 memiliki desain tertulis dengan aturan keputusan. Namun, hanya desain E224
+  yang tercatat di Git sebelum eksperimen dijalankan; desain E217–E223 baru masuk bersama hasilnya." PI's note: having
+  a written design and being recorded before the run are kept apart on purpose.
+- **Translation (replaces Claude's opening, 50 words, incl. the false "E217 and E219 have no written design"):** "The
+  eight experiments E217--E224 have written designs with decision rules. However, only the design of E224 was recorded
+  in Git before the experiment was run; the designs of E217--E223 were added only together with their results."
+  Choices: "baru masuk bersama hasilnya" → "were added only together with their results"; "Git" kept as written.
+- **Verified:** written designs with decision rules — E217 README "Pre-registered decision rules (locked before
+  running)"; E218 and E219 in `E218_evaluation_artefact/DESIGN.md` (E218: T1 prediction and its two outcomes; E219:
+  "Outcome | Consequence" table, l. 83); E220–E224 each a `DESIGN.md`. Git: every E217–E223 file first appears in
+  `a433ab3` (2026-07-30) together with the results; E224 design `d4f44af` (2026-08-03 11:55) before its first results `c826b40` (12:03; README and full runs
+  `a1f5cc4`, 12:10). "Pre-registered" now appears only for E235 (§3.10), as C082 requires.
+- **Deleted (Claude, rule 6):** "The eight experiments E217--E224 are the paper's centrepiece." (rhetoric, no fact
+  lost) and the rest of the old line. **C095 → fixed in text** (ledger to close at session end).
+- **Counts:** opening 50 → 36 (budget 30); §2.6 604 → 590; Methods **1,516**. The remaining §2.6 pieces (lattice,
+  E217, E218, dial, E221, E223, E224; F38 one-liner deleted by default) must total **≤ 279** words. Compiled twice,
+  no undefined references.
+
+### Session 6 — lattice paragraph inserted (2026-11-13), reproduction sentence held (FS3)
+
+- **PI text:** "Pada E217–E224, titik latar diambil dari kisi raster yang dijarangkan 10 kali (sekitar 300 m), bukan dari
+  koordinat kontinu dengan rejection sampling seperti pada E007–E013. Satu kisi bersama memungkinkan perbandingan latar
+  yang setara dan menjaga benchmark faktorial tetap terjangkau, tetapi membuat AUC absolut kedua rangkaian tidak dapat
+  dibandingkan langsung. Uji kisi 150 m pada XGBoost dengan lima seed mempertahankan kenaikan random ke hybrid pada
+  latar sendiri (0,711 menjadi 0,757), tetapi tidak pada latar bersama (0,705 menjadi 0,704). Cek reproduksi E217
+  menghasilkan AUC 0,750 (asli 0,751) dan fraksi hard negative 0,623 (asli 0,62)."
+- **Inserted (first three sentences; replace Claude's lattice paragraph, 166 words):** "In E217--E224, background
+  points are drawn from a raster lattice decimated tenfold (about 300 m), not from continuous coordinates by rejection
+  sampling as in E007--E013. A single shared lattice allows backgrounds to be compared on an equal footing and keeps
+  the factorial benchmark tractable, but makes the absolute AUCs of the two series not directly comparable. A 150 m
+  lattice test with XGBoost and five seeds keeps the random-to-hybrid rise on own backgrounds (0.711 to 0.757) but not
+  on the common background (0.705 to 0.704)." Choices: "dijarangkan 10 kali" → "decimated tenfold"; "perbandingan latar
+  yang setara" → "backgrounds compared on an equal footing"; "terjangkau" → "tractable"; "latar sendiri" → "own
+  backgrounds".
+- **Verified:** `DECIMATE = 10` (E217 `01_maxent_benchmark.py` l. 69, "~300 m lattice"); E218 Stage D
+  (`e218_stageD_decimation.csv`, decimate 5, XGBoost, 5 seeds): own 0.7106 → 0.7574, common 0.7052 → 0.7038.
+- **Held — FS3 (the fourth sentence):** the E217 "Step 0" table has three rows and its 0.750 is E217b's own-background
+  value (`e217b_auc_own.csv` 0.7497; the same run as the §3.2 decomposition), while E217's run 01 gives **0.742** for
+  the same cell (`e217_summary.csv`); the omitted row is E007, 0.670 against 0.659 (0.675 with E007's 2 km buffer).
+  The hard-negative 0.623 is run 01 (mean of 30 runs) and is exact. Citing only the two closest values reads as
+  selective. **Claude's error:** the session-6 fact sheet quoted the README's 0.750 without checking the CSVs; row
+  corrected in `FACTS_S6_METHODS_2R.md`. Options for the PI: drop the sentence (recommended — not in the old text, so
+  nothing is lost, and it frees 19 words), or rewrite it with all three rows.
+- **Flag FS4:** the old text named E218 as the experiment that ran the 150 m test; this is now the only place the
+  test appears in the paper. Suggest "(E218)" (1 word) for traceability.
+- **Nothing lost:** the old sentence "The quantities we interpret are therefore within-benchmark contrasts (design
+  against design, own against common, under identical folds), not the absolute levels" is covered by the PI's clause
+  (absolute AUCs not comparable) and by §1.3 l. 158 ("the same designs, the same folds, scored both on their own
+  background and on a common one"). "The conclusion does not depend on the lattice" is carried by the numbers.
+  The rhetorical first sentence ("One deviation … must be stated before the results") dropped.
+- **Counts:** lattice paragraph 85 words (budget 105); §2.6 590 → 509; Methods **1,435**. The pieces still to write
+  (E217, E218, dial, E221, E223, E224, plus FS3 if kept) must total **≤ 194** words, assuming the F38 one-liner is
+  deleted. Compiled twice, no undefined references.
+
+### Session 6 — FS3, FS4 and the E217 paragraph (2026-11-13)
+
+- **FS3 (PI: drop):** the E217 reproduction sentence is not inserted. PI's reason: 0.750 does not represent the whole
+  check, and all three rows would lengthen the paragraph without being needed to explain the lattice deviation.
+- **FS4 (PI: add):** "A 150 m lattice test (E218) with XGBoost …" — the test is traceable to its experiment.
+- **E217, PI text (F56):** "E217 — benchmark latar bersama. Tiga desain latar dari E007–E013 ditarik pada kisi dan
+  diuji dengan dua set fitur, tiga algoritma, lima seed, serta lima fold blok spasial berukuran 0,45°. Pada E217b,
+  setiap seed juga dinilai pada satu latar bersama yang seragam di seluruh wilayah studi, berukuran lima kali jumlah
+  situs, dengan fold yang sama."
+- **Translation (replaces Claude's E217 paragraph, 54 words):** "\paragraph{E217 -- common-background benchmark.} The
+  three background designs of E007--E013 are drawn on the lattice and tested with two feature sets, three algorithms,
+  five seeds and five spatial-block folds of 0.45°. In E217b, each seed is also scored on one common background,
+  uniform over the whole study area and five times the number of sites in size, with the same folds." Label kept as
+  before (the PI's label translates to the same words).
+- **Verified (E217 scripts):** `BLOCK_SIZE_DEG = 0.45`, `N_FOLDS = 5`, `N_SEEDS = 5` (`01_maxent_benchmark.py`
+  l. 65–79); feature sets `terrain` (5) and `terrain_river` (6) (l. 81–83); E217b: one common evaluation background
+  per seed, `draw_random(frame_all, len(pres) * EVAL_RATIO)` with `EVAL_RATIO = 5` (`02_matched_evaluation.py` l. 52,
+  147–149) = 1,890 points for 378 sites, scored on the base folds. Algorithms named in §2.2 (l. 234–237).
+- **Flag FS5:** the old paragraph named the two feature sets (terrain alone, 5 variables; terrain + river, 6); the PI's
+  "two feature sets" does not. §3.2 reports the river effect (+0.0424) and "terrain features alone", so Methods should
+  say what the two sets are (compaction rule: procedural information stays). Suggest ~5 words.
+- **Note:** "E217b" appears nowhere else in the paper (§3.2 describes the same run without the name); E217b's fourth
+  training design (random with the 2 km site buffer, for the buffer ablation) is not in Results, so not needed here.
+- **Counts:** E217 paragraph ~58 (budget 40); §2.6 514; Methods **1,440**. With the F38 one-liner deleted, E218, dial,
+  E221, E223 and E224 must total **≤ 135** words (sheet allocation 148), ≤ 130 if FS5 is added. Compaction candidate
+  for the PI: passage 8B in §2.4 (39 words, says why `road_dist`'s roles are described in Methods — no number,
+  definition or limit). Compiled twice, no undefined references.
+
+### Session 6 — FS5, passage 8B deleted, E218 paragraph inserted (2026-11-13)
+
+- **FS5 (PI: yes):** "terrain (lima variabel) dan terrain ditambah river_dist (enam variabel)" → E217 sentence now
+  reads "tested with two feature sets (terrain, five variables; terrain plus river_dist, six variables), three
+  algorithms, …". Punctuation (parentheses, semicolon) chosen so the list stays readable.
+- **Passage 8B deleted (PI decision, his own text, 39 words):** "Because the variable used to build the background can
+  also affect the reported metric values, the role of road_dist … needs to be explained here, in the Methods, together
+  with the other covariates." PI's reason: covered by the AUC/TSS paragraph of §2.2 (l. 242–244: both metrics measure
+  discrimination against the background supplied; values cannot be read without naming the evaluation background) and
+  by the four roles in §2.4; he will not sacrifice experiment information to keep a sentence about why a topic is
+  discussed. No number, definition or limit lost.
+- **E218, PI text:** "E218 — pemisahan artefak. Pada tahap A, tiga desain latih dibandingkan pada empat latar evaluasi
+  tetap: seragam, TGB, hybrid, dan berstrata spasial. Eksperimen ini menggunakan tiga algoritma dan 20 seed. Kinerja
+  dinilai dengan AUC, TSS, dan indeks Boyce kontinu; Boyce dihitung terhadap sampel ketersediaan seragam yang tetap.
+  Prediksi yang diuji adalah bahwa, jika artefak evaluasi memang nyata, hybrid hanya akan unggul pada latar evaluasi
+  hybrid."
+- **Translation (replaces Claude's E218 paragraph, 30 words):** "\paragraph{E218 -- isolating the artefact.} In Stage A,
+  three training designs are compared on four fixed evaluation backgrounds: uniform, TGB, hybrid and spatially
+  stratified. The experiment uses three algorithms and 20 seeds. Performance is assessed with AUC, TSS and the
+  continuous Boyce index; Boyce is computed against a fixed uniform availability sample. The prediction under test is
+  that, if the evaluation artefact is real, the hybrid design will lead only on the hybrid evaluation background."
+  Choices: "hybrid" (noun) → "the hybrid design"; "prediksi yang diuji" → "the prediction under test".
+- **Verified:** `EVAL_KINDS = ["uniform", "tgb", "hybrid", "stratified"]`, `N_SEEDS_MAIN = 20`, `ALGOS =
+  base.ALGORITHMS` (`01_artefact_robustness.py` l. 53–57); stratified = 5 km cells (`draw_stratified`, l. 198);
+  Boyce = continuous index with `availability = evals["uniform"]` for every design (l. 71–148, 233); prediction =
+  `E218/DESIGN.md` §T1 ("the hybrid design should win only when it is evaluated against hybrid-like negatives",
+  written 2026-07-27). "Stage A" matches the E218 A/B/C/D rows of supplement Table S6.
+- **Side note (not acted on):** the continuous Boyce index is defined in Table 1 but no source is cited anywhere and
+  `references.bib` has no Hirzel et al. (2006); the E218 script cites it in its docstring. For the PI to decide.
+- **Counts:** E218 70 words (budget 35); §2.4 223 → 184; §2.6 562; Methods **1,449**. With the F38 one-liner deleted,
+  dial, E221, E223 and E224 must total **≤ 96** words (sheet allocation 113). Repetition candidates (PI's own text, for
+  his decision): the hard-negative definition at the head of passage 7 repeats Table 1 (~15 words); the seven Best AUC
+  values in §2.3 repeat Table 4 (~10). Compiled twice, no undefined references.
+
+### Session 6 — F62-A, two repetition cuts, dial paragraph translated (2026-11-13) — dial **NOT YET INSERTED**
+
+- **F62 → A (PI):** §3.4–3.5 and Figure 4 stay on E218b; Methods names E218b as their source and E220 as the 20-seed
+  repetition on the same folds. PI's reasons: provenance stays transparent without changing integrated results, and
+  the comparison with E236 (same E218b configuration, five seeds) is kept. PI's own caution: E218b's 5 seeds miss the
+  ≥ 7-seed floor; E220 meets it but is the repetition, not the figure's source, and shows no initial dip — the wording
+  must not let a reader think Figure 4 comes from the 20-seed run. **C097 → resolved by A** (close at session end).
+- **Repetition cut 1 (PI-approved, his passage 7):** "In this study, hard negatives are defined as points at a
+  standardised environmental distance (z) of 2--5 from the mean site environment (Table 1); although the targeted
+  proportion in the hybrid design is 30%, the realised proportion reached 0.62." → "Although the targeted proportion of
+  hard negatives (z of 2--5; Table 1) in the hybrid design is 30%, the realised proportion reached 0.62." The z range
+  is kept (4 words) because the next sentence uses "z ≥ 2"; the full definition is Table 1's "Hard negatives" row.
+- **Repetition cut 2 (PI-approved, his §2.3):** the seven Best AUC values removed from the Table 4 sentence ("… at
+  each step."); they stay in Table 4 (and Table 3). +0.036, −0.031 and 0.711 → 0.768 stay in the text.
+- **Dial, PI text (F62-A):** "Dial hard_frac pada data nyata. Pada rancangan hybrid, 11 nilai hard_frac (0–1; interval
+  0,1) diuji. E218b (5 seed × 3 algoritma) menjadi sumber angka §3.4–3.5 dan Gambar 4; E220 mengulanginya (20 seed × 3
+  algoritma), menilai latar sendiri dan latar seragam bersama pada fold yang sama, serta menerapkan aturan R-own,
+  R-common, R-Boyce dan uji Wilcoxon bertanda."
+- **Translation proposed (PI asked to agree the English before insertion):** "\paragraph{The hard_frac dial on real
+  data.} In the hybrid design, 11 values of hard_frac (0 to 1 in steps of 0.1) are tested. E218b (5 seeds × 3
+  algorithms) is the source of the numbers in Sections 3.4--3.5 and Figure 4; E220 repeats it (20 seeds × 3
+  algorithms), scores the own background and a common uniform background on the same folds, and applies the rules
+  R-own, R-common and R-Boyce and Wilcoxon signed-rank tests." (68 words; 56 without the last clause.)
+- **Flag FS6:** R-own / R-common / R-Boyce and the Wilcoxon tests appear nowhere else in the paper or in the
+  supplement (grep 13 Nov) — undefined labels and a procedure with no reported result. Definitions (E220 `DESIGN.md`
+  l. 22–27, 63–66): R-own = pick the `hard_frac` with the highest own-background AUC (the original criterion);
+  R-common = highest common-background AUC, cross-fitted over two halves of the seeds; R-Boyce = highest Boyce;
+  Wilcoxon signed-rank on the headline paired contrasts. §3.4 already defines the criterion and the selection cost in
+  its own words. Recommended: drop the last clause (nothing lost — never in the manuscript before).
+- **Flag FS7:** the §3.4 dip (0.0071 between 0.0 and 0.1) is a 5-seed feature that the 20-seed repetition does not
+  show (E220 own AUC 0.7071 → 0.7113). Not disclosing that after naming E220 would read as suppressing it. Suggest one
+  short sentence in §3.4 next to the dip (Results, outside the Methods cap), written by the PI.
+- **Counts:** §2.3 205 → 180; Methods **1,424** (dial not yet in). With the F38 one-liner deleted, dial, E221, E223
+  and E224 must total **≤ 121** words: dial 56 (or 68) leaves 65 (or 53) for E221, E223, E224 (sheet allocation 78).
+  Compiled twice, no undefined references.
+
+### Session 6 — paused 2026-11-13 (PI), resumes Monday 2026-11-16
+
+- **Stopped by the PI** before the dial paragraph was agreed. Nothing half-inserted: the tex compiles clean (×2,
+  0 undefined), and every insertion above is complete.
+- **Claude text still in §2.6 (rule 6, to replace or delete on Monday):** E220 paragraph (l. 320–321, 32 words),
+  E221 (l. 323–324, 20), the E222 one-liner (l. 326–327, 24; F38), E223 (l. 340–341, 26), E224 (l. 343–344, 22) =
+  124 words; the E222 label "synthetic ground truth" is also Claude's (F60).
+- **Open on Monday:** the dial English + FS6 (recommended: drop the R-own/R-common/R-Boyce/Wilcoxon clause); FS7
+  (the PI's §3.4 sentence on the dip); E221, E223 (F57, F58; §3.2 term change needs the PI's permission), E224 (F59 +
+  FS2); defaults F38, F54, F60; length ≤ 1,420 (recount: 1,424 now); then close C097.
+- **Ledger:** C095 closed (fixed in text); C097 decided A, closes on insertion; C096 open (before freeze, F63).
+- Handoff: `docs/HANDOFF_20261116.md`.
