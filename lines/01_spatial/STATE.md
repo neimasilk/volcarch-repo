@@ -3,8 +3,8 @@
 **Updated:** 2026-11-16 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
 
 > ## 🟠 16 Nov — **P2 session 6 DONE in structure, Methods 1,419 (≤ 1,420) — but five pieces are ChatGPT's and must be rewritten by the PI (C098)**
-> - **Checkpoint `6ff7aa8`** = the 13 Nov state (PI's permission). Today's work is **not committed** (see the provenance
->   point below).
+> - **Checkpoint `6ff7aa8`** = the 13 Nov state (PI's permission). The 16 Nov work is commit **`3edd070`** (PI's yes, 16 Nov),
+>   with the provenance tags below.
 > - **Inserted (translated; ⚠ the PI confirmed the same day that FS7, E221, E222 label, E223, E224 were composed by
 >   ChatGPT — tagged `AI-COMPOSED-REWRITE`; the dial paragraph's provenance is under the PI's check, `PROVENANCE-CHECK`):** dial paragraph (FS6 version, 54 words; E218b = source of §3.4–3.5 and Figure 4,
 >   E220 = 20-seed repetition) → **C097 closed**; FS7 in §3.4 (E220 shows no dip: 0.7071 → 0.7113, then higher at every
