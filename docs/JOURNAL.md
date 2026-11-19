@@ -12160,3 +12160,10 @@ tidak ada dari Go Frendi.
   sebelum 25 Nov; PI menyetujui setiap potongan.
 - **Deklarasi AI harus menambah:** ChatGPT membetulkan ejaan/tata bahasa sebagian draf Indonesia PI (+ putuskan soal STT).
 - Log: `papers/P2_settlement_model/PI_PROSE_LOG_R3.md` "Session 7". Handoff `docs/HANDOFF_20261120.md`; 17 Nov diarsipkan.
+- **Tambahan malam 19 Nov — persiapan sesi 8 + handoff:** lembar fakta `rewrite_r3/FACTS_S8_C098.md` dan lembar tulis
+  `LEMBAR_TULIS_S8_20261120.docx` (`build_writing_sheet_s8.py`) untuk lima bagian C098 (FS7, E221, label E222, E223,
+  E224; FS8 dan F64 ikut) + cek asal paragraf dial (judulnya memakai idiom "dial", R1-4). Semua angka dihitung ulang dari
+  berkas mentah (E220 own 0,7071 → 0,8422 naik 10/10 langkah; E221 405 = 45 pasangan × 3 desain × 3 algoritma; E223a 12
+  sel × 20 seed; E224 120 run). Keputusan PI: speech-to-text tidak perlu disebut di deklarasi AI; urusan TTS/STT
+  dikerjakan PI di tempat lain. Commit `e386b9c` (sesi 7) dan `67eea6b` (persiapan sesi 8 + handoff), belum di-push.
+  Sesi berikutnya 20 Nov: mulai dari `docs/HANDOFF_20261120.md`.

@@ -16,8 +16,9 @@
 >   withdrawn (+0.0510 from raw cells). Compile ×2 clean, **37 pp.**
 > - **⚠ Length:** Discussion as read 995 (old 980). Rough PDF count of the whole manuscript ≈ 12,056 → probably ~500
 >   over 11,500. **Owed by Claude before 25 Nov:** official count + repetition-only cut list (PI approves each cut).
-> - **AI declaration must add:** ChatGPT spelling/grammar correction of some of the PI's Indonesian drafts (+ decide on
->   speech-to-text).
+> - **AI declaration must add:** ChatGPT spelling/grammar correction of some of the PI's Indonesian drafts
+>   (speech-to-text: no mention, PI 19 Nov).
+> - **Commits (not pushed):** session 7 `e386b9c`; session 8 prep + handoff `67eea6b`.
 > - **Next, 20 Nov:** the five C098 pieces (FS7, E221, E222 label, E223, E224; FS8 + F64 folded in) + dial check
 >   (its title's "dial" is the only visible R1-4 idiom). **Prepared 19 Nov:** `rewrite_r3/FACTS_S8_C098.md` +
 >   `LEMBAR_TULIS_S8_20261120.docx` (numbers re-derived from raw files). Speech-to-text needs no mention in the AI
