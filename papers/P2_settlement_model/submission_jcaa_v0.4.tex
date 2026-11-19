@@ -497,7 +497,9 @@ The configuration with the highest own-background AUC therefore has the lowest c
 
 Priority maps remain unstable.
 Robust-core to contingent-fringe density ratios are $2.54$, $8.51$ and $5.30$ (Random Forest, XGBoost and MaxEnt); the top decile turns over by $41.6$--$54.8$~\% between seed pairs; two disjoint five-seed ensembles agree at a Jaccard overlap of $0.70$--$0.77$, against $0.76$--$0.86$ on the compiled records.
-The fringe holds only 5, 15 and 5 sites, so the ratios indicate a direction rather than a precise size.
+% F77 (19 Nov, PI yes): counts reordered to match the Random Forest, XGBoost, MaxEnt order of the sentence above
+% (E236 D_e221: RF 15, XGBoost 5, MaxEnt 5); was "5, 15 and 5".
+The fringe holds only 15, 5 and 5 sites, so the ratios indicate a direction rather than a precise size.
 
 The elevation control points the same way in both sets.
 Below 1,000~m the near $-$ far suitability difference is $+0.046$ for the random and TGB designs and $+0.060$ for the hybrid, against $+0.049$, $+0.049$ and $+0.060$ on the compiled records; only the hybrid meets the pre-registered SPECIFIC criterion, the summary across the three designs is inconclusive, and the two sensitivity definitions exchange their labels between the sets.
@@ -671,59 +673,91 @@ The quota design also fails, both on World C, the regime of uneven survey effort
 
 \subsection{Hold the evaluation background fixed}
 
-The central methodological finding is that a background-design comparison is not identified unless the evaluation background is held fixed across the designs being compared, and that the artefact this produces is large enough to masquerade as a result.
-How much real gain survives the correction depends on the presence data: the redesign gain is $-0.014$ AUC on the compiled records and about $+0.05$ on the cleaned sites (Section~\ref{sec:presence}).
-The inflation that a common background removes does not depend on the data: it is $+0.037$ on the compiled records (60/60 cells) and $+0.041$ on the cleaned sites (54/60).
-We are not the first to observe that background choice drives reported performance \citep{phillips2009, lobo2008, hijmans2012}; what we contribute is the mechanism (a selection criterion with no interior optimum, Section~\ref{sec:nooptimum}) and a direct quantification of the inflation it produces (for the hybrid design, all 240 synthetic runs and 60/60 and 54/60 real seed$\times$algorithm cells on the two presence sets).
-The practical recommendation follows directly: \emph{report background designs on a common evaluation background, and state the evaluation availability domain of every metric}.
-This is the accessible-area requirement of \citet{barve2011} applied to evaluation rather than to fitting: the domain over which a metric is computed is part of the metric, and a number reported without it cannot be compared with another.
-We learned this from our own model.
+% PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, session 7, §4.1 third version). Typed by the PI in
+% Indonesian; ChatGPT corrected spelling and grammar only (PI, 19 Nov; checked against the PI's raw typed text the same
+% day: spelling, punctuation, signs and the citation placeholder only); translated by Claude. Flags H1-H4 at default.
+% Replaces the Claude-drafted §4.1 (v0.2-v0.3 + K1 edits), deleted under rule 6.
+In E007--E013, the AUC rise of $+0.092$ cannot be taken as an effect of background design alone.
+The features changed as well, and adding \texttt{river\_dist} alone contributes $+0.042$ when the models are evaluated on a common background (Section~\ref{sec:artefact}).
+For this reason, design comparisons need to use the same evaluation background.
+On the compiled records the redesign gives $-0.0142$ on the common background, though $+0.0316$ on its own background.
+On the cleaned sites the gain on the common background is $+0.0510$ (interval [$+0.039$, $+0.063$], 29 of 30 cells positive; Section~\ref{sec:presence}).
+So the design gain depends on the presence data.
+By contrast, the inflation of the hybrid score when it is evaluated on its own background appears in 60 of 60 cells on the compiled records, 54 of 60 cells on the cleaned sites and 240 of 240 synthetic runs.
+On the cleaned sites the own-background criterion also leads, on average, to the configuration with the lowest common-background score.
+The literature has discussed how the availability area, the background points and sampling bias affect AUC \citep{lobo2008, barve2011, phillips2009, hijmans2012}.
+Therefore, state the availability domain of every metric, and do not treat an own-background score as the sole evidence that a design is better.
 
 \subsection{The archaeological content is in the background}
 
-What makes a presence--background model archaeological, rather than a generic classifier run on coordinates, is not the label set.
-It is the background design: a statement about where a survey could plausibly have detected a site had one been present.
-That is what TGB and hybrid designs encode, and it is why they are archaeological choices rather than sampling conveniences.
-The sharp corollary, which this paper exists to state, is that because the archaeological content lives in the background, and because the model was evaluated against that same background, the very thing that made the design archaeological is what contaminated its evaluation.
-
-\subsection{A suitability surface is not a discovery map}
-
-The output is a suitability surface with declared limits, not a map of where sites are.
-Low suitability does not mean `buried' or `destroyed'; high suitability does not mean `a site is there' (Section~\ref{sec:taxonomy}).
+% PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, session 7, §4.2). Typed by the PI in Indonesian and sent as
+% typed (no other AI); translated by Claude. J1 "In our view", J2 unchanged. Carries F51 (formerly the close of §2.4).
+% Replaces the Claude-drafted §4.2, deleted under rule 6.
+In our view, the archaeological character of a presence--background model is determined not mainly by the site labels it uses but by its background design.
+That design reflects assumptions about where an archaeological survey can find or detect sites.
+The choice of background points is therefore not merely a technical matter of sampling but part of an archaeological decision.
+TGB and hybrid designs carry different assumptions about the pattern of survey effort and the detectability of sites.
+Yet when the model is then evaluated against a background shaped by the same assumptions, that archaeological decision also shapes its measured performance.
+The element that gives the model its archaeological context can thus also become a source of bias in its evaluation.
 
 \subsection{Implications for heritage management in East Java}
 
-Under Indonesia's Cagar Budaya framework (UU 11/2010), surveys by the regional heritage preservation office (for East Java, Balai Pelestarian Kebudayaan Wilayah XI, until 2022 the Balai Pelestarian Cagar Budaya, BPCB) inform permitting and rescue prioritisation.
-A suitability surface could in principle support that workflow, but only under two conditions this study makes explicit.
-First, because priority maps turn over by $28$--$47\%$ between seeds (Section~\ref{sec:prioritymaps}), a single-seed map is not a defensible basis for a permit; the seed-ensemble protocol (at least seven seeds, with the agreement between disjoint ensembles reported) is a precondition for operational use.
-Second, because the model reports suitability and not presence, the robust core ($1.9$--$5.6\times$ the density of records in the fringe on the compiled records, $2.5$--$8.5\times$ on the cleaned sites) is a prioritisation aid, not a prediction: it ranks where to look, not what will be found.
+% PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, session 7, §4.4). Typed by the PI in Indonesian and sent as
+% typed (no other AI); translated by Claude. K1 8.8 -> 8.5 (E236 D: 8.51), K2 cross-references, K3 length accepted.
+% F75: the former §4.3 "A suitability surface is not a discovery map" (Claude text, 2 sentences) is removed as a
+% subsection; its core is now the PI's buried/destroyed sentence below. Replaces the Claude-drafted §4.3 and §4.4,
+% deleted under rule 6.
+For heritage management in East Java, priority maps can help the Balai Pelestarian Kebudayaan (BPK) Wilayah XI decide which areas need further attention within the framework of Law No.~11 of 2010 on Cultural Heritage (Cagar Budaya).
+We would not, however, treat these maps as a definite guide to where sites are.
+The results change between seeds: the top decile turns over by $28$--$47\%$ on the compiled records and by $42$--$55\%$ on the cleaned sites (Sections~\ref{sec:prioritymaps} and~\ref{sec:presence}).
+Two five-seed ensembles that share no seed still agree, with a Jaccard overlap of $0.76$--$0.86$ and $0.70$--$0.77$ respectively.
+The maps should therefore be used as ensembles, with seven seeds as a minimum rather than as a guarantee that the result is stable.
+The robust core can help to set priorities, because its density of known sites is $1.9$--$5.6$ times that of the fringe on the compiled records and $2.5$--$8.5$ times on the cleaned sites.
+Even so, the core is a prioritisation aid, not a prediction.
+Low suitability does not mean that a site is buried or destroyed, and high suitability does not prove that a site is present (Section~\ref{sec:taxonomy}).
+These limits need to be understood before the maps are used to support preservation decisions.
 
 \subsection{The corrected protocol}
 
-We summarise the protocol that follows from the above, which is the constructive contribution of this study:
-
-\begin{enumerate}
-  \item \textbf{Hold the evaluation background fixed} when comparing background designs; report own-background numbers only alongside common-background numbers.
-  \item \textbf{Declare the availability domain} of every metric (background design, benchmark, selection rule).
-  \item \textbf{Seed-ensemble priority maps} (at least seven seeds) and report the agreement between ensembles that share no seed; report a robust core and contingent fringe, never a single-seed map.
-  \item \textbf{Do not let the selection criterion decide where to stop}: because it has no interior optimum, justify where to stop varying a background-design parameter on external grounds, not by the criterion's own maximum.
-\end{enumerate}
+% PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, session 7, protocol). Typed by the PI in Indonesian and sent
+% as typed (no other AI); translated by Claude. L1 prose kept; L2 "a series of design experiments"; L3 unchanged;
+% L4 two repetitions cut (step 1 rationale = §4.1; "seven seeds alone do not guarantee stability" = §4.3), logged.
+% Replaces the Claude-drafted lead-in and four bold-headed items, deleted under rule 6.
+The protocol we recommend consists of four steps.
+First, when comparing background designs, use the same evaluation background.
+Second, state the availability domain used for every metric and every selection rule.
+Third, use an ensemble of at least seven seeds as a minimum, then check the agreement between two ensembles that share no seed.
+Fourth, do not use the selection criterion to decide when a series of design experiments should stop; the decision to stop must rest on considerations outside that criterion.
 
 \subsection{Limitations}
 \label{sec:limitations}
 
 \begin{enumerate}
-  \item \textbf{Calibration gap between synthetic and real.} At a hard-negative share of 0.30 (the largest tried in E013) the selection criterion picks hybrid on real data but random on synthetic data, so the synthetic worlds do not reproduce the real-data selection behaviour there. This limits transferring the E222 conclusions back to the real case.
-  \item \textbf{The truth-slope sign is regime-contingent}: negative on real data, positive on synthetic. We do not claim `hard negatives are always bad.'
-  \item \textbf{Four synthetic regimes are not a universal result.} Across the four worlds (road-bias, misspecified, regional-bias, balanced-regional-truth; $n \approx 300$--$500$), no background design exceeded uniform on truth recovery by a meaningful margin (aggregate difference $\approx -0.0004$ AUC; in the two road-bias and misspecified surfaces TGB scored above random in 27/60 runs). This is not a refutation of target-group background in general \citep{phillips2009}; it is a result for the regimes and sample sizes tested.
-  \item \textbf{A detection floor of $\sim +0.03$} at $n=378$: smaller effects are indeterminate, not absent (Section~\ref{sec:ci}). The cleaned subset has 161 sites, so its floor is larger; the interval reported for its redesign contrast is over seeds, not over sites.
-  \item \textbf{The Boyce index is a direction check, not a selector.} It tracks the truth only loosely (median rank correlation $+0.50$ with map agreement and $+0.54$ with true AUC, E222), so we use it only to confirm direction.
+  % PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, Limitations part (a)). Dictated by the PI (speech-to-text),
+  % spelling and signs corrected by ChatGPT (PI's account; the PI's dictation matches it); translated by Claude.
+  % Repetition-only cuts approved by the PI: item 2 definitional sentence (§3.4) and cleaned-set values (§3.3); item 3
+  % per-world values (§3.6). Item 2 "it" made explicit as "the common-background AUC" after the cut. Replaces the
+  % Claude-drafted items 1-3 (bold heads included), deleted under rule 6.
+  \item At a hard-negative share of 0.30, the selection criterion on the real data chooses the hybrid design, at a cost of $+0.0044$. The synthetic experiments give a different result: of 60 cases, random is chosen 50 times and TGB 10 times, while hybrid is chosen in none. This difference shows that the calibration between the synthetic experiments and the real data is still limited.
+  \item The direction in which AUC changes also depends on the regime tested. In the synthetic data, the true AUC rises by $+0.0764$ when the hard-negative share is raised from 0 to 1.0. On the compiled records the common-background AUC falls from 0.6991 to 0.6018. The pattern on the cleaned sites is not monotonic and does not follow the pattern of the synthetic experiments (Section~\ref{sec:presence}).
+  \item Conclusions about TGB must also be limited to the conditions actually tested (Section~\ref{sec:tgbnull}). Because each world uses only about 300--500 presences, these results cannot be taken as a rejection of TGB in general \citep{phillips2009}.
+  % PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, Limitations part (b)). Dictated by the PI with /voice and
+  % sent as dictated; translated by Claude. New item F73 (+ F15), placed next to the TGB item. N3: "E224 failed, and"
+  % (the dictation said "because"; §3.6: failed on the primary metric, the unclean manipulation is a caveat). N4: the
+  % +0.49 value cut as a repeat of §3.6.
+  \item The TGB null remains unexplained (Section~\ref{sec:tgbnull}). E224 failed, and its manipulation of \texttt{road\_dist} was not clean. The result is therefore recorded as failed, not as a refutation of the explanation. A cleaner test of TGB requires a survey-effort surface orthogonal to terrain, and this remains future work.
+  % PI prose 2026-11-19 (Limitations part (b), items 4-5). N1 "0,08" = +0.008; N2 "rank" and "(E222)"; N4 the upper
+  % bounds cut as a repeat of §3.7. Replaces the Claude-drafted items 4-5 (bold heads included), deleted under rule 6.
+  \item With a sample of 378 presences, effects smaller than about $+0.03$ cannot yet be ruled out (Section~\ref{sec:ci}). On the cleaned set, which has only 161 sites, the detection floor is larger, and its interval is computed over seeds, not over sites.
+  \item The Boyce index is also not strong enough to select a design: its median rank correlation is only $+0.50$ with map agreement (Jaccard) and $+0.54$ with true AUC (E222).
   % PI prose 2026-10-21 (passage 3b); replaces the v0.2 "n = 2 in the non-volcanic arm" item.
   \item Above about 1,000~m (the limit shifts between 800 and 1,200~m, depending on the minimum area used), \textbf{elevation and proximity to a Quaternary volcanic centre cannot be adequately separated} in the study area; the model's prediction pattern there, including the high-elevation fringe in Figure~\ref{fig:priority}, therefore cannot be attributed specifically to either factor (Section~\ref{sec:elevation}).
-  \item \textbf{The two-stage `suitable but absent' decomposition} is declared future work: it tests \emph{why} sites are absent, which requires site-level prediction, which this design does not support, and burial-depth data at survey resolution are not yet available.
-  \item \textbf{External transfer beyond East Java is untested.}
-  \item \textbf{The cleaned presence set is defined by our own rule} (Section~\ref{sec:presence}); a different rule could retain more or fewer records, and the compiled set remains the one on which the original ladder was run.
-  \item \textbf{The cleaned set's contingent fringe holds only 5 sites under XGBoost, 15 under RandomForest and 5 under MaxEnt}, so its density ratios are reported as a direction, not as precise magnitudes.
+  % PI prose 2026-11-19 (session 7; log PI_PROSE_LOG_R3.md, Limitations part (c)). Dictated by the PI with /voice and
+  % sent as dictated; translated by Claude. Old items 7+8 and 9+10 merged (PI). P1 algorithms named; P2 the 378 -> 161
+  % breakdown cut (repeat of §2.1/§3.3); P3 "and should not be read as precise magnitudes" cut (restates "only a
+  % direction"). Replaces the Claude-drafted items 7-10 (bold heads included), deleted under rule 6.
+  \item The two-stage `suitable but absent' decomposition still has to be tested with site-level prediction and burial-depth data, and application outside East Java has not been tested either; both remain future work.
+  \item The cleaned set follows a selection rule we set ourselves (Section~\ref{sec:presence}). Its fringe holds only 5, 15 and 5 sites under XGBoost, Random Forest and MaxEnt, so the core-to-fringe density ratios indicate only a direction.
 \end{enumerate}
 
 % ============================================================================

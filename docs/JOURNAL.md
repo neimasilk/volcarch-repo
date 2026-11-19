@@ -12128,3 +12128,35 @@ tidak ada dari Go Frendi.
   Diskusi sekarang: Lim. 3 menyebut −0,0004/27/60 sebagai angka empat dunia padahal TGB − acak AUC sejati dunia A + B saja
   (F65); Lim. 1 tanpa pecahan (F66); Lim. 2 menyebut AUC latar bersama "truth" (F67); §4.4 28–47 % hanya set lengkap (F68).
   Keputusan isi F69–F76. Menunggu TEKS NASKAH PI.
+
+## 2026-11-19 (Kamis) — P2 sesi 7 selesai: seluruh Diskusi kini teks PI; tanpa perpanjangan
+
+- **Status awal:** 17–18 Nov tidak ada sesi (tidak ada commit sejak 16 Nov). Kanari hijau 228; inBox kosong. Kotak surat
+  15–19 Nov: tidak ada dari JCAA, OL, Nastiti, VEGAN, arXiv. Perkiraan Claude: ±11 sesi PI tersisa, 8 hari kerja sampai 30 Nov → disarankan minta perpanjangan.
+- **Keputusan PI:** tidak minta perpanjangan; 30 Nov tetap; PI bekerja setiap hari termasuk akhir pekan. Kalender baru
+  (cadangan 0): 20 lima potongan C098 + cek dial · 21–22 Pendahuluan · 23 Kesimpulan + abstrak · 24–25 surat tanggapan ·
+  26 caption, alt text, tinjau sesi 1–6 · 27–28 G1, pembacaan independen, Tabel S6, deklarasi AI · 29 PI baca PDF beku ·
+  30 unggah + G12. F65–F76 default; F71 dimasukkan (§4.1); F75 §4.3 lama digabung ke subbagian cagar budaya; F76 judul tetap.
+- **Ditulis PI dan disisipkan (diterjemahkan Claude; setiap angka dihitung ulang dari berkas mentah):** §4.1, §4.2 (F51),
+  §4.3 cagar budaya + inti §4.3 lama, §4.4 protokol, §4.5 Limitations (sembilan butir; F73 butir baru 4: null TGB tak
+  terjelaskan, manipulasi E224 tidak bersih, F15; butir 7+8 dan 9+10 digabung; butir elevasi PI 21 Okt tetap). Semua
+  teks Claude di §4 dihapus (aturan 6) dan dicatat. Kompilasi ×2 bersih, 37 hlm.
+- **Asal teks (C098 terulang, tertangkap sebelum masuk tex):** draf §4.1 pertama ("TEKS KERJA") disusun ChatGPT dari
+  lembar fakta — PI mengaku saat ditanya; versi kedua masih mengikuti draf itu (55 % kata sama berurutan, empat kalimat
+  hampir salinan) → ditahan; versi ketiga diketik PI dan dibetulkan ejaannya oleh ChatGPT, lalu dicocokkan dengan teks
+  mentah PI (hanya ejaan, tanda baca, tanda, isian rujukan). Limitations (a): STT + koreksi ChatGPT, dikte ulang PI cocok;
+  (b) dan (c): dikte `/voice` Claude Code apa adanya. Aturan kerja sekarang: teks mentah atau dikte `/voice`, tanpa AI
+  lain di tengah. Ledger C098 diperbarui.
+- **Koreksi angka oleh Claude, ditarik di sesi yang sama:** Claude sempat menyebut keuntungan set bersih 10 seed +0,0511
+  (dari `e217b_outcome.json`, rata-rata angka per algoritma yang sudah dibulatkan). Dari 30 sel mentah: +0,05104 →
+  **+0,0510**, sesuai `ci_check.py`, README E236 dan §3.3. Lembar fakta dikembalikan; entri log 16 Nov yang sama asalnya
+  dicatat.
+- **Ditemukan saat memeriksa:** F77 — §3.3 l. 500 "5, 15 and 5" salah urutan terhadap kalimat sebelumnya (RF, XGB,
+  MaxEnt; datanya RF 15, XGB 5, MaxEnt 5) → diperbaiki "15, 5 and 5" atas persetujuan PI. Dikte PI "2,5–8,8" → 8,5 (8,51);
+  "0,08" → 0,008; "E224 gagal karena manipulasi tidak bersih" → "gagal, dan manipulasinya tidak bersih" (§3.6: gagal pada
+  metrik utama; korelasi +0,49 adalah catatan, alasan tidak bisa dihitung sebagai bantahan).
+- **Panjang:** Diskusi dibaca 995 kata (lama 980). Hitungan kasar seluruh PDF ≈ 12.056 kata → kemungkinan ±500 di atas
+  batas 11.500 (3 Nov ±11.497, lalu Hasil +±460). Hitungan resmi + daftar potongan pengulangan saja menjadi utang Claude
+  sebelum 25 Nov; PI menyetujui setiap potongan.
+- **Deklarasi AI harus menambah:** ChatGPT membetulkan ejaan/tata bahasa sebagian draf Indonesia PI (+ putuskan soal STT).
+- Log: `papers/P2_settlement_model/PI_PROSE_LOG_R3.md` "Session 7". Handoff `docs/HANDOFF_20261120.md`; 17 Nov diarsipkan.

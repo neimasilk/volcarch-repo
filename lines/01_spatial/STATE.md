@@ -1,6 +1,27 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-16 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+**Updated:** 2026-11-19 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+
+> ## 🟠 19 Nov — **P2 session 7 DONE: the whole Discussion (§4.1–§4.5) is now the PI's text; no extension (PI)**
+> - **PI decisions:** no extension request, 30 Nov stands, the PI works every day incl. weekends (calendar below).
+>   F65–F76 default with F71 included (in §4.1), F75 = old §4.3 merged into the heritage subsection, F76 titles kept.
+> - **In v0.4, by the PI (translated, every number re-derived from raw files):** §4.1 (third version), §4.2 (F51),
+>   §4.3 heritage + the old §4.3 core, §4.4 protocol (four steps, prose), §4.5 Limitations (nine items: F73 = new item 4
+>   on the TGB null + E224 caveat + F15; old 7+8 and 9+10 merged; the PI's elevation item unchanged). All Claude text in
+>   §4 deleted under rule 6 and logged (`PI_PROSE_LOG_R3.md` "Session 7").
+> - **Provenance:** two ChatGPT-composed drafts of §4.1 were caught before insertion (C098 recurrence, ledger updated).
+>   Accepted texts: raw typing, `/voice` dictation, or typing/dictation with ChatGPT spelling correction checked against
+>   the raw text. **Working rule now:** send raw typing or `/voice` dictation, no other AI in between.
+> - **Also:** F77 fixed in §3.3 (fringe counts "15, 5 and 5" in the RF/XGB/MaxEnt order); fact-sheet "+0.0511"
+>   withdrawn (+0.0510 from raw cells). Compile ×2 clean, **37 pp.**
+> - **⚠ Length:** Discussion as read 995 (old 980). Rough PDF count of the whole manuscript ≈ 12,056 → probably ~500
+>   over 11,500. **Owed by Claude before 25 Nov:** official count + repetition-only cut list (PI approves each cut).
+> - **AI declaration must add:** ChatGPT spelling/grammar correction of some of the PI's Indonesian drafts (+ decide on
+>   speech-to-text).
+> - **Next, 20 Nov:** the five C098 pieces (FS7, E221, E222 label, E223, E224; FS8 + F64 folded in) + dial check.
+>   Calendar: 21–22 Introduction · 23 Conclusions + abstract · 24–25 response letter (25 checkpoint) · 26 captions, alt
+>   text, review of sessions 1–6 · 27–28 G1, independent read, Table S6, AI declaration · 29 PI reads the frozen PDF ·
+>   30 upload + G12. Handoff `docs/HANDOFF_20261120.md`.
 
 > ## 🟠 16 Nov — **P2 session 6 DONE in structure, Methods 1,419 (≤ 1,420) — but five pieces are ChatGPT's and must be rewritten by the PI (C098)**
 > - **Checkpoint `6ff7aa8`** = the 13 Nov state (PI's permission). The 16 Nov work is commit **`3edd070`** (PI's yes, 16 Nov),

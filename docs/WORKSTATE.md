@@ -1,6 +1,17 @@
 # WORKSTATE — Orbit Dashboard
 
-**Updated:** 2026-11-16 · **This file is short by design. Keep it that way.**
+**Updated:** 2026-11-19 · **This file is short by design. Keep it that way.**
+
+> ## 🟠 2026-11-19 — **P2 rewrite session 7 DONE: the Discussion (§4.1–§4.5) is the PI's text; no extension (PI)**
+> 17–18 Nov had no sitting. Today the PI decided **not to ask for an extension** (30 Nov stands; daily sittings incl.
+> weekends) and wrote the whole Discussion: §4.1, §4.2 (F51), heritage subsection with the old §4.3 merged in (F75),
+> protocol, Limitations (F73 new; items merged). Every number re-derived from raw files; all Claude text in §4 deleted
+> and logged. **Two ChatGPT-composed drafts of §4.1 were caught before insertion** (C098 recurrence; working rule now:
+> raw typing or Claude Code `/voice` dictation, no other AI in between). F77 fixed in §3.3. Compile clean, 37 pp.
+> **⚠ Length:** rough PDF count ≈ 12,056 words → probably ~500 over the 11,500 limit; official count + repetition-only
+> cut list owed by Claude before 25 Nov (PI approves each cut). Mailbox 15–19 Nov: nothing from JCAA, OL, Nastiti,
+> VEGAN or arXiv. **Next: 20 Nov the five C098 pieces + dial check.** Handoff `docs/HANDOFF_20261120.md`. Ledger next
+> **C099**; canary 228.
 
 > ## 🟠 2026-11-16 — **P2 rewrite session 6 DONE in structure (Methods 1,419 ≤ 1,420); five pieces are ChatGPT's → PI rewrites (C098)**
 > Checkpoint **`6ff7aa8`** = the 13 Nov state. Inserted today (PI's text, translated): the dial paragraph (**C097 closed**),

@@ -1581,3 +1581,275 @@ an equal cut elsewhere.
     result, F51, a new item for the TGB null + E224 caveat + F15, quota/diagnostics not discussed, §4.3 overlap,
     titles).
 - **Status:** waiting for the PI's TEKS NASKAH. Nothing inserted.
+
+### Session 7 opened — 2026-11-19 (Thu) — PI decisions F65–F76 and calendar
+
+- **Calendar (PI, 19 Nov):** no extension request; 30 Nov stands; the PI works every day including weekends.
+  17–18 Nov had no sitting. Plan: 19 Discussion · 20 the five C098 pieces + dial check · 21–22 Introduction ·
+  23 Conclusions + abstract · 24–25 response letter (25 = checkpoint) · 26 captions, alt text, review of sessions 1–6 ·
+  27–28 G1, independent read, Table S6, AI declaration · 29 PI reads the frozen PDF · 30 upload + G12. Zero buffer.
+- **Decisions (PI's message, pasted; decisions, not manuscript text):**
+  - **F65:** Limitations 3 states that −0.0004 / 27/60 come from Worlds A + B only and are true AUC.
+  - **F66–F70: default** (50/60 and 10/60 shown; synthetic vs real metric difference explained; both sets in §4.4;
+    seven seeds as a floor, never "k* = 7 stable"; inflation separated from the data-dependent gain).
+  - **F71: include** — on the cleaned set the criterion leads to the configuration with the *lowest* common-background
+    score, so the problem is not only that the criterion gives no stopping signal.
+  - **F72:** F51 kept (mandatory). **F73:** new Limitations item accepted.
+  - **F74:** quota failure and volcanic diagnostics not added to the Discussion.
+  - **F75:** the core of §4.3 is merged into §4.4; §4.3 is removed as a subsection (no `\label` or `\ref` points at it;
+    checked). Discussion renumbers: §4.4 → 4.3, §4.5 → 4.4, Limitations → 4.5.
+  - **F76:** existing titles kept (the PI's decision to adopt them).
+- **Order:** the PI sends one subsection at a time marked TEKS NASKAH, starting with §4.1; next only after translation
+  and check.
+- **Number correction withdrawn (19 Nov, same sitting):** Claude first told the PI that the cleaned-set ten-seed gain
+  is +0.0511 (from `A_seeds10/e217b_outcome.json`, 0.05107) and edited the fact sheet. Re-derived from the 30 raw cells
+  (`A_seeds10/e217b_raw_results.csv`, feature set terrain_river, hybrid − random_nobuffer, common background) it is
+  **+0.05104 → +0.0510**, which matches `ci_check.py`, the E236 README, `EXTENSION_SEEDS_20261102.md` and §3.3 l. 484.
+  The 0.0511 in the outcome JSON is the mean of three per-algorithm gains already rounded to four places. The 16 Nov
+  entry above ("+0.0511 (10)") has the same origin. Fact sheet restored to +0.0510; the PI told at once.
+- **F71 placed in §4.1** (PI, 19 Nov). F75 merge confirmed.
+
+#### §4.1 — first draft received 19 Nov: composed by ChatGPT, NOT inserted (C098 recurrence, caught before the tex)
+
+- **What arrived:** a two-paragraph Indonesian §4.1 labelled "TEKS KERJA" (not the agreed TEKS NASKAH). No trace of the
+  16 Nov kind (file names, HTML entities, Claude addressed as "Bapak"), but the label did not match.
+- **What Claude did:** translated it, checked every number against the raw files (all match: −0.0142 / +0.0316 from
+  `summary_full.json` A and §3.2 l. 418/427; +0.0510 [+0.039, +0.063], 29/30 from the 30 raw `A_seeds10` cells;
+  inflation 60/60, 54/60, 240/240; F71 "lowest common-background score" true for the mean over 11 shares × 5 seeds ×
+  3 algorithms — 0.866 own / 0.656 common at 1.0 — but per algorithm Random Forest is lowest at 0.0, 0.668 vs 0.695),
+  raised flags G1–G5 and **held the insertion, asking whether the text was the PI's own typing.**
+- **PI's answer (19 Nov):** the draft was composed by ChatGPT from the fact sheet; the PI will not count it as his own
+  writing and will write §4.1 again himself before anything goes into the tex. Nothing was inserted; the old Claude
+  §4.1 (l. 674–681) is still in place.
+- **Decisions that carry over to the PI's own version (PI: default on all):** G1 the four existing references
+  (lobo2008, barve2011, phillips2009, hijmans2012) on the literature sentence; G2 "on average" on the F71 claim; G3
+  cross-references to Sections 3.2 and 3.3; G4 the old mechanism pointer, the Barve "domain is part of the metric"
+  idea and "We learned this from our own model" not carried; G5 a length of about 244 accepted, the protocol subsection
+  to be correspondingly short.
+- **Claude's advice to the PI:** write the new version from the fact sheet and the decisions, not from the ChatGPT
+  draft or Claude's English translation of it — a reworded AI draft is still an AI draft under the editor's rule.
+  The translation was not kept as a file.
+
+#### §4.1 — second version received 19 Nov: follows the ChatGPT draft; NOT inserted, PI asked
+
+- Arrived without the TEKS NASKAH label. Compared sentence by sentence with the ChatGPT draft of the same morning
+  (scratch script `compare_sentences.py`, difflib on words): **55 % of its 276 words recur in order in the
+  best-matching draft sentence**; four sentences are near copies (the opening sentence 22/24 words; the full-set
+  sentence 17/21; the cleaned-set sentence 20/25; the "Karena itu …" recommendation 15/21) and "Pada set bersih,
+  masalahnya bahkan lebih jauh" is verbatim. The order of the ideas is the draft's. New material of its own: the
+  +0.092 E007–E013 sentence, "tidak dapat digeneralisasi begitu saja", and the inflation paragraph's middle
+  ("Kita juga perlu membedakan …", "Artinya, inflasi ini bukan semata-mata …").
+- Under the editor's rule (C093) and C098 a reworded AI draft cannot be inserted as the PI's own writing. Claude held
+  it, showed the PI the comparison, and asked. Not translated.
+- Factual note for the PI's version: the ladder's +0.092 (§3.1 l. 361) runs through feature additions as well as
+  background designs (adding distance to rivers alone is +0.042 on the common background), so it should not be
+  presented as the effect of background design alone.
+
+#### §4.1 — third version received 19 Nov (PI): new structure; translated and checked; waiting for the PI's confirmation
+
+- Again without the TEKS NASKAH label → confirmation asked before insertion.
+- Comparison: 41 % of its 160 words recur in order in the best-matching ChatGPT-draft sentence (53 % against version
+  2), but no sentence above ratio 0.59; the overlap is mostly numbers, fixed terms (set bersih, latar bersama, desain
+  ulang) and the citation list. Order and sentence form are new. One short clause close to the draft:
+  "Karena itu, perbandingan desain perlu memakai latar evaluasi yang sama" (8/10 words) — the protocol rule of fact
+  sheet §6 in its plainest wording. Sentences 1–2 follow Claude's factual note in chat (+0.092 includes features;
+  river_dist +0.042 on the common background).
+- Numbers re-checked from raw: +0.042 (`summary_full.json` A river_common 0.0424; §3.2 l. 421 "+0.0424", conclusions
+  l. 735 "+0.042"); −0.0142 / +0.0316; +0.0510 [+0.039, +0.063], 29/30; inflation 60/60 (full), 54/60 mean +0.0415
+  (`summary_clean.json` B); E222 hybrid own − true AUC > 0 in 240/240 runs (median +0.2382; all designs 343/360);
+  F71 as before (mean over 11 shares).
+- English: 196 words by our method (old §4.1: 202). Flags H1 ("on the common background" added to the cleaned-set
+  gain), H2 (Section 3.2 / 3.3 cross-references per G3), H3 ("29/30" → "29 of 30" form, as §3.3), H4 (the 8/10 clause).
+- **PI's answer on provenance (19 Nov):** "saya ketik tapi dibenerin chatgpt" — the PI typed the third version and
+  ChatGPT then corrected it. The extent of ChatGPT's changes is unknown. Not inserted. Claude asked for the PI's raw
+  typed version (before ChatGPT) and proposed adding to the working rule: TEKS NASKAH is sent as typed, without passing
+  through another AI even for correction, because the translation already does the language work.
+- **PI (19 Nov): "hanya ejaan dan tatabahasa"** — ChatGPT changed spelling and grammar only. On that statement the
+  third version is accepted as the PI's text. **The AI declaration must add: ChatGPT corrected the spelling and
+  grammar of some of the PI's Indonesian drafts** (alongside discussion/brainstorming).
+- **INSERTED 19 Nov** at v0.4 §4.1 (the translation shown to the PI, H1–H4 at default, not objected to): 10 sentences,
+  196 words by our method. The Claude-drafted §4.1 (7 sentences, 202 words: "central methodological finding … not
+  identified", the −0.014 / about +0.05 sentence, the inflation sentence, "We are not the first … mechanism … direct
+  quantification", the emphasised recommendation, the Barve accessible-area sentence, "We learned this from our own
+  model") **deleted** (rule 6; in git at `0f82313`). Compile ×2 clean, 38 pp., 0 undefined references; the PDF text of
+  §4.1 read back (natbib orders the four citations alphabetically).
+- **Working-rule proposal pending the PI's yes:** TEKS NASKAH is sent as typed, not passed through another AI even for
+  correction.
+- **Raw typed text received (19 Nov, PI):** the PI then pasted the version as typed, before ChatGPT (lower case, typos
+  "lengkpa", "merangah", "doman", "pda", abbreviations "tdk", "yg", "pd", "eval", and "[isi literaturnya]" as a
+  placeholder). Compared clause by clause with the corrected version: ChatGPT changed **only** spelling, capitals,
+  punctuation, abbreviations, the "+" signs, "river dist" → "river_dist", one added "dengan", "rerata" → "rata-rata",
+  and filled the placeholder with the four references the PI had chosen (G1). No sentence, clause order or claim
+  changed. The PI's statement is confirmed; the inserted English needs no change (it would be the same translated from
+  the raw text). Tex comment updated to say so. Compile ×2 clean.
+
+#### §4.2 — The archaeological content is in the background (PI raw text, 19 Nov)
+
+- **PI's raw text (typed, sent as typed):** "menurut sy, sifat akreologis model presence background tidak terutama
+  ditentukan oleh label situs yg digunakan, tapi oleh desain latarnya. desain tersebut mencerminkan asumsi tentang di
+  mana survey argeologi dapat meneukan atau mendeteksi situs. karena itu, pemilihan titik latar tukan sekedar urusan
+  teknis penambilan sampel, mlaiankan gaian dari keputusan arkeologis TGP dan hybrid membawa asumsi yg berbeda tentang
+  pola upaya suervey dan keterdeteksian situs. namun, ketika model kemudian dinilai menggunakan latar yg dibentuk oleh
+  asumsi yg sama, keputusan arkeologis tersebut sekaligus memengaruhi ukuran kenerjanya. dengan demikian unusr yg
+  memberi model konteks arkeologis juga dapat menjadi sumber bias dalam evaluasinya"
+- **Readings of typos (Claude):** tukan → bukan; penambilan → pengambilan; mlaiankan → melainkan; gaian → bagian;
+  TGP → TGB; kenerjanya → kinerjanya; unusr → unsur; a sentence break before "TGB dan hybrid".
+- **Provenance:** raw, typed by the PI. Idea order matches fact sheet §3 (F51 bullet, TGB/hybrid bullet), which is the
+  permitted material; wording and two additions are the PI's ("different assumptions about survey effort and
+  detectability"; "can become a source of bias").
+- **English (120 words by our method; old Claude §4.2 = 102):** see the tex once inserted. Flags: J1 "menurut sy" →
+  "In our view" (two authors, the paper uses "we"); J2 hybrid also contains hard negatives (an assumption about where
+  sites are unlikely, not only survey effort) — optional clause.
+- **INSERTED 19 Nov** (PI "ok": J1 "In our view", J2 unchanged). The Claude-drafted §4.2 (4 sentences, 102 words: "not
+  the label set … It is the background design … archaeological choices rather than sampling conveniences … The sharp
+  corollary, which this paper exists to state …") **deleted** (rule 6). F51 now lives in the PI's own words.
+
+#### §4.4 (+ core of §4.3, F75) — Implications for heritage management in East Java (PI raw text, 19 Nov)
+
+- **PI's raw text (typed, sent as typed):** "untuk pengelolaan cagar budaya di jawa timur, peta prioritas dapat membantuk
+  BPK wilayah XI menenutkan wilayah yg perlu mendapat perhatian lebih lanjut untuk kerangka uu no. 11 2010 tentang
+  cagar budaya. namun, sy tidak akan menganggap peta ini sebagai petunjuk pasti lokasi situs. hasilanya berubah
+  antar-seed: pergantian desil teratas mencapai 28-47 % pada set lengkap dan 42-55% pada set bersih. dua ensemble lima
+  seed yg tidak saling berbagi seed masih menunjukkan kesepakatan dengan jaccard 0.76-0.86 dan 0.70-0.77. karena itu,
+  penggunaan peta sebaiknya didasarkan pada ensemble, dengan tujuh seed sebagai batas mnimum, bukan jaminan bahwa
+  hasilnya sudah stabil. Inti yg kokoh dapat membantu menentukan prioritas karena kepadatannya 1.9-5.6 kali lebih
+  tinggi daripada pinggiran pada set lengkpa dan 2.5-8.8 kali pada set bersih. meski demikian, inti tersebut adalah
+  alat prioritas, bukan prediksi. permukaan kesesuainan rendah tidak berarti situs terkubur atau hancur, sedangkan
+  kesesuaian tinggi tidak membuktikan keberadaan situs. Keterbatasan ini perlu dipahami sebelum peta digunakan untuk
+  mendukung keputusan pelestarian."
+- **Numbers re-derived:** turnover 28.1–47.4 % (`summary_full.json` D, = mean 1 − Jaccard per algorithm × design over
+  `e221_turnover_pairs.csv`, 405 pairs) and 41.6–54.8 % (`summary_clean.json` D) ✓; disjoint five-seed Jaccard per
+  algorithm 0.759 / 0.849 / 0.861 (full) and 0.701 / 0.725 / 0.768 (clean) ✓ (per algorithm × design the range is
+  wider, 0.744–0.869 and 0.677–0.774; the manuscript reports the per-algorithm values in §3.3 and the Figure 6
+  caption); density ratios (sites per 1,000 km², robust / contingent) full 1.93 / 4.34 / 5.62 ✓, clean 2.54 / 8.51 /
+  5.30 → **"2.5–8.8" is wrong, 8.5** (flag K1).
+- **English: 200 words** by our method (old §4.3 + §4.4 = 175). Flags: K1 8.8 → 8.5; K2 cross-references (Sections 3.8
+  and 3.3 after the turnover figures, Section 1.2 after buried/destroyed); K3 length (Discussion now +37 on the old
+  text before the protocol and Limitations); "sy" → "we" as J1; "BPK" expanded at first use; "respectively" added so
+  the two Jaccard ranges map onto the two sets; "kepadatannya" → "its density of known sites" (the measure is known
+  sites per 1,000 km²).
+- **INSERTED 19 Nov** (PI "ok": K1 8.5, K2 cross-references, K3 length accepted). Deleted under rule 6: the Claude §4.3
+  subsection (title + 2 sentences, "suitability surface with declared limits … `buried' or `destroyed'") and the Claude
+  §4.4 (4 sentences: Cagar Budaya framework with the BPCB history, "two conditions this study makes explicit",
+  "a single-seed map is not a defensible basis for a permit", "it ranks where to look, not what will be found").
+  Subsections renumber: §4.3 heritage, §4.4 protocol, §4.5 Limitations.
+
+#### §4.4 — The corrected protocol (PI raw text, 19 Nov)
+
+- **PI's raw text (typed, sent as typed):** "protokol yg kami sarankan terdiri dr 4 langkah. pertama, ketika membandingkan
+  desain latar, gunakan latar evaluasi yg sama agar berpbedaan skor tidak erasal dari perbedaan latar penilaian. kedua,
+  nyatakan domain ketersediaan yg digunakan untuk setiap metrik dan setiap aturan pemilihan. ketiga, gunakan ensembel
+  sedikitnya tujuh seed sebagai batas minimum, lalu periksa kesepakatn antar keuda ensemble yg tidak saling berbagi
+  seed. jumlah 7 seed sendiri bukan jaminan kestabilan. keempat, jangan gunakan kriteria pemilhan sebagai penentu kapan
+  eksperiman harus dihentikan. keputusan untuk berhenti harus berdasar pada pertimbangan di luar kriteria tersebut."
+- PI's own lead-in; no bold item heads (prose with ordinals). English 105 words by our method (old protocol 84, whose bold item heads are not counted).
+- Flags: L1 format (prose as written vs numbered list); L2 "kapan eksperimen harus dihentikan" → "when a series of
+  design experiments should stop" (the criterion decides where to stop varying a design parameter, not when a single
+  run ends); L3 seven-seed ensemble vs two disjoint ensembles (our check used two five-seed halves of ten seeds).
+- **Length check (19 Nov, Claude, rough):** words in the compiled PDF text, line and page numbers stripped (includes
+  title page, declarations, references, tables, captions): **≈ 12,056**. On 3 Nov the manuscript stood at ≈ 11,497 of
+  11,500 and Results then grew by about +460 (sessions 2–3), which is consistent: **the manuscript is probably ~500
+  words over the 11,500 limit.** A proper count by the journal's rule and a list of repetition-only cut candidates are
+  owed before the freeze (Claude, without PI time; the PI approves the cuts). The Discussion cap (≤ old length) is
+  therefore binding, not just a preference.
+- Protocol length flag L4: 105 against 84; the two repetitions are "seven seeds alone do not guarantee stability"
+  (repeats §4.3's "with seven seeds as a minimum rather than as a guarantee that the result is stable") and step 1's
+  rationale clause (repeats §4.1). Cutting both → 83.
+- **INSERTED 19 Nov** (PI: L1–L4 approved; prose with First … Fourth; L2 phrase; no 14-seed note; both repetitions
+  cut). Deleted under rule 6: the Claude lead-in ("We summarise the protocol … constructive contribution of this
+  study") and the four bold-headed enumerate items. The PI also asked Claude to prepare the official 11,500 count and a
+  repetition-only cut list; every cut is approved by the PI before it is applied.
+
+#### §4.5 Limitations, part (a) — items 1–3 (received 19 Nov; speech-to-text, then corrected by ChatGPT)
+
+- **PI:** written by speech-to-text, then corrected by ChatGPT. The pasted text ends with a fourth paragraph that is not
+  manuscript text ("Ada satu hal yang perlu kita jaga saat pemeriksaan: … AUC latar bersama … TGB secara umum …") — it
+  reads like a note, possibly ChatGPT's own addition. As for §4.1, Claude asked for the raw speech-to-text output before
+  inserting.
+- **Numbers re-derived:** item 1 cost +0.0044 (§3.4 l. 522, common-background AUC of best minus selected on the E013
+  grid); synthetic selection on the ≤ 0.30 grid recomputed from `e222_runs.csv` (argmax own-background AUC per
+  surface × world × algorithm, hybrid at 0.0 and 0.3): **random 50/60, TGB 10/60, hybrid 0/60** ✓. Item 2: hybrid
+  true AUC 0.5407 → 0.6171, **+0.0764** ✓; full set common 0.6991 → 0.6018 ✓; clean 0.680 / 0.713 / 0.656 at 0.0 /
+  0.3 / 1.0 ✓. Item 3: A + B −0.0004, 27/60; C −0.0010, 17/30; D +0.0022, 22/30 (§3.6 l. 552) ✓; n ≈ 300–500.
+- **Flags prepared:** M1 "selisihnya −0,0010 pada 17 dari 30 kasus" read literally says the difference holds in 17 of
+  30 cases; rendered "with TGB higher in 17 of 30 pairs" (as §3.6); M2 shares 0.0 / 0.3 / 1.0 added to the cleaned-set
+  values; M3 Phillips et al. (2009) kept on "TGB in general" (it was on the old item); "kasus" → "pairs" for items 2–3
+  as §3.6, "cases" for item 1 as §3.4.
+- **Speech-to-text text received (19 Nov):** dictated by the PI in this session with Claude Code's voice mode
+  (`/voice`, Indonesian) and sent as dictated. It matches the ChatGPT-corrected version almost word for word; the
+  differences are dictation errors only ("hardfrag", "sintesis", "0,3", "dari 0 menjadi 1", "yang tinggi", "300 sampai
+  500") and the missing minus signs on 0,0004 and 0,0010 (the data give −0.0004 and −0.0010; the translation keeps the
+  data's signs). The note paragraph is absent. This is consistent with the PI's account that ChatGPT only corrected
+  spelling and signs; because the dictation was made after the corrected text existed, it cannot by itself show what
+  the original looked like — recorded as the PI's account. ChatGPT correction is declared (see AI declaration item).
+- **Length:** items 1–3 in English = 64 / 104 / 87 = 255 words as read (old 53 / 21 / 69 = 143). Repetition-only cut
+  candidates offered (numbers already in §3.3 / §3.5 / §3.6): item 2's definitional sentence (§3.4 l. 520) and the
+  cleaned-set values (§3.3); item 3's per-world sentences (§3.6 l. 548–552) → about 160.
+- **INSERTED 19 Nov** (PI "ok" on the three repetition cuts). Items 1–3 now 64 / 64 / 33 words as read (161; Limitations total 396 with the old items 4, 5, 7–10 still in place) (see the tex
+  comment). One wording adjustment forced by the cut: item 2 "it" → "the common-background AUC" (keeps F67: real data
+  have no true AUC). Deleted under rule 6: the Claude items 1–3 with their bold heads ("Calibration gap …", "The
+  truth-slope sign is regime-contingent … `hard negatives are always bad.'", "Four synthetic regimes are not a
+  universal result … aggregate difference ≈ −0.0004 … 27/60 runs …").
+
+#### §4.5 Limitations, part (b) — items 4, 5 and F73 (PI dictation via `/voice`, 19 Nov, sent as dictated)
+
+- **Raw dictation:** "Untuk ukuran sampel 378 presensi, efek yang lebih kecil dari sekitar 0,03 masih belum dapat
+  disingkirkan. Batas atas intervalnya adalah 0,08, 0,025, dan 0,026. Pada set bersih yang hanya memiliki 161 situs,
+  batas deteksinya lebih besar. Interval untuk set bersih dihitung berdasarkan seat, bukan situs. Indeks Boyce juga
+  belum cukup kuat untuk memilih desain. Median korelasinya hanya 0,5 terhadap Jakarta peta dan 0,54 terhadap AUC
+  sejati. 0 TGB masih belum terjelaskan. E224 gagal karena manipulasi. Roadis tidak bersih. Korelasinya dengan
+  Riverdis mencapai 0,49. Karena itu hasilnya dicatat failed, bukan refuted. Pengujian TGB yang lebih bersih
+  memerlukan permukaan upaya survei yang ortogonal terhadap medan, dan ini masih menjadi pekerjaan lanjutan."
+- **Dictation readings:** seat → seed; Jakarta peta → Jaccard peta; 0 TGB → null TGB; Roadis/Riverdis →
+  road_dist/river_dist; the split "karena manipulasi. Roadis tidak bersih" read as one clause.
+- **Checks:** upper bounds +0.008 / +0.025 / +0.026 (§3.7 l. 451) → "0,08" is +0.008 (N1); Boyce medians +0.5009 /
+  +0.5429 over 60 runs (`e222_selection.csv`) ✓; E224 (§3.6 l. 555–563): failed because the primary metric did not
+  support the explanation (Jaccard difference −0.0254 vs −0.0217, 30 % positive pairs in both); the +0.49 correlation
+  is a caveat, which is why the result cannot count as a refutation. "E224 gagal karena manipulasi … tidak bersih"
+  states the wrong cause (N3) → "E224 failed, and its manipulation … was not clean".
+- Flags: N1 0.08 → 0.008; N2 "rank" correlation (Spearman) and "(E222)" as source; N3 the E224 cause; cross-references
+  Section 3.7 (item 4) and 3.6 (F73).
+- **INSERTED 19 Nov** (PI "ok" on N1–N4). F73 placed as item 4, next to the TGB item (Claude's placement, told to the
+  PI); the floor and Boyce items follow. Deleted under rule 6: the Claude items "A detection floor of ∼+0.03 … smaller
+  effects are indeterminate, not absent …" and "The Boyce index is a direction check, not a selector … so we use it
+  only to confirm direction."
+
+#### §4.5 Limitations, part (c) — items 7–10 merged into two (PI dictation via `/voice`, 19 Nov)
+
+- **PI decision first:** F73 as item 4 agreed.
+- **Raw dictation (manuscript part):** "Untuk butir 7 dan 8, dekomposisi cocok tapi kosong, masih perlu diuji dengan
+  prediksi tingkat situs dan data kedalaman timbunan. Penerapannya di luar Jawa Timur juga belum diuji, sehingga
+  keduanya masih menjadi pekerjaan lanjutan. Untuk butir 9 dan 10, set bersih mengikuti aturan seleksi yang kami
+  tetapkan sendiri. Dari 378 datatan, tersisa 161 setelah 85 koordinat geokode nama, 124 monumen modern, dan 8 objek
+  bukan situs dikeluarkan. Pinggirannya hanya memuat 5, 15, dan 5 situs untuk masing-masing algoritma, sehingga rasio
+  kepadatan inti terhadap pinggiran hanya menunjukkan arah dan tidak boleh dibaca sebagai ukuran yang terlalu pasti."
+  ("datatan" = catatan.)
+- **Checks:** 378 − 85 − 124 − 8 = 161 ✓ (§2.1 l. 191–192, §3.3 l. 481); fringe sites XGBoost 5, Random Forest 15,
+  MaxEnt 5 (`D_e221/e221_priority_sets.csv`) ✓ — named in the translation so the order can be checked (P1).
+- **Found while checking — F77 (PI's §3.3, session 1):** l. 499–500 lists the density ratios in the order Random
+  Forest, XGBoost, MaxEnt and then says "The fringe holds only 5, 15 and 5 sites"; read in that order the counts are
+  wrong (Random Forest has 15, XGBoost 5). Fix: "15, 5 and 5" (no word change) — needs the PI's yes.
+- **INSERTED 19 Nov** (PI "ok": P1 algorithms named, P2 and P3 cuts, F77 applied in §3.3 l. 500 → "15, 5 and 5").
+  Deleted under rule 6: the four Claude items 7–10 ("two-stage … declared future work …", "External transfer beyond
+  East Java is untested.", "The cleaned presence set is defined by our own rule …", "The cleaned set's contingent
+  fringe holds only 5 sites under XGBoost …").
+
+### Session 7 — CLOSED 2026-11-19 (PI: "sesi 7 selesai … silakan commit")
+
+- **The Discussion is now the PI's text throughout:** §4.1 (third version), §4.2 (F51), §4.3 heritage management with
+  the core of the old §4.3 merged in (F75), §4.4 protocol, §4.5 Limitations (nine items: 1–3, F73 as item 4, floor,
+  Boyce, the PI's 21 Oct elevation item unchanged, two merged items). Subsection titles kept (F76, PI's decision).
+- **How the text came:** §4.1 typed by the PI, spelling/grammar corrected by ChatGPT, checked against the PI's raw
+  typing; §4.2–§4.4 raw typing; Limitations part (a) speech-to-text then ChatGPT spelling/signs (the PI's own dictation
+  in this session matches it); parts (b) and (c) dictated with Claude Code's `/voice` and sent as dictated. **Two
+  ChatGPT-composed drafts of §4.1 were caught before insertion** (C098 recurrence; ledger updated).
+- **Length:** Discussion as read 995 against 980 in the old text (+15; §4.1–§4.4 599 vs 602, Limitations 396 vs 378).
+  Rough whole-manuscript count from the PDF ≈ 12,056 → probably ~500 over 11,500. **Owed by Claude before 25 Nov:** the
+  official count by the journal's rule and a repetition-only cut list for the PI to approve.
+- **Also today:** fact-sheet number correction withdrawn (+0.0511 → +0.0510, raw cells); F77 fixed in §3.3.
+- **AI declaration, to add:** ChatGPT corrected the spelling and grammar of some of the PI's Indonesian drafts; the PI
+  dictated some passages with speech-to-text (decide whether STT needs a mention).
+- Compile ×2 clean, **37 pp.**, 0 undefined references. `AI-COMPOSED-REWRITE` / `PROVENANCE-CHECK` tags: 6 (unchanged;
+  the five Methods/Results pieces and the dial paragraph — tomorrow).
+- **Next (20 Nov):** rewrite the five C098 pieces (FS7 §3.4, E221, E222 label, E223, E224; ± 170 words, FS8 and F64
+  folded in) and check the dial paragraph; send raw typing or `/voice` dictation.

@@ -52,7 +52,7 @@ penutup tentang model sendiri.
 | Kenaikan tangga yang dulu dilaporkan | +0,092 (E007 → E013, latar sendiri) | §3.1; E223 A |
 | Desain ulang latar, **latar bersama**, set lengkap (378) | **−0,0142** (5 seed × 3 algoritma) | E217b `e217b_raw_results.csv`; E236 `summary_full.json` |
 | Sama, dinilai pada **latar sendiri**, set lengkap | +0,0316 (MaxEnt +0,0145 · XGBoost +0,0431 · RF +0,0373) | idem |
-| Desain ulang, latar bersama, **set bersih (161)** | **+0,0507** (5 seed); **+0,0510** [+0,039; +0,063] (10 seed); 29/30 sel positif | E236 `A_e217b`, `A_seeds10`; §3.3 |
+| Desain ulang, latar bersama, **set bersih (161)** | **+0,0507** (5 seed); **+0,0510** [+0,039; +0,063] (10 seed; dihitung dari 30 sel mentah `A_seeds10/e217b_raw_results.csv`, fitur terrain_river = 0,05104, sama dengan `ci_check.py` dan README E236. "0,0511" di `e217b_outcome.json` adalah rata-rata tiga angka per algoritma yang sudah dibulatkan — jangan dipakai; koreksi 19 Nov ditarik); 29/30 sel positif | E236 `A_e217b`, `A_seeds10`; §3.3 |
 | Sama, latar sendiri, set bersih (10 seed) | +0,0977 → di §3.3 "+0,098"; selisih +0,047 | E236 `A_seeds10/e217b_outcome.json` |
 | Inflasi latar sendiri hybrid, set lengkap | rata-rata **+0,037**; **60/60** sel seed × algoritma positif (rentang +0,005 … +0,084) | E218 `e218_stageA_raw.csv`; E236 `summary_full` B |
 | Sama, set bersih | rata-rata **+0,041**; **54/60** (rentang −0,035 … +0,125) | E236 `summary_clean` B |
