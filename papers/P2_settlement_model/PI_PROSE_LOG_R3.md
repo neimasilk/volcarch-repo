@@ -1853,3 +1853,17 @@ an equal cut elsewhere.
   the five Methods/Results pieces and the dial paragraph — tomorrow).
 - **Next (20 Nov):** rewrite the five C098 pieces (FS7 §3.4, E221, E222 label, E223, E224; ± 170 words, FS8 and F64
   folded in) and check the dial paragraph; send raw typing or `/voice` dictation.
+- **PI decision (19 Nov, after closing):** speech-to-text dictation needs no mention in the AI declaration.
+
+## Session 8 — the five C098 pieces + dial check — prepared 2026-11-19 (PI: "bikin handoff dan persiapan sesi selanjutnya")
+
+- **Fact sheet:** `rewrite_r3/FACTS_S8_C098.md`; **writing sheet:** `rewrite_r3/LEMBAR_TULIS_S8_20261120.docx`
+  (`build_writing_sheet_s8.py`). Bullets, numbers and questions only; the sheet opens with the 19 Nov rule (raw typing or
+  `/voice`, no other AI in between; ChatGPT versions and Claude's translations closed while writing).
+- **Numbers re-derived 19 Nov:** E220 20 seeds, 11 shares, own 0.7071 → 0.8422 rising at 10/10 steps, common 0.6945 →
+  0.6010 (`e220_sweep.csv`); E221 405 = 45 × 9 turnover pairs, 90 surfaces, 50 subsets per k (README); E223 A 12 cells
+  (3 algorithms × hybrid/stratified/TGB/uniform), n = 20; E223 C 10 seeds × 5 β × 3 designs, result −0.020…−0.022 with
+  1/10 positive (= §3.2 l. 454); E224 120 runs, 30 pairs per arm, road_dist–river_dist +0.4916; E218b 0.7208 → 0.7137.
+- **New flag for the PI:** the dial paragraph's title "The hard_frac dial on real data" is the only visible use of the
+  idiom "dial" (R1-4).
+- Current lengths as read: dial 53, E221 43, E223 47, E224 21, FS7 46 (FS8 would cut 18).

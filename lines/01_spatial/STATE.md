@@ -18,7 +18,10 @@
 >   over 11,500. **Owed by Claude before 25 Nov:** official count + repetition-only cut list (PI approves each cut).
 > - **AI declaration must add:** ChatGPT spelling/grammar correction of some of the PI's Indonesian drafts (+ decide on
 >   speech-to-text).
-> - **Next, 20 Nov:** the five C098 pieces (FS7, E221, E222 label, E223, E224; FS8 + F64 folded in) + dial check.
+> - **Next, 20 Nov:** the five C098 pieces (FS7, E221, E222 label, E223, E224; FS8 + F64 folded in) + dial check
+>   (its title's "dial" is the only visible R1-4 idiom). **Prepared 19 Nov:** `rewrite_r3/FACTS_S8_C098.md` +
+>   `LEMBAR_TULIS_S8_20261120.docx` (numbers re-derived from raw files). Speech-to-text needs no mention in the AI
+>   declaration (PI).
 >   Calendar: 21–22 Introduction · 23 Conclusions + abstract · 24–25 response letter (25 checkpoint) · 26 captions, alt
 >   text, review of sessions 1–6 · 27–28 G1, independent read, Table S6, AI declaration · 29 PI reads the frozen PDF ·
 >   30 upload + G12. Handoff `docs/HANDOFF_20261120.md`.
