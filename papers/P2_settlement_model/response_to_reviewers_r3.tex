@@ -1,0 +1,120 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper, margin=2.4cm]{geometry}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{textcomp}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+{\large\bfseries Submission \#280 --- response to the reviewers, round 2}
+
+Replaces the response uploaded on 2 November 2026. Section, figure and table numbers are those of the replacement manuscript.
+
+% PI: one or two sentences to the editor on the rewriting of the text go here (the PI's own words).
+% TODO-PI-EDITOR-NOTE
+
+Each point is given in paraphrase, followed by the place where it is answered and by the text that now stands there, quoted from the manuscript.
+
+\section*{Reviewer 2}
+
+\textbf{R2-1.} It is still not clear whether the model picks out volcanic settings or simply high ground; a comparison with high-elevation terrain that is not volcanic would show which.
+
+\textit{Where:} Section 3.10 (a new analysis, E235), Figure 7, Tables S7 and S8; repeated on the cleaned sites in Section 3.3 and Table S9.
+\begin{quote}\small
+Above 1,000~m the study area contains about 3,435~km$^2$ of land, of which 97.5\% lies within 20~km of a Quaternary volcanic centre and only 0.4\% lies 40~km or more from one (Figure~7A).
+Land far from Quaternary volcanic centres covers only about 15~km$^2$ at 1,000--1,200~m and none above 1,200~m.
+In this study area, the effects of elevation and of proximity to a Quaternary volcanic centre cannot be adequately separated above about 1,000~m.
+This study therefore does not attribute the pattern there specifically to either elevation or volcanic setting.
+Below 1,000~m, the difference in suitability between land near and far from Quaternary volcanic centres is $+0.049$ for the random design (95\% CI $+0.024$ to $+0.077$), $+0.049$ for TGB and $+0.060$ for hybrid (95\% CI $+0.030$ to $+0.091$; Figure~7B).
+Under the pre-registered rule, the hybrid result meets the criterion for SPECIFIC, but the summary across designs remains INCONCLUSIVE, because two of the three designs do not give a firm conclusion under that criterion.
+\end{quote}
+
+\textbf{R2-2.} Figure 1 shows no topography, so the relation between the model and elevation cannot be judged.
+
+\textit{Where:} Figure 1 (Section 2.1).
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item Figure 1 is redrawn on the elevation model used in the analysis (Copernicus GLO-30), with coastline, latitude and longitude, a scale bar and an inset.
+  \item It shows the 378 compiled records (the 161 cleaned sites filled), the 13 volcanic centres inside the bounds, and the 20 km and 40 km lines used in Section 3.10.
+\end{itemize}
+
+\section*{Reviewer 1}
+
+\textbf{R1-1.} The paper must stand on its own, without mention of reviewers, requests, revisions or the earlier version.
+
+\textit{Where:} Whole text.
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item The text does not refer to reviewers, requests, earlier versions or the revision.
+  \item The acknowledgements keep one sentence of thanks to the editor and the reviewers.
+\end{itemize}
+
+\textbf{R1-2.} The research question should be stated earlier and more plainly.
+
+\textit{Where:} First paragraph of the Introduction.
+\begin{quote}\small
+Changing how background points are selected can raise the cross-validated AUC, but such an increase does not necessarily mean that the model has become better.
+The AUC can rise because the change in background design makes the evaluation task easier, not because the model has better predictive ability.
+This study aims to distinguish between these two possibilities by testing how the background design and the evaluation background affect the outcome of model evaluation, using presence--background modelling of the distribution of archaeological sites in East Java.
+\end{quote}
+
+\textbf{R1-3.} The statistics need more explanation for readers who are not specialists.
+
+\textit{Where:} Table 1 (twelve key terms); Section 1.1; explanations at first use, for example:
+\begin{quote}\small
+A site can go unrecorded because the environment of its location was in fact not suitable for habitation, because the location has never been surveyed, because the site is buried and so has not yet been found, or because it has been destroyed.
+This paper models only the first of these reasons, environmental suitability.
+The selection criterion, AUC computed on a design's own background, does not produce an optimum inside the range of hard-negative shares: in the synthetic worlds the AUC keeps rising from 0.7367 to 0.8904 as the share is raised from 0 to 1, whereas on the real data the AUC rises from a share of 0.1 onwards, with one small decrease of 0.0071 between shares of 0 and 0.1, so the maximum always lies at the end of the range tested and the criterion gives no indication of when to stop adding hard negatives.
+\end{quote}
+
+\textbf{R1-4.} Three expressions were confusing.
+
+\textit{Where:} Whole text and Figures 2 to 4.
+\begin{quote}\small
+An initial analysis showed a `ladder': a sequence of seven experiments (E007--E013) whose reported AUC rose from 0.659 (E007) to 0.751 (E013, mean over seeds), with a single dip at E009.
+\end{quote}
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item The three expressions and the idioms related to them are not used in the text or in the figures; the text speaks of the share of hard negatives, of a design's own background and of a common background.
+  \item The word `ladder' is kept and is defined where it first appears (quoted above).
+\end{itemize}
+
+\textbf{R1-5.} The section sign is unusual for section references.
+
+\textit{Where:} Whole text.
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item References to sections are written `Section n'.
+\end{itemize}
+
+\textbf{R1-6.} The reference list is inconsistent, and the Comer et al. entry is wrong.
+
+\textit{Where:} References (22 entries).
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item Every cited entry with a DOI was compared with its Crossref record (last on 30 November 2026).
+  \item Comer et al. now reads: Comer, JA, Comer, DC, Dumitru, IA, Priebe, CE and Patsolic, JL. 2023. Sampling methods for archaeological predictive modeling: spatial autocorrelation and model performance. \textit{Journal of Archaeological Science: Reports}, 48: Article 103824. DOI: 10.1016/j.jasrep.2022.103824
+  \item Castiello and Tonini (2021) and Wang, Shi and Oguchi (2023) were corrected in the same way.
+  \item The list follows the journal's author--year form and holds only works cited in the text.
+\end{itemize}
+
+\textbf{R1-7.} Figure 1 should show the study area.
+
+\textit{Where:} Figure 1.
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item See R2-2.
+\end{itemize}
+
+\textbf{R1-8.} The legend of Figure 5 lies on the map.
+
+\textit{Where:} Figure 5.
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item The legend stands below the map frame.
+\end{itemize}
+
+\section*{Corrections found while rewriting (not asked for)}
+\begin{itemize}[nosep, leftmargin=1.4em]
+  \item Seed turnover of the top decile (Sections 3.3 and 3.8, Discussion, Table S9) is now the share of one map's top decile that is replaced under another seed: 16.4--31.1\% on the compiled records and 26.4--37.8\% on the cleaned sites. The file of 2 November gave 28.1--47.4\% and 41.6--54.8\%, which is one minus the Jaccard overlap, a different quantity from the one the sentences describe.
+  \item Table S6 is now read from the result files. The earlier table was typed by hand and several rows were wrong: E218 B, E218 C, E218b and E220 ran three algorithms, not one; E218 B used 5 seeds, not 20; E220 used 20 seeds and both evaluation backgrounds; the synthetic experiments use the real covariate grid with synthetic presences.
+  \item Test 1: the three verdict levels of the original code and its original verdict (GREY\_ZONE, correlation with road distance 0.307) are now stated (Section 2.4).
+  \item Figure 2 is now cited in the text.
+\end{itemize}
+
+\end{document}
