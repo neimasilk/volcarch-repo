@@ -49,9 +49,13 @@ claim about settlement history or volcanism.
    2.8–9.9 %; worst case 12.2 %). Errors are formula-level: a place attached to a generic or forward-pointing noun (7,
    3 of them the contested *hulu vanua*), boundary 2, missed 2. Spelling differences (37) are the editors' normalisation
    (*ṁ* → *ṅ*). Details: `experiments/E233_p23_validation_editor_translations/README.md`.
-   **Follow-ups for the dataset (Claude):** (a) a normalised-name column beside the edition form; (b) correct the 9
-   known rows and re-check the frame for the *kinon sumusuka ikanaṁ vanua:* formula, generic plurals before a list, and
-   *saṁ vanua X*; (c) the paper's appendix table from `e233_metrics.json`.
+   **Follow-ups for the dataset (Claude): ✅ done 2026-11-30** (`experiments/E233_.../scripts/04_dataset_v2.py`):
+   (a) normalised-name column; (b) the E233 rows corrected and the three formulas re-checked over all 595 rows (one more
+   case: HujungGaluh-Sangsang#002) → `data/occurrences_v20261130.csv`, `data/daftar_desa_v20261130.{csv,xlsx}`
+   (Y 475 → 469; 266 → 265 names); (c) `validation/APPENDIX_TABLE_E233.md`.
+   **Location bottleneck now measured (E238, 2026-11-30, NEGATIVE):** with fixed spelling/sound rules, 4 % of the 170
+   primary names match a modern desa in their own region vs 7 % in two far control regions of equal size (sign test
+   p = 0.97). `experiments/E238_toponym_matching_null/README.md`.
 2. Reader/co-author answer (G10). **Asked 2026-10-02 13:55:** Dr Titi Surti Nastiti (BRIN, epigraphy;
    tsnastiti@yahoo.com, address from her *Kalpataru* article). Text:
    `docs/correspondence/EMAIL_NASTITI_P23_READER_SENT_20261002.txt`. Reserve: Arlo Griffiths (DHARMA).
