@@ -2046,3 +2046,52 @@ paragraph; the three applied studies (C076); the three contributions; §1.4 (stu
    (must be the authors'), the AI declaration (it still describes v0.3), the PI's review of sessions 1–6 (C098),
    the provenance of the section headings, the PI's reading and his G16 signature, G12.
 3. What would repair point 1: the PI's own words for I5 (taxonomy) and I7–I8 (literature) — about 350 words.
+
+### Session 9 — text for A1–A4 received 2026-11-30 as a pasted block — **provenance asked, NOTHING INSERTED**
+
+Received minutes after the writing sheet (`rewrite_r3/LEMBAR_TULIS_S9_20261130.docx`), as a message that was only a
+paste. Verbatim:
+
+> **1. Asal teks sesi 1–6.** Semuanya saya tulis sendiri. Dari catatan yang ada, bagian yang saya susun mencakup
+> beberapa bagian Metode, yaitu E221, E223, E224, judul E222, serta bagian Hasil §3.4 (FS7).
+>
+> **2a. Empat alasan situs tidak tercatat.** Situs bisa tidak tercatat karena lingkungan lokasinya memang tidak cocok
+> untuk dihuni, belum pernah disurvei, tertimbun sehingga belum ditemukan, atau sudah hancur. Makalah ini hanya
+> memodelkan alasan pertama, yaitu kesesuaian lingkungan. Skor rendah berarti kondisi lingkungan kurang sesuai menurut
+> pola yang dipelajari model, bukan berarti tidak ada situs. Sebaliknya, skor tinggi menunjukkan kesesuaian lingkungan
+> yang lebih besar, tetapi bukan bukti bahwa situs arkeologi pasti ada di sana.
+>
+> **2b. Literatur dan posisi makalah.** Lobo (2008) menunjukkan bahwa AUC tidak dapat dibandingkan begitu saja jika
+> latar evaluasinya berbeda. Barve (2011) menekankan pentingnya area yang dapat diakses dalam pemodelan dan evaluasi,
+> sedangkan Hijmans (2012) menunjukkan bahwa susunan spasial latar dapat menggelembungkan AUC. Phillips (2009) membahas
+> target-group background sebagai pendekatan koreksi yang telah mapan. Barbet-Massin (2012) dan Senay (2013) menunjukkan
+> bahwa pilihan pseudo-absence juga memengaruhi kinerja yang dilaporkan.
+> Pendekatan pemodelan semacam ini sudah digunakan dalam arkeologi, antara lain oleh Banks (2006), Verhagen dan Whitley
+> (2012), Howey (2016), Noviello (2018), dan Yaworsky (2020), dengan Franklin (2009) sebagai rujukan umum. Jadi, makalah
+> ini bukan mengklaim sebagai penggunaan pertama pemodelan kesesuaian dalam arkeologi. Kontribusinya adalah
+> membandingkan beberapa rancangan latar, menguji pengaruhnya terhadap evaluasi dan peta prioritas, serta menggunakan
+> dunia sintetis dengan intensitas yang diketahui. Makalah ini juga membedakan penilaian menggunakan latar
+> masing-masing desain dan latar evaluasi bersama.
+>
+> **2c. Tiga studi terapan.** Castiello dan Tonini (2021) menggunakan Random Forest untuk permukiman Romawi di Zürich
+> dengan AUC 0,71–0,72. Wang dkk. (2023) melaporkan AUC 0,82–0,90 di Jepang dan Shaanxi. Comer dkk. (2023) menunjukkan
+> bahwa pemilihan sampel latih dan uji mengubah kinerja terukur; kajian ini paling dekat dengan argumen makalah kami.
+>
+> **3. Pemeriksaan PDF beku:** sudah ok
+
+**Content check (Claude):** every statement agrees with the fact sheet and the sources as checked (Castiello & Tonini
+AUC 0.71 / 0.72; Wang, Shi & Oguchi 0.816–0.901; Comer et al., the narrow claim only). 2b drops eight sources of the
+old paragraph (warren2011, radosavljevic2014, lobo2010, araujo2006, wisz2009, roberts2017, valavi2019, kvamme2006).
+
+**Why provenance was asked before anything else (C098 rule):**
+- the numbering 1 / 2a–2c / 3 follows Claude's chat message, not the sheet's A1–A4;
+- 2b and 2c follow Claude's chat bullets in the same order and largely the same words ("menggelembungkan AUC",
+  "pilihan pseudo-absence … kinerja yang dilaporkan", "paling dekat dengan argumen");
+- item 1 says "Dari catatan yang ada" and lists as "the parts I composed" exactly the five pieces that ChatGPT composed
+  on 16 Nov — it does not answer the question asked (anything *besides* those five?);
+- item 3 approves a frozen PDF that has not been produced yet;
+- register and punctuation differ from the PI's own typing of the same morning; earlier the same day the PI wrote
+  "ga ada dikte2an hari ini".
+
+**Status:** not translated into the manuscript, not inserted. Asked the PI: typed by him, or composed by another AI
+from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approval (no frozen PDF exists).
