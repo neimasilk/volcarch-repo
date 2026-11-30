@@ -1,7 +1,7 @@
 # E238: Mencocokkan nama desa prasasti dengan nama desa sekarang, dengan uji pembanding
 
-**Status:** PRE-REGISTERED (DESIGN.md, 2026-11-30) — **langkah 0 selesai 2026-11-30**, dengan satu penyimpangan (D1);
-pencocokan belum dijalankan.
+**Status:** **FAILED (NEGATIVE menurut aturan §5)** — 2026-11-30. Langkah 0 dengan satu penyimpangan (D1); uji tingkat
+desa saja. Hasil informatif negatif: lihat Result.
 **Line:** 05_archival_nlp (utama), 04_language_text · **Memperdalam:** P23 · **Bila berhasil membuka:** E226
 
 **Hypothesis:** nama desa dalam prasasti abad ke-8–10 dari Kedu dan Prambanan–Mataram lebih sering cocok (dengan
@@ -53,12 +53,44 @@ itu akan memberi wilayah sendiri lebih banyak kecocokan kebetulan. **Jadi uji ha
 ini dinyatakan dalam hasil. Catatan untuk nanti (tidak dijalankan): uji tingkat dusun dengan nama wilayah sendiri
 di-subsampel sampai kerapatannya sama.
 
-## Berikutnya
+## Run (2026-11-30, sesudah langkah 0 di-push `3be943f`)
 
-`scripts/02_match.py` (kunci banding T1–T3, umpan) dan `scripts/03_test.py` (O1–O4, uji tanda), lalu hasil.
+`scripts/02_match.py` → `results/matches.csv`, `results/decoys.csv`; `scripts/03_test.py` → `results/summary.json`,
+`results/candidates_G.csv`, `results/o4_identifications.csv`.
 
-**Result:** — (belum dijalankan)
+Catatan pelaksanaan (bukan penyetelan; tertulis di kepala `02_match.py`): "diakritik dilepas" juga mencakup ə→e dan
+ṇ→n yang tidak disebut di daftar; aspirat ejaan prasasti (*bh*) dibiarkan karena aturan 6 hanya untuk nama sekarang;
+nama dengan beberapa ejaan cocok bila salah satu ejaannya cocok; suku kata untuk umpan dipotong secara mekanis.
 
-**Conclusion:** —
+**Result:**
+
+| Ukuran (170 nama primary) | Wilayah sendiri | K1 | K2 |
+|---|---|---|---|
+| O1, ≥ 1 kecocokan T1 | 4 (2,4 %) | 9 (5,3 %) | 8 (4,7 %) |
+| O1, ≥ 1 kecocokan T1∪T2 | **7 (4,1 %; CI 1,2–7,1 %)** | **12 (7,1 %; CI 3,5–11,2 %)** | **12 (7,1 %)** |
+| O1, ≥ 1 kecocokan T1∪T2∪T3 | 25 (14,7 %) | 29 (17,1 %) | 26 (15,3 %) |
+
+- **Uji tanda (T1∪T2):** terhadap K1, hanya-sendiri 3 vs hanya-pembanding 8 (keduanya 4), p satu sisi = 0,97; terhadap
+  K2 sama persis, p = 0,97. Nama prasasti **tidak** lebih sering cocok di wilayah temuannya sendiri.
+- **O2:** rata-rata kecocokan umpan di wilayah sendiri 0,021 per nama; kecocokan nama asli 0,053. Nama asli lebih
+  sering cocok daripada susunan bunyi acak, tetapi sama seringnya di mana saja di Jawa: itu tanda kata Jawa yang
+  lazim dipakai sebagai nama tempat (Kandangan, Binangun, Guntur, Parang, Bungur), bukan tanda kesinambungan lokasi.
+- **O3:** |G| = 1 (*rasuk* → Desa Rasukan, Kec. Ngombol, Purworejo; rata-rata umpan 0,59, jadi lemah pun).
+- **O4 (cek):** dari 13 kunci yang punya identifikasi terbit (11 nama primary), tak satu pun punya calon tingkat desa
+  yang sama dengan tempat di literatur. Sebagian besar identifikasi itu menunjuk dusun/kampung (Meteseh, Dumpoh, Ijo,
+  Cepit) atau memerlukan perubahan bunyi besar, persis seperti diperkirakan DESIGN §6.
+- 96 nama non-primary: 3 punya kecocokan T1∪T2 di wilayah sendiri (dilaporkan, tanpa uji).
+
+**Verdict (aturan §5): NEGATIVE.** Pencocokan nama tingkat desa dengan aturan ejaan dan bunyi ini tidak lebih baik
+dari kebetulan; arahnya bahkan terbalik (lebih banyak kecocokan di pembanding, meski tidak bermakna). E226 tetap
+terparkir. Untuk P23: "lokasi adalah leher botol" kini punya ukuran — 4 % nama punya padanan nama desa di wilayahnya
+sendiri, lebih rendah dari 7 % di wilayah Jawa yang jauh.
+
+**Conclusion:** Nama desa prasasti abad ke-8–10 tidak bertahan sebagai nama desa sekarang di wilayah temuannya dalam
+kadar yang bisa dibedakan dari kebetulan, pada tingkat desa dan dengan aturan sederhana ini. Hasil ini tidak berkata
+apa-apa tentang tingkat dusun (sumbernya tidak sebanding, langkah 0) atau tentang perubahan bunyi besar. Langkah
+berikut yang masuk akal (tidak dijalankan, tidak dijanjikan): uji tingkat dusun dengan GeoNames yang di-subsampel
+sampai kerapatannya sama di tiga wilayah. Bagi program "tafonomi catatan" ini satu ukuran lagi tentang penyaringan:
+catatan administratif modern (daftar desa Kemendagri) tidak membawa jejak nama sīma pada tingkat yang terdeteksi.
 
 **AI use:** desain dan skrip oleh Claude; pencocokan deterministik; tanpa pemeriksa manusia (DESIGN §8).

@@ -1,0 +1,121 @@
+{
+  "n_primary": 170,
+  "n_other": 96,
+  "O1": {
+    "T1": {
+      "own": {
+        "names_with_match": 4,
+        "share": 0.0235,
+        "ci95": [
+          0.0059,
+          0.0471
+        ],
+        "total_desa_matches": 6
+      },
+      "K1": {
+        "names_with_match": 9,
+        "share": 0.0529,
+        "ci95": [
+          0.0235,
+          0.0882
+        ],
+        "total_desa_matches": 14
+      },
+      "K2": {
+        "names_with_match": 8,
+        "share": 0.0471,
+        "ci95": [
+          0.0176,
+          0.0824
+        ],
+        "total_desa_matches": 9
+      }
+    },
+    "T1+T2": {
+      "own": {
+        "names_with_match": 7,
+        "share": 0.0412,
+        "ci95": [
+          0.0118,
+          0.0706
+        ],
+        "total_desa_matches": 9
+      },
+      "K1": {
+        "names_with_match": 12,
+        "share": 0.0706,
+        "ci95": [
+          0.0353,
+          0.1118
+        ],
+        "total_desa_matches": 22
+      },
+      "K2": {
+        "names_with_match": 12,
+        "share": 0.0706,
+        "ci95": [
+          0.0353,
+          0.1118
+        ],
+        "total_desa_matches": 13
+      }
+    },
+    "T1+T2+T3": {
+      "own": {
+        "names_with_match": 25,
+        "share": 0.1471,
+        "ci95": [
+          0.0941,
+          0.2059
+        ],
+        "total_desa_matches": 45
+      },
+      "K1": {
+        "names_with_match": 29,
+        "share": 0.1706,
+        "ci95": [
+          0.1176,
+          0.2294
+        ],
+        "total_desa_matches": 87
+      },
+      "K2": {
+        "names_with_match": 26,
+        "share": 0.1529,
+        "ci95": [
+          0.1,
+          0.2059
+        ],
+        "total_desa_matches": 53
+      }
+    }
+  },
+  "sign_tests_T1T2": {
+    "K1": {
+      "own_only": 3,
+      "control_only": 8,
+      "both": 4,
+      "neither": 155,
+      "p_one_sided": 0.96728515625
+    },
+    "K2": {
+      "own_only": 3,
+      "control_only": 8,
+      "both": 4,
+      "neither": 155,
+      "p_one_sided": 0.96728515625
+    }
+  },
+  "O2": {
+    "mean_decoy_matches_T12_own_per_name": 0.0208,
+    "mean_actual_matches_T12_own_per_name": 0.0529,
+    "mean_share_decoys_with_match": 0.0169,
+    "share_names_with_actual_match": 0.0412
+  },
+  "O3_G_size": 1,
+  "O4_identified_keys": 13,
+  "O4_candidate_equals_literature": 0,
+  "other_96_names_with_T12_own_match": 3,
+  "verdict": "NEGATIVE",
+  "note": "Desa level only (step 0: hamlet sources not comparable). Deviation D1 in README."
+}
