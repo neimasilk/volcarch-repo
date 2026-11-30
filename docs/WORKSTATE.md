@@ -1,6 +1,16 @@
 # WORKSTATE — Orbit Dashboard
 
-**Updated:** 2026-11-19 · **This file is short by design. Keep it that way.**
+**Updated:** 2026-11-20 · **This file is short by design. Keep it that way.**
+
+> ## 🟠 2026-11-20 — **P2 rewrite session 8 DONE: the five C098 pieces are the PI's text (freeze-blocker tags 0); length is NOT ~500 over**
+> The 19 Nov "≈ 12,056" counted the review PDF's line numbers. Journal rule, everything included, compiled without line
+> numbers: **11,444 → 11,410** after today (strictest token count 11,588). Dial paragraph confirmed the PI's; §2.6
+> run-in titles reduced to experiment codes (PI decision; F78 closed); E221 (dictation), E223, E224, FS7 (typed by the
+> PI) inserted. **New C099:** turnover numbers are 1 − Jaccard but read as "share of the top decile that changes"
+> (true share 16.4–31.1 % / 26.4–37.8 %). Open PI decisions: F79, C099, F81, F82, FS7 → 28, Methods cap method.
+> Mailbox 18–20 Nov: nothing from JCAA, OL, Nastiti, VEGAN, arXiv (JISEBI accepted the PI's Papua Kokas NMT paper, 19 Nov
+> — outside this repo). **Not committed.** Next: **21–22 Nov Introduction**. Handoff `docs/HANDOFF_20261121.md`.
+> Ledger next **C100**; canary 228.
 
 > ## 🟠 2026-11-19 — **P2 rewrite session 7 DONE: the Discussion (§4.1–§4.5) is the PI's text; no extension (PI)**
 > 17–18 Nov had no sitting. Today the PI decided **not to ask for an extension** (30 Nov stands; daily sittings incl.

@@ -1867,3 +1867,109 @@ an equal cut elsewhere.
 - **New flag for the PI:** the dial paragraph's title "The hard_frac dial on real data" is the only visible use of the
   idiom "dial" (R1-4).
 - Current lengths as read: dial 53, E221 43, E223 47, E224 21, FS7 46 (FS8 would cut 18).
+
+### Length by the journal's rule — counted 2026-11-20 (Claude, no PI time; corrects the 19 Nov estimate)
+
+- **Rule** (`VENUE.md` A2): "normally under 11,500 words … All word limits include referencing and citation." How tables,
+  captions and statements are counted is not stated, so every region is counted and the total includes all of them.
+- **Method:** `rewrite_r3/count_jcaa_regions.py` compiles three scratch variants of v0.4 **without line numbers**
+  (full; captions without table bodies; no floats), inserts region markers, strips page numbers, and counts tokens with
+  a letter or digit in the `pdftotext` output (in-text citations counted as rendered).
+- **Result (v0.4 as of 19 Nov, before session 8):**
+
+  | Region | Running text | Captions | Table bodies | All |
+  |---|---|---|---|---|
+  | Title, abstract, keywords | 328 | 0 | 0 | 328 |
+  | 1 Introduction | 1,417 | 56 | 461 | 1,934 |
+  | 2 Methods | 1,503 | 126 | 241 | 1,870 |
+  | 3 Results | 3,694 | 470 | 143 | 4,307 |
+  | 4 Discussion | 1,068 | 2 | −1 | 1,069 |
+  | 5 Conclusions | 320 | 0 | 0 | 320 |
+  | Supplementary list | 189 | 0 | 1 | 190 |
+  | Ack., funding, interests, contributions, data, AI declaration | 365 | 0 | 0 | 365 |
+  | References | 983 | 2 | −2 | 983 |
+  | Figure alt text | 78 | 1 | −1 | 78 |
+  | **Total** | **9,945** | **657** | **842** | **11,444** |
+
+  Floats drift to later pages, so their split between regions is approximate (hence the ±1–2 cells); the totals are not.
+  Strictest count (every token, incl. 40 checkmarks, 30 ±, 25 isolated dashes, 16 bullets): **11,628**.
+- **Why 19 Nov said ≈ 12,056:** the review PDF prints line numbers. Its text has 12,503 tokens against 11,674 in the
+  same PDF without line numbers; 801 of the 829 extra tokens are bare integers. The 19 Nov stripping removed only part
+  of them. **So the manuscript is not ~500 over:** everything included it is 11,444 (56 under); by the literal rule
+  (text with citations + references, tables not named) about 10,100; only the strictest token count is over (+128).
+- **Consequence:** the cut list is a reserve, not a must. Recommended target (PI decides): the all-inclusive count
+  ≤ 11,500 after the Introduction, Conclusions and abstract are rewritten (21–23 Nov), with the rewritten pieces no
+  longer than the current ones; a repetition-only reserve list follows before 25 Nov.
+
+## Session 8 — 2026-11-20 (the five C098 pieces + dial check)
+
+- **Dial paragraph — provenance confirmed by the PI:** "dial asli saya" (the Indonesian of 13 Nov is the PI's own
+  wording; it began "Dial hard_frac pada data nyata. Pada rancangan hybrid, 11 nilai hard_frac …", log session 6).
+  `PROVENANCE-CHECK` tag removed; text unchanged. Freeze-blocker tags 6 → **5** (the five C098 pieces).
+- **F78 (new, open):** the run-in title "The \texttt{hard\_frac} dial on real data" is the only printed "dial" in v0.4
+  (other hits are `fig:dial` labels and comments). The round-2 response letter (`response_to_reviewers_r2.tex`
+  l. 160–166, uploaded 2 Nov) told R1 that "dial", "home-court" and "judged at home" were removed throughout the text and
+  figures. Keeping the word contradicts that statement. Default: the PI words a literal title (no Claude wording).
+  "ladder" stays (the letter says it is kept and defined in Section 1.3).
+- **E221 — PI text received** (`/voice` dictation, raw; STT "sheet" = seed, "Jakart" = Jaccard): "10 seed menghasilkan
+  90 permukaan, 3 desain kali 3 algoritma, seluruh wilayah dilatih dengan semua presensi. Jaccard mengukur kesepakatan
+  desil teratas antara ensemble K seed dan 10 seed 50 subset per K. Pergantian dihitung dari 405 pasangan seed tunggal
+  45 kali 3 kali 3." No title given.
+  Proposed English: "Ten seeds produce 90 surfaces (3 designs × 3 algorithms) over the whole study area, trained on all
+  presences. Jaccard measures top-decile agreement between an ensemble of k seeds and one of 10 seeds, with 50 subsets
+  per k. Turnover is computed from 405 pairs of single seeds (45 × 3 × 3)." (≈ 50 words; old 43.)
+  Verified from code/CSVs: 90 = 10 × 3 × 3 (`01_seed_stability.py` l. 75–90); presences 378 (`e221_outcome.json`);
+  405 = 45 × 9 (`e221_turnover_pairs.csv`); k = 1–9. **F79:** `N_SUBSETS = 50` applies only when C(10,k) > 50
+  (k = 3–7); k = 1, 2, 8, 9 use all 10 / 45 / 45 / 10 combinations (l. 104–107) → default "at most 50 subsets per k" (+2).
+- **C099 (new ledger item):** turnover numbers in §3.8 l. 579–580, §3.3 l. 500, Discussion l. 713 and Table S9 are
+  1 − J (share of the union of two top deciles found in only one map), but the sentences say "of the cells in the top
+  10% … change". Share of one map's top decile replaced = (1 − J)/(1 + J): compiled **16.4–31.1 %** (vs 28.1–47.4),
+  cleaned **26.4–37.8 %** (vs 41.6–54.8). Default B: replace the numbers, keep the PI's sentences; A: keep 1 − J and
+  the PI words the definition. PI decides.
+- **E222 label, E223, E224, FS7 — text received as a pasted block** (fully punctuated, en dash, β list with
+  semicolons; unlike the E221 dictation minutes earlier). **Provenance asked before insertion** (C098 rule).
+  Numbers verified: E223 A 12 rows, n = 20, paired by seed, `stats.t.interval` 95 % (`01_robustness.py` l. 52–61); E223
+  C β {0.5, 1.0, 1.5, 2.5, 4.0} × 3 designs × 10 seeds on a uniform common background (l. 140–153); E224 120 runs =
+  2 arms × 10 worlds × 2 configs × 3 algorithms, 30 TGB–random pairs per arm (`e224_runs.csv`); E220 own 0.7071 → 0.7113
+  → … → 0.8422, rising 10/10 (`e220_sweep.csv`, mean of 20 seeds × 3 algorithms).
+  Flags: titles for E221/E223/E224 were part of the ChatGPT pieces → the PI words them (with F78); **F81** "lengan" →
+  "group" (§3.6 uses "group"); **F82** add "(E218b)" to l. 514 so the new FS7 ("In E220 …") contrasts (+1); FS7 drops
+  the E218b repeat (FS8 taken by the PI's text, −16). E224's "120 runs and 30 pairs" repeats §3.6 (reserve cut −10).
+  Length with defaults: Methods ≈ 1,432 (PI cap 1,420, set when the total was thought to be at the limit); total
+  unchanged at ≈ 11,444.
+- **Reply received as a pasted block (titles, flags, length) — provenance questioned, nothing inserted.** Traces: it
+  says the four flags are "not in the S8 fact sheet I read" (they were in Claude's chat reply, not the sheet); it
+  repeats "~500 words over", which Claude corrected at the start of the session (11,444); it does not answer the
+  provenance question; the proposed titles are close rewordings of the 16 Nov ChatGPT titles ("seed stability of the
+  priority map" → "Priority-map stability across seeds"; "synthetic worlds A–D" → same; "intervals and MaxEnt
+  regularisation" → "Paired intervals and …"; "testing an explanation of the TGB null" → "Testing a possible
+  explanation for …"), and the E222 one contradicts the label in the PI's previous block ("Empat dunia sintetis dengan
+  intensitas diketahui"). Asked the PI whether this reply and the previous block were composed with another AI.
+  Decisions in it (FS8 yes; Methods cap 1,420 kept; total ≤ 11,500) are process decisions, valid from the PI even if
+  discussed elsewhere — Claude asked the PI to reconfirm the cap knowing the corrected count. Flags F79, C099, F81, F82
+  re-sent in standalone form.
+- **Titles — PI decision (20 Nov): "ok lakukan seperti saran kamu, dan itu adalah keputusan saya"** = option A: every
+  run-in title in §2.6 reduced to the experiment code (Claude declined to draft titles: manuscript text, editor's rule).
+  Deleted: "common-background benchmark" (E217, PI 13 Nov), "isolating the artefact" (E218, PI 13 Nov), "The hard_frac
+  dial on real data" → **"E218b and E220."** (**F78 closed**; no printed "dial" left), and the ChatGPT titles of E221,
+  E222, E223, E224 (C098). The PI's pasted alternative titles (near-rewordings of the ChatGPT ones) are not used.
+- **E221 INSERTED** (PI's dictation, English as proposed; F79 still open, noted in the tex comment). ChatGPT paragraph
+  deleted (rule 6). Freeze-blocker tags 5 → **3** (E223, E224, FS7 — provenance of the 20 Nov block still asked).
+- Compile ×2 clean, **37 pp.**, 0 undefined. Journal-style count (`count_jcaa_regions.py`): Methods region 1,503 →
+  1,481, total **11,444 → 11,422** (strictest 11,601).
+- **Correction to Claude's own claim:** Claude said dropping the titles saves ±30 words "in Methods" and brings it
+  back under 1,420. That holds for the journal-style count only. The cap's own method (the subsection counter, which
+  drops every command with its argument, so run-in titles were never counted) gives Methods **1,424 at HEAD → 1,429
+  now** (+5 from E221; the logged 1,419 of 16 Nov had already drifted by +5). Told to the PI.
+- **Provenance of the 20 Nov block — PI: "ketik sendiri"** (typed by the PI; recorded as the PI's statement). After a
+  short exchange in which the PI said the research idea is entirely his and AI only translates it — agreed; the line
+  is only that the sentences translated must be the PI's (declaration wording "written by the author in Indonesian,
+  translated with Claude").
+- **INSERTED (English as shown to the PI):** E223 (49 words as read), E224 (21; "lengan" → "group", F81 open), FS7 in
+  §3.4 (32 as read; FS8 applied by the PI's decision — the E218b sentence and the old "This initial dip does not appear
+  in E220" sentence deleted). ChatGPT paragraphs of 16 Nov deleted (rule 6). **Freeze-blocker tags 3 → 0.**
+- Compile ×2 clean, **37 pp.**, 0 undefined; PDF text checked (β list, "−", `road_dist`, FS7). Journal-style count
+  **11,410** (strictest 11,588); Methods by the cap's method **1,434** (cap 1,420), journal-style Methods region 1,482.
+- **Still open for the PI:** F79 (E221 "at most 50"), C099 (turnover definition), F81 (group/arm), F82 ("(E218b)" in
+  §3.4), FS7 to 28 (PI's cap; lossless: drop the repeated "from 0.7071" → 30, or "the first step rises to 0.7113" → 28),
+  Methods cap measured (a) by the old counter (needs ≈ −14 by repetition cuts) or (b) by the journal-style count.

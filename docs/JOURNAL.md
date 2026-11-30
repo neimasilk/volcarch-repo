@@ -12167,3 +12167,34 @@ tidak ada dari Go Frendi.
   sel × 20 seed; E224 120 run). Keputusan PI: speech-to-text tidak perlu disebut di deklarasi AI; urusan TTS/STT
   dikerjakan PI di tempat lain. Commit `e386b9c` (sesi 7) dan `67eea6b` (persiapan sesi 8 + handoff), belum di-push.
   Sesi berikutnya 20 Nov: mulai dari `docs/HANDOFF_20261120.md`.
+
+## 2026-11-20 (Jumat) — P2 sesi 8 selesai: kelima bagian C098 kini teks PI; panjang naskah ternyata tidak ±500 di atas
+
+- **Status awal:** kanari hijau 228; inBox kosong. Kotak surat 18–20 Nov: tidak ada dari JCAA, OL, Nastiti, VEGAN,
+  arXiv. (Pencarian pertama "after:2026/11/18" mengembalikan 0 baris; diulang "after:2026/11/15" → 83 baris.)
+  [BRIDGE → 07_career] JISEBI menerima naskah PI "Papua Kokas NMT" (19 Nov) — di luar VOLCARCH, item KUM.
+- **Hitungan panjang resmi (utang Claude):** aturan JCAA "normally under 11,500 words … include referencing and
+  citation"; cara hitung tabel/caption tidak disebut. `rewrite_r3/count_jcaa_regions.py` mengompilasi tiga varian
+  tanpa nomor baris (lengkap / caption tanpa isi tabel / tanpa float), penanda wilayah, nomor halaman dibuang. v0.4
+  awal hari: **11.444** semua bagian (teks berjalan 9.945, caption 657, isi tabel 842); hitungan paling ketat (✓, ±,
+  tanda pisah ikut) 11.628. **Angka 19 Nov ≈ 12.056 tercemar nomor baris** (PDF review 12.503 token vs 11.674 tanpa
+  nomor baris; 801 dari 829 selisih = bilangan polos). Jadi bukan ±500 di atas; daftar potongan = cadangan.
+- **Sesi 8 (PI):** paragraf dial dikonfirmasi tulisan PI ("dial asli saya"). Judul paragraf §2.6 → kode eksperimen
+  (keputusan PI; Claude menolak menyusun judul karena itu teks naskah; judul alternatif tempelan PI — parafrase dekat
+  judul ChatGPT — tidak dipakai) → F78 ditutup, tak ada "dial" tercetak. E221 (dikte `/voice`), E223, E224, FS7
+  (diketik PI; pernyataan PI "ketik sendiri" setelah Claude bertanya karena blok tempelan rapi dan satu balasan tempelan
+  berciri jawaban AI yang hanya membaca lembar fakta) diterjemahkan dan disisipkan; FS8 diterapkan. Tanda
+  `AI-COMPOSED-REWRITE`/`PROVENANCE-CHECK` **6 → 0**. Kompilasi ×2 bersih, 37 hlm. Panjang **11.410**.
+- **PI menyampaikan:** ide riset murni miliknya; AI memberi pilihan, PI memutuskan. Disepakati — batasnya hanya bahwa
+  kalimat naskah berasal dari PI (deklarasi: ditulis penulis dalam bahasa Indonesia, diterjemahkan dengan Claude;
+  ChatGPT untuk diskusi/menguji keputusan).
+- **Ditemukan saat verifikasi (dari kode/CSV):** **C099** — angka turnover (§3.8, §3.3, Diskusi l. 713, Tabel S9) = 1 −
+  Jaccard, tetapi kalimatnya menyebut bagian desil teratas yang berganti; bagian itu (1 − J)/(1 + J) = 16,4–31,1 %
+  (lengkap) / 26,4–37,8 % (bersih). Aturan line 01 #3 ("31–45 % … turn over") juga memakai 1 − J. **F79** — "50 subset
+  per k" hanya untuk k = 3–7 (k = 1, 2, 8, 9 memakai semua kombinasi). **F81** lengan → group. **F82** "(E218b)" di l. 514.
+- **Ralat klaim Claude sendiri:** membuang judul menghemat ±30 kata hanya di hitungan versi jurnal; penghitung batas
+  Metode lama tidak pernah menghitung judul → Metode 1.424 (HEAD) → **1.434** sekarang (batas PI 1.420).
+- **Keputusan PI:** judul = kode; FS8 ya; batas Metode 1.420 dan total 11.500 tidak dilonggarkan (diberikan saat PI
+  masih memakai angka ±500; cara ukur batas Metode (a)/(b) ditanyakan). Terbuka: F79, C099, F81, F82, FS7 → 28 kata.
+- Log `PI_PROSE_LOG_R3.md` sesi 8; ledger C099 baru, C098 diperbarui. Handoff `docs/HANDOFF_20261121.md`; 20 Nov
+  diarsipkan. **Belum di-commit.** Berikutnya 21–22 Nov: Pendahuluan (sesi 9, persiapan belum dibuat).

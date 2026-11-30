@@ -100,6 +100,10 @@ re-raised inside the v0.2 response letter; the answer is the journal's to give).
 
 ## Next actions for Claude
 
+- **Inbox [BRIDGE from 01, 2026-11-20]:** JISEBI (Unair) accepted the PI's revised paper "Revitalizing the Endangered
+  Papua Kokas Language: A Low-Resource NMT Approach using Transformers" (editor decision mail, 19 Nov 2026). Outside
+  VOLCARCH, but a KUM item for `user_professor_roadmap`; record when the career ledger is next reviewed. Nothing to do now.
+
 - 🅿 **PhD correspondence PARKED 2026-08-11 (PI).** Verberne, Lamqaddam, Edinburgh, Vossen paused.
       Drafts kept on disk for revival. **If/when the Leiden track revives:** weave the **P2 self-refutation
       (submitted 11 Aug)** into the Verberne reply's falsifiability line — a candidate who refuted their

@@ -1,7 +1,24 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-19 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+**Updated:** 2026-11-20 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
 
+> ## 🟠 20 Nov — **P2 session 8 DONE: the five C098 pieces are the PI's text; freeze-blocker tags 0; the manuscript is NOT ~500 over**
+> - **Length corrected:** the 19 Nov "≈ 12,056" counted the review PDF's line numbers (801 of 829 extra tokens are bare
+>   integers). By the journal rule, everything included (title, abstract, text, tables, captions, statements,
+>   references, alt text), compiled without line numbers: **11,444 at the start → 11,410 now**; strictest token count
+>   (✓, ±, dashes counted) 11,588. Tool: `papers/P2_settlement_model/rewrite_r3/count_jcaa_regions.py`.
+> - **Dial paragraph:** PI "dial asli saya" → tag removed. **Titles (PI decision):** every run-in title in §2.6 is now the
+>   experiment code (E217. · E218. · E218b and E220. · E221. … E224.) → **F78 closed** (no printed "dial"); the PI's
+>   pasted alternative titles (near-rewordings of the ChatGPT ones) not used; Claude did not draft titles.
+> - **Inserted (translated, numbers re-derived from code/CSVs):** E221 (`/voice` dictation), E223, E224, FS7 (typed by
+>   the PI — PI's statement "ketik sendiri" after Claude asked; FS8 applied). ChatGPT paragraphs deleted.
+>   `grep -c "AI-COMPOSED-REWRITE\|PROVENANCE-CHECK"` = **0**. Compile ×2 clean, **37 pp.**
+> - **New ledger C099:** turnover numbers (§3.8, §3.3, Discussion l. 713, Table S9) are 1 − Jaccard but the sentences
+>   describe the share of a top decile that changes; that share is 16.4–31.1 % (compiled) / 26.4–37.8 % (cleaned).
+> - **Open PI decisions (defaults in `docs/HANDOFF_20261121.md`):** F79, C099, F81, F82, FS7 → 28 words, Methods cap
+>   (old counter 1,434 vs cap 1,420; journal-style Methods region 1,482).
+> - **Not committed** (waits for the PI's word). **Next: 21–22 Nov Introduction** (session 9; prep not yet built).
+>
 > ## 🟠 19 Nov — **P2 session 7 DONE: the whole Discussion (§4.1–§4.5) is now the PI's text; no extension (PI)**
 > - **PI decisions:** no extension request, 30 Nov stands, the PI works every day incl. weekends (calendar below).
 >   F65–F76 default with F71 included (in §4.1), F75 = old §4.3 merged into the heritage subsection, F76 titles kept.

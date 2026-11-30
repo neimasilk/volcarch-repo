@@ -306,29 +306,33 @@ A single shared lattice allows backgrounds to be compared on an equal footing an
 A 150~m lattice test (E218) with XGBoost and five seeds keeps the random-to-hybrid rise on own backgrounds (0.711 to 0.757) but not on the common background (0.705 to 0.704).
 
 % PI prose 2026-11-13 (session 6, F56; log PI_PROSE_LOG_R3.md, session 6).
-\paragraph{E217 -- common-background benchmark.}
+% 2026-11-20 (session 8, PI decision "ok lakukan seperti saran kamu, dan itu adalah keputusan saya"): run-in titles in Section 2.6 reduced to experiment codes (F78, C098 titles). Deleted title: "common-background benchmark" (PI, 13 Nov).
+\paragraph{E217.}
 The three background designs of E007--E013 are drawn on the lattice and tested with two feature sets (terrain, five variables; terrain plus \texttt{river\_dist}, six variables), three algorithms, five seeds and five spatial-block folds of 0.45\textdegree{}.
 In E217b, each seed is also scored on one common background, uniform over the whole study area and five times the number of sites in size, with the same folds.
 
 % PI prose 2026-11-13 (session 6; log PI_PROSE_LOG_R3.md, session 6).
-\paragraph{E218 -- isolating the artefact.}
+% 2026-11-20 (session 8): title reduced to the code; deleted: "isolating the artefact" (PI, 13 Nov).
+\paragraph{E218.}
 In Stage A, three training designs are compared on four fixed evaluation backgrounds: uniform, TGB, hybrid and spatially stratified.
 The experiment uses three algorithms and 20 seeds.
 Performance is assessed with AUC, TSS and the continuous Boyce index; Boyce is computed against a fixed uniform availability sample.
 The prediction under test is that, if the evaluation artefact is real, the hybrid design will lead only on the hybrid evaluation background.
 
-% PROVENANCE-CHECK (freeze blocker): Indonesian text of 2026-11-13, English agreed 2026-11-16 (FS6); the PI is checking whether it is their own wording or AI-composed (16 Nov). Closes C097 in content; log PI_PROSE_LOG_R3.md, session 6.
-\paragraph{The \texttt{hard\_frac} dial on real data.}
+% PI prose: Indonesian text of 2026-11-13, English agreed 2026-11-16 (FS6); provenance confirmed by the PI 2026-11-20 ("dial asli saya"). Closes C097 in content; log PI_PROSE_LOG_R3.md, sessions 6 and 8.
+% F78 CLOSED 2026-11-20 (session 8, PI decision): title reduced to the experiment codes; deleted: "The hard_frac dial on real data" (idiom "dial", R1-4).
+\paragraph{E218b and E220.}
 In the hybrid design, 11 values of \texttt{hard\_frac} (0 to 1 in steps of 0.1) are tested.
 E218b (5 seeds $\times$ 3 algorithms) is the source of the numbers in Sections~\ref{sec:nooptimum}--\ref{sec:diverge} and Figure~\ref{fig:dial}; E220 repeats it (20 seeds $\times$ 3 algorithms) and scores the own background and a common uniform background on the same folds.
 
-% E221 -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
-\paragraph{E221 -- seed stability of the priority map.}
-Ten seeds $\times$ three designs $\times$ three algorithms yield 90 prediction surfaces over the whole study area, trained on all presences.
-Jaccard measures top-decile agreement between ensembles of $k$ seeds and of 10 seeds (50 subsets per $k$); in total, 405 pairwise comparisons are computed.
+% E221 -- PI prose 2026-11-20 (session 8; /voice dictation, translated by Claude). Replaces the ChatGPT-composed paragraph and title of 16 Nov (C098; deleted). F79 OPEN: "50 subsets per k" holds for k = 3-7 only (k = 1, 2, 8, 9 use all 10/45/45/10 combinations); default "at most 50". Log PI_PROSE_LOG_R3.md, session 8.
+\paragraph{E221.}
+Ten seeds produce 90 surfaces (3 designs $\times$ 3 algorithms) over the whole study area, trained on all presences.
+Jaccard measures top-decile agreement between an ensemble of $k$ seeds and one of 10 seeds, with 50 subsets per $k$.
+Turnover is computed from 405 pairs of single seeds ($45 \times 3 \times 3$).
 
-% E222 label -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6. Claude's one-line summary deleted 2026-11-16 (F38, the PI's decision).
-\paragraph{E222 -- synthetic worlds A--D.}
+% E222 label -- 2026-11-20 (session 8, PI decision): reduced to the code; the ChatGPT-composed title "synthetic worlds A--D" (16 Nov, C098) deleted. Claude's one-line summary deleted 2026-11-16 (F38, the PI's decision).
+\paragraph{E222.}
 % PI prose 2026-11-12 (session 5; log PI_PROSE_LOG_R3.md, session 5). Facts: E222 README/DESIGN. F35 availability domain; F36 "we"; F37 "regime".
 To compare background designs where the true settlement intensity is known, we simulated four worlds on the real East Java lattice with the same pipeline.
 Each world has 10 realisations with about 300--500 observed presences.
@@ -341,14 +345,15 @@ The random, TGB and hybrid designs are tested at \texttt{hard\_frac} $0.0$, $0.3
 Truth is assessed by AUC against an independent, unbiased sample of presences on a fixed, uniform availability domain.
 Map recovery is assessed by Jaccard on the top decile and Spearman against the true intensity surface.
 
-% E223 (F57, F58) -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
-\paragraph{E223 -- intervals and MaxEnt regularisation.}
-Paired 95\% $t$-intervals for the hybrid $-$ random difference in AUC cover the 12 algorithm $\times$ evaluation-background cells of E218 (20 seeds); they are not a formal equivalence test.
-The MaxEnt sensitivity analysis uses $\beta = \{0.5, 1.0, 1.5, 2.5, 4.0\}$ on three designs and 10 seeds, with the common background.
+% E223 (F57, F58) -- PI prose 2026-11-20 (session 8; typed by the PI, PI's statement "ketik sendiri"; translated by Claude). Replaces the ChatGPT-composed paragraph and title of 16 Nov (C098; deleted). Log PI_PROSE_LOG_R3.md, session 8.
+\paragraph{E223.}
+Paired 95\% $t$-intervals for the hybrid $-$ random AUC difference are computed for 12 combinations of algorithm and evaluation background (20 seeds per cell); this is not a formal equivalence test.
+The MaxEnt sweep uses $\beta = 0.5$, $1.0$, $1.5$, $2.5$ and $4.0$, with three designs, 10 seeds and a common background.
 
-% E224 (F59, FS2) -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
-\paragraph{E224 -- testing an explanation of the TGB null.}
-One arm adds \texttt{road\_dist} as a feature; the design and the decision rules fixed before the experiment are described in Section~\ref{sec:tgbnull}.
+% E224 (F59, FS2) -- PI prose 2026-11-20 (session 8; typed by the PI, PI's statement "ketik sendiri"; translated by Claude; F81 "lengan" -> "group" as in Section 3.6, open for the PI). Replaces the ChatGPT-composed paragraph and title of 16 Nov (C098; deleted). Log PI_PROSE_LOG_R3.md, session 8.
+\paragraph{E224.}
+One group in E224 adds \texttt{road\_dist} as a feature.
+There are 120 runs and 30 pairs per group; see Section~\ref{sec:tgbnull}.
 
 % ============================================================================
 \section{Results}
@@ -512,9 +517,8 @@ The section's summary stands: the redesign can deliver a real gain, but its size
 The selection criterion is the AUC computed on a design's own background.
 In the synthetic worlds it rises from $0.7367$ at a hard-negative share of $0.0$ to $0.8904$ at $1.0$.
 On the real data it moves from $0.7208$ to $0.8435$ across the eleven points tested, with one dip of $0.0071$ between $0.0$ and $0.1$ and a continuous rise after it.
-% FS7 (FS8 open: the first sentence repeats the one above) -- AI-COMPOSED-REWRITE (freeze blocker): composed by ChatGPT, pasted 2026-11-16, translated by Claude; NOT the PI's prose (PI confirmed 16 Nov). The PI rewrites it in their own words before the freeze; log PI_PROSE_LOG_R3.md, session 6.
-In E218b, the own-background AUC falls from $0.7208$ to $0.7137$ when \texttt{hard\_frac} rises from $0.0$ to $0.1$.
-This initial dip does not appear in E220: the AUC rises from $0.7071$ to $0.7113$ at the first step and then increases at every subsequent step, up to $0.8422$.
+% FS7 -- PI prose 2026-11-20 (session 8; typed by the PI, PI's statement "ketik sendiri"; translated by Claude). FS8 approved by the PI (the E218b sentence that repeated the line above is dropped). Replaces the two ChatGPT-composed sentences of 16 Nov (C098; deleted). F82 open: "(E218b)" in the line above. Log PI_PROSE_LOG_R3.md, session 8.
+In E220, the own-background AUC rises at 10 of 10 steps, from $0.7071$ at a \texttt{hard\_frac} of $0.0$ to $0.8422$ at $1.0$; at the first step it rises from $0.7071$ to $0.7113$.
 In both kinds of data, then, the maximum lies at the end of the range tested, not inside it (Figure~\ref{fig:dial}).
 The criterion gives no indication of when to stop adding hard negatives.
 
