@@ -1,8 +1,20 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-30 · **Temperature:** 🔴 REWRITE OVERDUE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+**Updated:** 2026-11-30 · **Temperature:** 🟢 WAITING — P2 replacement uploaded 30 Nov; nothing due from us — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
 
-> ## 🔴 30 Nov — **P2: promised date reached, replacement not ready; candidate v0.5 built from the PI's own sentences; nothing uploaded or sent**
+> ## ✅ 30 Nov ~10:00 WIB — **P2 replacement files UPLOADED (JCAA #280, round 2); G12 passed; nothing due from us**
+> - Uploaded as revisions of the 2 Nov files: **10667** manuscript (`submission_jcaa_v0.5`, 33 pp., 10,267 words,
+>   22 references), **10668** supplement v0.4 (Table S6 read from the CSVs, C096 closed), **10669** response r3
+>   (quotations of the manuscript + 17 approved statements). Frozen copies: `papers/P2_settlement_model/upload_r3_20261130/`.
+> - Text: Methods, Results, Discussion = sessions 1–8; Introduction = the PI's passages + A2–A4 of 30 Nov (the PI's
+>   statement on provenance, traces on record) + sentences copied from his Results/Discussion; abstract and
+>   conclusions assembled from his sentences (declared). AI declaration rebuilt from his answers.
+> - Checks: G1 16 + 39 + headline (4 known); Crossref; journal rules; G12 (identical text). **G14 and G9 not met — PI
+>   decision → ledger C102.** Plain abstract posted to the editor 10:02 WIB. Pushed `e09efe7` before the upload.
+> - **Next:** wait for the editor; if another round comes, the full §1 in the PI's words (sheet S9, part D), an
+>   independent read and the rest period come first. Rule 3 wording updated (C099).
+>
+> ## 🔴 30 Nov (morning, superseded) — P2: promised date reached, replacement not ready; candidate v0.5 built from the PI's own sentences; nothing uploaded or sent**
 > - No sitting 21–29 Nov. The PI asked for Claude-written, "humanized" text and a same-day upload; **declined** (line
 >   contract: Claude translates only). Log: `PI_PROSE_LOG_R3.md` "Session 9".
 > - **v0.4:** defaults F79, F82, FS7 applied; **C099 = B** (16.4–31.1 % compiled, 26.4–37.8 % cleaned — rule 3's

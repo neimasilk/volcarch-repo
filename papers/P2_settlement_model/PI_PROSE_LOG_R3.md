@@ -2232,3 +2232,32 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
   shown is approved; (3) the short message to the editor with the plain abstract may be posted; (4) push the
   repository as it is; (5) the PI is logged in to the portal.
 - Portal read before uploading: no message from the editor after 3 Nov; round-2 status unchanged.
+
+### Session 9 — REPLACEMENT FILES UPLOADED (2026-11-30, about 10:00 WIB)
+
+- **Push first:** `8194f10..e09efe7` on `origin/main` (17 commits; the PI: "silahkan push, setuju push apa adanya"), so
+  the code named in the Data Availability statement was public before the upload.
+- **Portal (the PI logged in; Claude drove the browser at the PI's word "silahkan di unggah pakai playwright"):**
+  Review → Round 2 → Revisions → Upload File, each file as a **revision of the file of 2 Nov**:
+  | Portal file | Name in the portal | Local file | Pages |
+  |---|---|---|---|
+  | 10667 Manuscript | Manuscript revised round 2 - replacement 2026-11-30 | `upload_r3_20261130/P2_revised_manuscript.pdf` (= v0.5) | 33 |
+  | 10668 Supplementary file (for review) | Supplementary Tables S1-S9 round 2 - replacement 2026-11-30 | `P2_supplementary_tables.pdf` (= v0.4) | 8 |
+  | 10669 Response to reviewers | Response to Reviewers round 2 - replacement 2026-11-30 | `P2_response_to_reviewers.pdf` (= r3) | 3 |
+  The wizard stores each file at its second step ("File Added"); "Add Another File" was used twice. The dialog was
+  closed when Claude came back to it; the three files stand in the Revisions list, dated 30 November 2026. Round-2
+  status line unchanged ("Submission has been resubmitted for another review round").
+- **G12 (download back and compare): PASS.** All three fetched with the session (HTTP 200, `application/pdf`); the
+  portal rewrote them again (producer MiKTeX pdfTeX → mPDF 8.3.1; sizes 3,866,142 → 3,829,052; 217,051 → 220,409;
+  108,363 → 108,488 bytes); page counts equal (33, 8, 3); **whitespace-normalised text identical** in all three
+  (67,979; 14,119; 6,580 characters); manuscript rendered page by page at 70 dpi, both copies: at most 0.8 % of the
+  pixels of a page differ by more than 16/255 (text anti-aliasing; page 5 looked at). Not repeated at 200 dpi as on
+  2 Nov.
+- **Message to the editor** (text approved by the PI: "iya, kirimkan"), posted 2026-11-30 03:02 GMT (10:02 WIB) as a
+  reply in the Review Discussion "Revised files uploaded (round 2): waiver, AI declaration and updated abstract"
+  (thread now 4 replies): the replacement files are uploaded (manuscript, supplementary tables, response); the
+  abstract as plain text (299 words). Read back from the thread: 299 words, minus sign and interval intact.
+- **Before the upload the portal showed:** no message from the editor after 3 Nov (his last: the files are withheld
+  until the new version arrives).
+- **State:** nothing is due from us at JCAA. Open on our side: none for this upload. Known weak points of the uploaded
+  text are listed in the entries above and in the ledger (C102).

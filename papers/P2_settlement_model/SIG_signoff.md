@@ -168,7 +168,7 @@ again if the manuscript changes in response to G9.*
 | G9 independent critical read | 🔴 not done | only Claude's own full read of 30 Nov (no numeric or cross-reference error found). **PI decision 30 Nov: upload today** |
 | G10 domain reader | 🟡 | route S as in round 2; nothing new |
 | G11 non-numeric claims | 🟢 | every statement of the response letter checked on the compiled files; Figures 1–6 viewed |
-| G12 re-download | ⏳ | after the upload |
+| G12 re-download | 🟢 | uploaded ~10:00 WIB 30 Nov; three files fetched back: same page counts, identical text, renders equal within anti-aliasing (`PI_PROSE_LOG_R3.md`) |
 | G13 WIP | 🟢 | P2 and P8 only |
 | G14 rest ≥ 14 days | 🔴 not met | text completed 30 Nov. **PI decision 30 Nov: "tetap unggah hari ini"** |
 | G15 venue / cost | 🟡 | journal pages re-read 30 Nov: 11,500 words incl. references (ours 10,267), abstract ≤ 300 (299), ≤ 6 keywords (6), alt text ≤ 10 words (7 of 7), Harvard list with DOIs; APC £651, waiver on acceptance (PI decision 21 Oct) |

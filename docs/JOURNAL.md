@@ -12228,3 +12228,22 @@ tidak ada dari Go Frendi.
 - **Catatan alat:** heredoc bash kembali memakan backslash (`\ref` menjadi CR + "ef" di v0.4 — tertangkap oleh pindai
   rujukan gambar, diperbaiki, diff v0.4 diperiksa baris demi baris). Skrip dengan backslash ditulis lewat Write.
 - **Berikutnya:** keputusan PI (lihat WORKSTATE); Tabel S6 (C096) + PDF suplemen v0.4; kerangka fakta surat ronde 3.
+
+## 2026-11-30 (Senin, ±10:00 WIB) — ✅ P2 / JCAA #280: BERKAS PENGGANTI RONDE 2 DIUNGGAH
+
+- **Jalan menuju unggah (hari yang sama):** PI menyatakan suaranya sudah ada di naskah → kandidat v0.5 dirakit dari
+  kalimat PI sendiri; PI lalu mengirim A2–A4 (empat alasan, literatur, tiga studi terapan) — asal teks ditanyakan,
+  PI: "iya saya ketik sendiri" (jejak tercatat); PI membaca dan menyetujui abstrak, Pendahuluan, Kesimpulan; deklarasi
+  AI disusun dari jawaban PI dan disetujui; surat jawaban (kutipan naskah + 17 butir fakta) disetujui; rekan penulis
+  menerima versi ini lewat WA dan sudah membaca (laporan PI); PI memutuskan tetap unggah hari ini.
+- **Sebelum unggah:** G1 pada bagian depan (16 cek) + K1 (39 cek) + G1 utama (4 selisih lama); Crossref 22 entri;
+  aturan jurnal dibaca ulang (10.267 kata; abstrak 299; 6 kata kunci; alt text ≤ 10 kata); Tabel S6 dibangun dari CSV
+  (C096 ditutup), suplemen v0.4; push `8194f10..e09efe7`.
+- **Unggah:** tiga berkas sebagai revisi atas berkas 2 Nov (10667 naskah 33 hlm., 10668 suplemen 8 hlm., 10669 surat
+  jawaban 3 hlm.). **G12 lolos** (teks identik, jumlah halaman sama; portal menulis ulang PDF ke mPDF seperti
+  sebelumnya). Pesan ke editor dengan abstrak polos dikirim 10:02 WIB di utas diskusi 2 Nov.
+- **Tidak terpenuhi, dicatat apa adanya:** G14 (endap 14 hari) dan G9 (pembacaan independen) — keputusan PI. Ledger
+  **C102** (risiko diterima) dibuka; C101 ditutup.
+- **Berikutnya:** tidak ada yang jatuh tempo di JCAA; pantau kotak surat dan portal (balasan editor, keputusan ronde).
+  K6 (arah program) kembali ke meja PI. Penyebab pencarian bertanggal `gmail_check.py` yang mengembalikan 0 baris
+  belum dicari.

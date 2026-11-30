@@ -2,7 +2,19 @@
 
 **Updated:** 2026-11-30 · **This file is short by design. Keep it that way.**
 
-> ## 🔴 2026-11-30 — **P2: the promised date arrived with the replacement NOT ready; nothing uploaded; nothing sent to the editor**
+> ## ✅ 2026-11-30 ~10:00 WIB — **P2/JCAA #280: REPLACEMENT FILES UPLOADED on the promised date** (10667 manuscript 33 pp., 10668 supplement, 10669 response; G12 passed)
+> The morning block below is superseded. The PI supplied the missing Introduction pieces (four reasons, literature,
+> applied studies; provenance asked, PI: typed by himself — traces on record), read and approved abstract,
+> Introduction and Conclusions (assembled from his own sentences), answered the questions for the AI declaration,
+> approved the response letter, reported the co-author's reading, and decided to upload today. Claude verified every
+> number (16 + 39 checks), rebuilt Table S6 from the CSVs (C096 closed), pushed (`e09efe7`), uploaded the three files
+> as revisions of the 2 Nov files, fetched them back (identical text), and posted the plain abstract to the editor
+> (10:02 WIB). **Not met, by the PI's decision: G14 (14-day rest) and G9 (independent read)** → ledger **C102**
+> (accepted risk, open until the journal decides). **Nothing is due from us at JCAA.** Next: watch the mailbox and
+> the portal; K6 (programme direction) is back on the PI's desk. Handoff `docs/HANDOFF_20261130.md`. Ledger next
+> **C103**; canary 228; next free E237.
+
+> ## 🔴 2026-11-30 (morning, superseded the same day) — P2: the promised date arrived with the replacement not ready
 > No sitting on 21–29 Nov. Today the PI asked Claude to write and "humanize" the rest and to submit; **Claude declined
 > to draft or disguise manuscript text** (editor's ruling 2 Nov, the PI's reply of 3 Nov) and did everything else.
 > **Done:** checkpoint `8faf6d0`; defaults F79/F82/FS7; **C099 = B** (turnover 16.4–31.1 % / 26.4–37.8 %); Figure 2
