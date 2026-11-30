@@ -123,18 +123,13 @@ Coarsened exact matching & A matching method that compares two groups only withi
 
 \label{sec:taxonomy}
 
-A site may be absent from the record for four distinct reasons, and conflating them is the central interpretive hazard of this literature:
-
-\begin{enumerate}
-  \item \textbf{Environmentally unsuitable} --- the location was never attractive for settlement.
-  \item \textbf{Not surveyed} --- a site could be there, but no one has looked there.
-  \item \textbf{Buried} --- a site was there and is now below the detectable surface.
-  \item \textbf{Destroyed} --- a site was there and has since been erased.
-\end{enumerate}
-
-\textbf{This paper models suitability only} (mechanism 1).
-The other three are the interpretive frame, not the output of the model.
-A low suitability score does not distinguish `never settled' from `buried' or `destroyed'; a high suitability score does not assert that a site exists.
+% PI prose 2026-11-30 (session 9, A2; sent as a pasted block, PI's statement "iya saya ketik sendiri" after Claude asked;
+% translated by Claude; log PI_PROSE_LOG_R3.md, session 9). Replaces the v0.2 paragraph and numbered list (Claude text,
+% deleted under rule 6). Answers round 1, R2-A.
+A site can go unrecorded because the environment of its location was in fact not suitable for habitation, because the location has never been surveyed, because the site is buried and so has not yet been found, or because it has been destroyed.
+This paper models only the first of these reasons, environmental suitability.
+A low score means that the environmental conditions are less suitable according to the pattern the model has learned; it does not mean that there is no site.
+Conversely, a high score indicates greater environmental suitability, but it is not proof that an archaeological site is certain to be there.
 
 \subsection{Contribution and relation to prior work}
 
@@ -146,14 +141,23 @@ Thus the same empirical material now supports a more limited conclusion: the ass
 % PI prose 2026-10-22 (written in Indonesian, translated by Claude; log: PI_PROSE_LOG_R2.md, passage 6).
 The selection criterion, AUC computed on a design's own background, does not produce an optimum inside the range of hard-negative shares: in the synthetic worlds the AUC keeps rising from 0.7367 to 0.8904 as the share is raised from 0 to 1, whereas on the real data the AUC rises from a share of 0.1 onwards, with one small decrease of 0.0071 between shares of 0 and 0.1, so the maximum always lies at the end of the range tested and the criterion gives no indication of when to stop adding hard negatives.
 
-Our contribution sits \emph{inside} the ENM literature rather than beside it, and we state its boundary precisely, because this family of problems is well established in adjacent fields.
+% PI prose 2026-11-30 (session 9, A3; sent as a pasted block, PI's statement "iya saya ketik sendiri" after Claude asked;
+% translated by Claude; log PI_PROSE_LOG_R3.md, session 9). Replaces the v0.2 literature paragraph (Claude text, deleted
+% under rule 6). Answers round 1, R1-A. Sources named by the PI by first author and year; keys set by Claude.
+\citet{lobo2008} showed that AUC values cannot simply be compared when the evaluation backgrounds differ.
+\citet{barve2011} stressed the importance of the accessible area in modelling and evaluation, while \citet{hijmans2012} showed that the spatial arrangement of the background can inflate AUC.
+\citet{phillips2009} discussed target-group background as an established correction.
+\citet{barbet2012} and \citet{senay2013} showed that the choice of pseudo-absences also affects reported performance.
 
-It is established. \citet{lobo2008} showed that AUC is not comparable between models whose background differs, because the metric is computed over whatever availability domain the modeller supplied; \citet{barve2011} formalised that domain as the accessible area $M$ and showed that its delineation conditions both the fitted model and its evaluation; and \citet{hijmans2012} demonstrated that the spatial arrangement of background relative to presences inflates cross-validated AUC, proposing a null-model calibration for it.
-Model-selection criteria computed within a single background are likewise known to be unreliable guides to transferability \citep{warren2011, radosavljevic2014}, and discrimination metrics in general are known to answer a narrower question than applications ask of them \citep{guillera2015, lobo2010}.
-That the target-group correction is standard \citep{phillips2009} and that pseudo-absence choice moves reported performance \citep{barbet2012, senay2013} are both settled points.
-The transfer of species-distribution modelling into archaeology is equally established, from eco-cultural niche modelling \citep{banks2006}, through MaxEnt-based prediction of archaeological site distributions \citep{yaworsky2020, howey2016, noviello2018}, to the standard methodological reference \citep{franklin2009}.
-% Drafted by Claude at the PI's request, 2026-10-22 (C076; facts in REFERENCE_FIX_20261020.md section 2).
-Recent applied studies report fair to good discrimination when predicting site locations from environmental variables (AUC of about 0.7 to 0.9; \citealp{castiello2021, wang2023}), and \citet{comer2023} report that the way samples are drawn for training and testing can itself change the measured performance.
+Modelling of this kind has already been used in archaeology, among others by \citet{banks2006}, \citet{verhagen2012}, \citet{howey2016}, \citet{noviello2018} and \citet{yaworsky2020}, with \citet{franklin2009} as a general reference.
+This paper therefore does not claim to be the first use of suitability modelling in archaeology.
+Its contribution is to compare several background designs, to test their effect on evaluation and on priority maps, and to use synthetic worlds whose intensity is known.
+The paper also distinguishes between scoring on each design's own background and scoring on a common evaluation background.
+
+% PI prose 2026-11-30 (session 9, A4; same block and statement). Replaces the sentence Claude drafted on 22 Oct (C076; deleted).
+\citet{castiello2021} used Random Forest for Roman settlements in Zurich, with an AUC of 0.71--0.72.
+\citet{wang2023} reported AUCs of 0.82--0.90 in Japan and Shaanxi.
+\citet{comer2023} showed that the way training and test samples are selected changes the measured performance; that study is the closest to the argument of our paper.
 
 This study makes three contributions.
 First, we execute on one dataset the comparison this literature implies but rarely runs end to end: the same designs, the same folds, scored both on their own background and on a common one, so the artefact is \emph{measured} rather than argued (Section~\ref{sec:artefact}).

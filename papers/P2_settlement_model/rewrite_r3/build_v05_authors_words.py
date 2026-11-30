@@ -116,6 +116,11 @@ v4 = "; on the cleaned sites the five-seed figure is 0.70--0.77"
 once(table1, v4)
 table1 = table1.replace(v4, "")
 pointer = line_starting(s, "Table~\\ref{tab:keyterms} defines the key terms used throughout the paper.")
+# The PI's passages of 30 Nov (session 9), which stand in v0.4 under these comment lines.
+a2_block = between(s, "% deleted under rule 6). Answers round 1, R2-A.\n",
+                   "\\subsection{Contribution and relation to prior work}")
+a34_block = between(s, "% under rule 6). Answers round 1, R1-A. Sources named by the PI by first author and year; keys set by Claude.\n",
+                    "This study makes three contributions.")
 
 intro_new = "\n".join([
     "\\section{Introduction}",
@@ -133,11 +138,19 @@ intro_new = "\n".join([
     "% PI prose 2026-10-22 (written in Indonesian, translated by Claude; log: PI_PROSE_LOG_R2.md, passage 5).",
     table1.rstrip("\n"),
     "",
-    "% PI prose 2026-10-22 (passage 8A, sentences 1, 2 and 4; passage 6) and 2026-11-03/19 (sentences from 3.2 and 4.1).",
-    A8_1, A8_2, R32_a, D41_4, D41_5, D41_6, A8_4, P6, D41_9,
+    "\\subsection{Four reasons a site may be absent, and which one we model}",
+    "\\label{sec:taxonomy}",
     "",
-    "% PI prose (3.11: 22 Oct / 11 Nov; 4.3: 19 Nov), copied verbatim: what the model does not show (round 1, R2-A).",
-    R311_a_noref, D43_8_noref,
+    "% PI prose 2026-11-30 (session 9, A2; PI's statement \"iya saya ketik sendiri\"; translated by Claude). Round 1, R2-A.",
+    a2_block.strip("\n"),
+    "",
+    "\\subsection{Contribution and relation to prior work}",
+    "",
+    "% PI prose 2026-10-22 (passage 8A, sentences 1, 2 and 4; passage 6) and 2026-11-03/19 (sentences from 3.2 and 4.1).",
+    A8_1, A8_2, R32_a, D41_4, D41_5, D41_6, A8_4, P6,
+    "",
+    "% PI prose 2026-11-30 (session 9, A3 and A4; PI's statement \"iya saya ketik sendiri\"; translated by Claude). Round 1, R1-A.",
+    a34_block.strip("\n"),
     "",
     "",
 ])
@@ -162,11 +175,9 @@ para_end = "are reported on both the full and the cleaned set.\n"
 once(s, para_end)
 s = s.replace(para_end, para_end + fig_block)
 
-# Section 1.2 is gone: its two cross-references now point to Section 2.1, where the PI's sentence on the three
-# readings of a low score stands.
+# Section 1.2 is back (the PI's paragraph of 30 Nov), so the two cross-references to sec:taxonomy stay as they are.
 if s.count("Section~\\ref{sec:taxonomy}") != 2:
     sys.exit("ABORT: expected two references to sec:taxonomy")
-s = s.replace("Section~\\ref{sec:taxonomy}", "Section~\\ref{sec:covariates}")
 
 # ------------------------------------------------------------------ 3. conclusions
 concl_new = "\n".join([

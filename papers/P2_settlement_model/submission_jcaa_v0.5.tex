@@ -110,6 +110,17 @@ Coarsened exact matching & A matching method that compares two groups only withi
 \label{tab:keyterms}
 \end{table}
 
+\subsection{Four reasons a site may be absent, and which one we model}
+\label{sec:taxonomy}
+
+% PI prose 2026-11-30 (session 9, A2; PI's statement "iya saya ketik sendiri"; translated by Claude). Round 1, R2-A.
+A site can go unrecorded because the environment of its location was in fact not suitable for habitation, because the location has never been surveyed, because the site is buried and so has not yet been found, or because it has been destroyed.
+This paper models only the first of these reasons, environmental suitability.
+A low score means that the environmental conditions are less suitable according to the pattern the model has learned; it does not mean that there is no site.
+Conversely, a high score indicates greater environmental suitability, but it is not proof that an archaeological site is certain to be there.
+
+\subsection{Contribution and relation to prior work}
+
 % PI prose 2026-10-22 (passage 8A, sentences 1, 2 and 4; passage 6) and 2026-11-03/19 (sentences from 3.2 and 4.1).
 Every background design is benchmarked against Maximum Entropy (MaxEnt), a widely used presence--background modelling method \citep{elith2006}, on the same cross-validation folds; this comparison is the decisive analysis of the study.
 An initial analysis showed a `ladder': a sequence of seven experiments (E007--E013) whose reported AUC rose from 0.659 (E007) to 0.751 (E013, mean over seeds), with a single dip at E009.
@@ -119,11 +130,22 @@ On the cleaned sites the gain on the common background is $+0.0510$ (interval [$
 So the design gain depends on the presence data.
 Thus the same empirical material now supports a more limited conclusion: the assessment of presence--background model performance depends strongly on the background used to evaluate it.
 The selection criterion, AUC computed on a design's own background, does not produce an optimum inside the range of hard-negative shares: in the synthetic worlds the AUC keeps rising from 0.7367 to 0.8904 as the share is raised from 0 to 1, whereas on the real data the AUC rises from a share of 0.1 onwards, with one small decrease of 0.0071 between shares of 0 and 0.1, so the maximum always lies at the end of the range tested and the criterion gives no indication of when to stop adding hard negatives.
-The literature has discussed how the availability area, the background points and sampling bias affect AUC \citep{lobo2008, barve2011, phillips2009, hijmans2012}.
 
-% PI prose (3.11: 22 Oct / 11 Nov; 4.3: 19 Nov), copied verbatim: what the model does not show (round 1, R2-A).
-A suitability surface cannot distinguish the mechanisms that cause a site to go unobserved.
-Low suitability does not mean that a site is buried or destroyed, and high suitability does not prove that a site is present.
+% PI prose 2026-11-30 (session 9, A3 and A4; PI's statement "iya saya ketik sendiri"; translated by Claude). Round 1, R1-A.
+\citet{lobo2008} showed that AUC values cannot simply be compared when the evaluation backgrounds differ.
+\citet{barve2011} stressed the importance of the accessible area in modelling and evaluation, while \citet{hijmans2012} showed that the spatial arrangement of the background can inflate AUC.
+\citet{phillips2009} discussed target-group background as an established correction.
+\citet{barbet2012} and \citet{senay2013} showed that the choice of pseudo-absences also affects reported performance.
+
+Modelling of this kind has already been used in archaeology, among others by \citet{banks2006}, \citet{verhagen2012}, \citet{howey2016}, \citet{noviello2018} and \citet{yaworsky2020}, with \citet{franklin2009} as a general reference.
+This paper therefore does not claim to be the first use of suitability modelling in archaeology.
+Its contribution is to compare several background designs, to test their effect on evaluation and on priority maps, and to use synthetic worlds whose intensity is known.
+The paper also distinguishes between scoring on each design's own background and scoring on a common evaluation background.
+
+% PI prose 2026-11-30 (session 9, A4; same block and statement). Replaces the sentence Claude drafted on 22 Oct (C076; deleted).
+\citet{castiello2021} used Random Forest for Roman settlements in Zurich, with an AUC of 0.71--0.72.
+\citet{wang2023} reported AUCs of 0.82--0.90 in Japan and Shaanxi.
+\citet{comer2023} showed that the way training and test samples are selected changes the measured performance; that study is the closest to the argument of our paper.
 
 % ============================================================================
 \section{Materials and Methods}
@@ -629,7 +651,7 @@ The limited power of the test also does not allow a firm conclusion about whethe
 \label{sec:withdrawal}
 
 % PI prose 2026-10-22 (passage 8E, first sentence) and 2026-11-11 (sentences 2-3, session 4; log PI_PROSE_LOG_R3.md).
-A suitability surface cannot distinguish the mechanisms that cause a site to go unobserved (Section~\ref{sec:covariates}).
+A suitability surface cannot distinguish the mechanisms that cause a site to go unobserved (Section~\ref{sec:taxonomy}).
 Low predicted suitability near a volcano, on its own, cannot be taken as evidence that a settlement was buried.
 The quota design also fails, both on World C, the regime of uneven survey effort between regions that motivated its development (true AUC difference $-0.2457$; Jaccard $-0.4688$; 0/30 pairs positive), and on World D, the balanced-truth regime most favourable to it ($-0.2027$ and $-0.2826$ respectively; 0/30).
 
@@ -680,7 +702,7 @@ Two five-seed ensembles that share no seed still agree, with a Jaccard overlap o
 The maps should therefore be used as ensembles, with seven seeds as a minimum rather than as a guarantee that the result is stable.
 The robust core can help to set priorities, because its density of known sites is $1.9$--$5.6$ times that of the fringe on the compiled records and $2.5$--$8.5$ times on the cleaned sites.
 Even so, the core is a prioritisation aid, not a prediction.
-Low suitability does not mean that a site is buried or destroyed, and high suitability does not prove that a site is present (Section~\ref{sec:covariates}).
+Low suitability does not mean that a site is buried or destroyed, and high suitability does not prove that a site is present (Section~\ref{sec:taxonomy}).
 These limits need to be understood before the maps are used to support preservation decisions.
 
 \subsection{The corrected protocol}

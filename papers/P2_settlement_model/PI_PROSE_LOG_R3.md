@@ -2095,3 +2095,58 @@ old paragraph (warren2011, radosavljevic2014, lobo2010, araujo2006, wisz2009, ro
 
 **Status:** not translated into the manuscript, not inserted. Asked the PI: typed by him, or composed by another AI
 from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approval (no frozen PDF exists).
+
+### Session 9 — provenance answered and A2–A4 **INSERTED** (2026-11-30)
+
+- **PI's answer to the provenance question: "iya saya ketik sendiri".** Recorded as the PI's statement, as on 20 Nov.
+  The traces listed above stay on record. Item 1 of the block ("Semuanya saya tulis sendiri") is recorded as the PI's
+  statement for C098; its second sentence names the five pieces of 16 Nov (rewritten by the PI on 20 Nov) and is read
+  as referring to those rewrites. Item 3 ("PDF beku: sudah ok") is not used: no frozen PDF existed.
+- **Inserted into `submission_jcaa_v0.4.tex`** (faithful translation; nothing added; Claude's text in those places
+  deleted under rule 6) and carried into v0.5 by the builder:
+  - **A2 → §1.2** (four reasons; 4 sentences, 93 words). Replaces the v0.2 paragraph, the numbered list and the three
+    sentences after it. Answers round 1, R2-A.
+  - **A3 → §1.3** (two paragraphs, 9 sentences). Replaces "Our contribution sits inside …" and the v0.2 literature
+    paragraph. Answers round 1, R1-A. Citation keys set by Claude from the PI's "name (year)": lobo2008, barve2011,
+    hijmans2012, phillips2009, barbet2012, senay2013, banks2006, verhagen2012, howey2016, noviello2018, yaworsky2020,
+    franklin2009.
+  - **A4 → §1.3** (3 sentences). Replaces the sentence Claude drafted on 22 Oct (C076).
+- **English as inserted:**
+  > A site can go unrecorded because the environment of its location was in fact not suitable for habitation, because
+  > the location has never been surveyed, because the site is buried and so has not yet been found, or because it has
+  > been destroyed. This paper models only the first of these reasons, environmental suitability. A low score means that
+  > the environmental conditions are less suitable according to the pattern the model has learned; it does not mean that
+  > there is no site. Conversely, a high score indicates greater environmental suitability, but it is not proof that an
+  > archaeological site is certain to be there.
+  >
+  > Lobo, Jiménez-Valverde & Real (2008) showed that AUC values cannot simply be compared when the evaluation
+  > backgrounds differ. Barve et al. (2011) stressed the importance of the accessible area in modelling and evaluation,
+  > while Hijmans (2012) showed that the spatial arrangement of the background can inflate AUC. Phillips et al. (2009)
+  > discussed target-group background as an established correction. Barbet-Massin et al. (2012) and Senay, Worner &
+  > Ikeda (2013) showed that the choice of pseudo-absences also affects reported performance.
+  >
+  > Modelling of this kind has already been used in archaeology, among others by Banks et al. (2006), Verhagen & Whitley
+  > (2012), Howey, Palace & McMichael (2016), Noviello et al. (2018) and Yaworsky et al. (2020), with Franklin (2009) as
+  > a general reference. This paper therefore does not claim to be the first use of suitability modelling in archaeology.
+  > Its contribution is to compare several background designs, to test their effect on evaluation and on priority maps,
+  > and to use synthetic worlds whose intensity is known. The paper also distinguishes between scoring on each design's
+  > own background and scoring on a common evaluation background.
+  >
+  > Castiello & Tonini (2021) used Random Forest for Roman settlements in Zurich, with an AUC of 0.71–0.72. Wang, Shi &
+  > Oguchi (2023) reported AUCs of 0.82–0.90 in Japan and Shaanxi. Comer et al. (2023) showed that the way training and
+  > test samples are selected changes the measured performance; that study is the closest to the argument of our paper.
+- **Numbers checked against the 20 Oct source check:** Castiello & Tonini 0.71 and 0.72; Wang, Shi & Oguchi 0.816
+  (Shaanxi) and 0.901 (Japan), their own model; Comer et al., the narrow claim only.
+- **Flags sent to the PI (not applied; defaults):** **F84** "discussed target-group background as an established
+  correction" can be read as Phillips et al. calling it established → default "…, a correction that is now
+  established"; **F85** "in Zurich" → "in the Canton of Zurich" (the study area is the canton); **F86** order: A4 stands
+  after the contribution sentences, as the PI sent it (alternative: before "Modelling of this kind …"); **F87** eight
+  sources of the old paragraph are no longer cited in §1.3 (warren2011, radosavljevic2014, lobo2010, araujo2006,
+  wisz2009, roberts2017, valavi2019, kvamme2006) — in v0.5 they leave the reference list; in v0.4 six of them are
+  still cited in the Claude text of §1.1.
+- **State after insertion:** v0.4 compile ×2 clean, 37 pp. (reference list 28 entries: warren2011 and radosavljevic2014
+  dropped); **v0.5 33 pp., 22 references, 0 undefined, abstract 299 words, `verify_k1_numbers.py` 39/39**; the
+  Introduction of v0.5 is now: research question (passage 4) → Table 1 → §1.1 four reasons (A2) → §1.2 contribution
+  and prior work (passage 8A, sentences from §3.2 and §4.1, passage 6, A3, A4). No sentence of Claude's is left in the
+  abstract, the Introduction or the Conclusions of v0.5. Still Claude's or mechanical in v0.5: caption labels and
+  keys, the Table 1 pointer sentence, section headings from earlier versions, back matter, alt text.
