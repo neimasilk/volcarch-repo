@@ -50,7 +50,7 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 | 02 | [taphonomy](../lines/02_taphonomy/STATE.md) | 🅿 H1b parked | C024 audit of the burial-rate anchors is owed before any P1 submission; P1 stays held | Claude, when warm |
 | 03 | [paleoenv](../lines/03_paleoenv/STATE.md) | 🅿 E216 parked | E234 (30 Nov) withdrew E216's headline: the "0.000" came from an uncited 1/100 factor; only two of seven cores have an established 0–500 CE section, and every terrestrial record that covers the window is in West Java (`experiments/E234_e216_source_route/results/headline_status.md`). E216 parked by the PI. Owed: re-read E214's Dieng leg (C106) | Claude, when warm |
 | 04 | [language_text](../lines/04_language_text/STATE.md) | 🟢 waiting | P8 R1 in second review. E232 designed, runs only after round 2 and the PI's read of the design | journal |
-| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237** (register of radiometric dates from five Indonesian archaeology journals; phase 2 of E225) and **E238** (matching charter village names to modern villages, against control regions) — both pre-registered and pushed 30 Nov, **not run**; next = step 0 of each · P23: venue and prose on hold (PI, 30 Nov) | Claude |
+| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E238 done 30 Nov: NEGATIVE** (charter names match modern desa in their own region no more often than in far controls, 4 % vs 7 %; E226 stays parked). **E237** step 0 done (XRONOS has no Indonesian date; 3 lab-coded comparators frozen); full run in progress, then the hand check and recall reading (next session) · P23 data v2 done; venue and prose on hold (PI, 30 Nov) | Claude |
 | 06 | [thesis](../lines/06_thesis/STATE.md) | 🛑 fallow | Manifesto §1–§2 in the PI's words, whenever he has time. Nothing else | PI |
 | 07 | [career](../lines/07_career/STATE.md) | ✅ clear | Waiting on journals. After P23: **Naskah B** (Indonesian synthesis, national zero-APC journal) | — |
 
@@ -94,7 +94,7 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
 - **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C107**). No new letter families for codes (C012).
 - **Mata Elang:** only on a journal decision, a new submission, or 14 days. Records in `docs/research_notes/`.
 - **Stop list (K9, as amended 30 Nov):** no new computational experiment for the burial thesis without partner data ·
-  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237, then E238** (E234 done); E232
+  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234 and E238 done); E232
   waits for P8's second round · no date is promised to anyone outside that needs more than the measured writing rate
   (November: eight sittings in four weeks).
 - **Ideas are kept, not chased:** `docs/IDEA_REGISTRY.md` · `docs/TRIGGER_MAP.md` · `papers/*/PARKED.md` · `docs/drafts/`.

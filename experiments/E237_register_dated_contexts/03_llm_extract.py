@@ -11,7 +11,8 @@ model logged per call; output limit raised; chunks cut at page boundaries to ≤
 answer is cut off (finish_reason = length) is split in two and asked again.
 Budget: DESIGN caps E237 at USD 10; the account held USD 5.79 on 2026-11-30, so the run stops at an estimated USD 5.00.
 """
-import csv, hashlib, json, re, sys, time
+import csv, hashlib, json, re, sys, threading, time
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from pathlib import Path
 
 import requests
@@ -23,6 +24,7 @@ TXT_DIR = REPO / "data/raw/e225_corpus/text_e237"
 RAW = HERE / "results" / "llm_raw"
 RAW.mkdir(parents=True, exist_ok=True)
 MODEL, CHUNK, MAX_OUT, STOP_USD = "deepseek-chat", 12000, 32000, 5.00
+WORKERS = 8  # parallel calls; at most this many calls can still finish after the budget stop (≈ USD 0.05)
 # Published V4.1-Flash peak rates (E225 README): input cache miss / hit, output, USD per million tokens.
 RATE_MISS, RATE_HIT, RATE_OUT = 0.30, 0.006, 1.20
 
@@ -76,14 +78,12 @@ def call(key, text):
         try:
             r = requests.post("https://api.deepseek.com/v1/chat/completions", json=payload, timeout=600,
                               headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-            if r.status_code == 402:
-                sys.exit("DeepSeek: insufficient balance (402); stopping")
+            if r.status_code == 402:  # balance exhausted: the caller stops every worker
+                return "", {}, "", "402"
             r.raise_for_status()
             j = r.json()
             ch = j["choices"][0]
             return ch["message"]["content"], j.get("usage", {}), j.get("model", ""), ch.get("finish_reason", "")
-        except SystemExit:
-            raise
         except Exception as e:
             if attempt == 3:
                 return json.dumps({"error": type(e).__name__ + " " + str(e)[:200]}), {}, "", "error"
@@ -143,48 +143,70 @@ def main():
     uw = csv.DictWriter(uf, fieldnames=fields)
     if new:
         uw.writeheader()
-    pre_rows, n_calls = [], 0
+    pre_rows, tasks = [], []
     for name in readable[:limit]:
         stem = Path(name).stem
         pages = json.loads((TXT_DIR / (stem + ".json")).read_text(encoding="utf-8"))["pages"]
         hit = [i for i, p in enumerate(pages) if DATE_RX.search(p)]
         keep = sorted({j for i in hit for j in (i - 1, i, i + 1) if 0 <= j < len(pages)})
-        queue = chunks_of(pages, keep) if keep else []
-        pre_rows.append({"file": name, "pages": len(pages), "pages_matched": len(hit), "chunks": len(queue)})
-        while queue:
-            ch = queue.pop(0)
-            # Named by a hash of the chunk text, so a re-run after a split or a stop finds the same files again.
-            k = hashlib.sha1(ch.encode("utf-8")).hexdigest()[:12]
-            out, trunc = RAW / f"{stem}__{k}.json", RAW / f"{stem}__{k}.truncated"
-            if out.exists():
-                continue
-            if trunc.exists():
-                queue[:0] = split_half(ch)
-                continue
-            if spent >= STOP_USD:
-                print(f"budget stop at ~USD {spent:.2f}")
-                uf.close()
-                return finish(pre_rows, n_calls, stopped=True)
-            content, usage, served, finish_reason = call(key, ch)
-            c = cost(usage)
-            spent += c
-            n_calls += 1
+        chunks = chunks_of(pages, keep) if keep else []
+        pre_rows.append({"file": name, "pages": len(pages), "pages_matched": len(hit), "chunks": len(chunks)})
+        tasks += [(name, stem, ch) for ch in chunks]
+    state = {"spent": spent, "calls": 0, "stopped": False}
+    lock = threading.Lock()
+
+    def work(name, stem, ch):
+        """One chunk; returns follow-up tasks (the two halves of a chunk whose answer was cut off)."""
+        # Named by a hash of the chunk text, so a re-run after a split or a stop finds the same files again.
+        k = hashlib.sha1(ch.encode("utf-8")).hexdigest()[:12]
+        out, trunc = RAW / f"{stem}__{k}.json", RAW / f"{stem}__{k}.truncated"
+        if out.exists():
+            return []
+        if trunc.exists():
+            return [(name, stem, h) for h in split_half(ch)]
+        with lock:
+            if state["spent"] >= STOP_USD or state["stopped"]:
+                state["stopped"] = True
+                return []
+        content, usage, served, finish_reason = call(key, ch)
+        if finish_reason == "402":
+            with lock:
+                state["stopped"] = True
+            return []
+        c = cost(usage)
+        with lock:
+            state["spent"] += c
+            state["calls"] += 1
             uw.writerow({"file": name, "chunk": k, "chars": len(ch), "model_served": served, "finish_reason": finish_reason,
                          "prompt_tokens": usage.get("prompt_tokens", ""), "completion_tokens": usage.get("completion_tokens", ""),
                          "reasoning_tokens": (usage.get("completion_tokens_details") or {}).get("reasoning_tokens", ""),
                          "prompt_cache_hit_tokens": usage.get("prompt_cache_hit_tokens", ""),
                          "prompt_cache_miss_tokens": usage.get("prompt_cache_miss_tokens", ""),
-                         "cost_usd_est": round(c, 6), "cum_usd_est": round(spent, 4)})
+                         "cost_usd_est": round(c, 6), "cum_usd_est": round(state["spent"], 4)})
             uf.flush()
-            if finish_reason == "length" and len(ch) > 2000:
-                trunc.write_text(content, encoding="utf-8")  # kept for audit; never parsed
-                queue[:0] = split_half(ch)  # cut off: ask again in two halves instead of losing the records
-                continue
-            out.write_text(content, encoding="utf-8")
-        if n_calls and n_calls % 50 == 0:
-            print(f"{n_calls} calls; ~USD {spent:.2f}", flush=True)
+            if state["calls"] % 100 == 0:
+                print(f"{state['calls']} calls; ~USD {state['spent']:.2f}", flush=True)
+        if finish_reason == "error":  # network/API failure after 4 tries: no file, so a re-run asks again
+            print("call failed:", stem, content[:160], flush=True)
+            return []
+        if finish_reason == "length" and len(ch) > 2000:
+            trunc.write_text(content, encoding="utf-8")  # kept for audit; never parsed
+            return [(name, stem, h) for h in split_half(ch)]  # ask again in two halves instead of losing records
+        out.write_text(content, encoding="utf-8")
+        return []
+
+    print(f"{len(tasks)} chunks from {len(pre_rows)} docs; workers {WORKERS}", flush=True)
+    with ThreadPoolExecutor(WORKERS) as ex:
+        pending = {ex.submit(work, *t) for t in tasks}
+        while pending:
+            done, pending = wait(pending, return_when=FIRST_COMPLETED)
+            for f in done:
+                for t in f.result():
+                    pending.add(ex.submit(work, *t))
     uf.close()
-    finish(pre_rows, n_calls, stopped=False)
+    if state["stopped"]:
+        print(f"budget stop at ~USD {state['spent']:.2f}")
+    finish(pre_rows, state["calls"], stopped=state["stopped"])
 
 
 def finish(pre_rows, n_calls, stopped):

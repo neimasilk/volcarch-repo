@@ -108,7 +108,7 @@ summary = {"n_primary": len(primary), "n_other": len(other), "O1": o1, "sign_tes
            "O3_G_size": len(G), "O4_identified_keys": len(o4_rows),
            "O4_candidate_equals_literature": sum(r["candidate_equals_literature"] for r in o4_rows),
            "other_96_names_with_T12_own_match": other_T12, "verdict": verdict,
-           "note": "Desa level only (step 0: hamlet sources not comparable). Deviation D1 in README."}
+           "note": "Desa level only (step 0: hamlet sources not comparable). Deviation Dev-1 in README."}
 for name, data in (("candidates_G.csv", G), ("o4_identifications.csv", o4_rows)):
     with (RES / name).open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(data[0]) if data else ["empty"])

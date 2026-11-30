@@ -1,6 +1,6 @@
 # E238: Mencocokkan nama desa prasasti dengan nama desa sekarang, dengan uji pembanding
 
-**Status:** **FAILED (NEGATIVE menurut aturan §5)** — 2026-11-30. Langkah 0 dengan satu penyimpangan (D1); uji tingkat
+**Status:** **FAILED (NEGATIVE menurut aturan §5)** — 2026-11-30. Langkah 0 dengan satu penyimpangan (Dev-1); uji tingkat
 desa saja. Hasil informatif negatif: lihat Result.
 **Line:** 05_archival_nlp (utama), 04_language_text · **Memperdalam:** P23 · **Bila berhasil membuka:** E226
 
@@ -25,7 +25,7 @@ suku kata diacak; tiga tingkat kecocokan deterministik; uji tanda eksak; 11 iden
 
 Wilayah sendiri (zone = frame): 2.276, SHA-256 berkas `924b881c…` (keluaran E226). Sumber: SHA-256 `c4c3396d…`.
 
-### D1 — penyimpangan: daftar kabupaten di DESIGN terlalu pendek
+### Dev-1 — penyimpangan: daftar kabupaten di DESIGN terlalu pendek
 
 Daftar di DESIGN §2 hanya memuat 2.112 desa (K1) dan 1.851 desa (K2), keduanya di bawah 2.276, jadi aturan "ambil
 sampai ≥ 2.276" tidak bisa dipenuhi. Ini salah hitung saat desain, ketahuan di langkah 0 sebelum pencocokan apa pun.

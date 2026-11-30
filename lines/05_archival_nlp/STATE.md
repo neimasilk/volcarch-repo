@@ -1,37 +1,22 @@
 # STATE — Line 05 ARCHIVAL NLP
 
-> **2026-11-30 (end of day) — two experiments pre-registered and pushed; neither is run.** PI: "lakukan rekomendasi 1
-> dan 2, buat pre riset dulu … nanti kita lanjutkan sampai beberapa sesi".
-> - **E237** `experiments/E237_register_dated_contexts/` — phase 2 of E225: all 1,676 articles of the five BRIN
->   journals, corrected schema, every pre-400 record hand-checked against its PDF page, a fixed precision sample (100)
->   and recall sample (60), Gunung Sewu as the positive control for "nothing from interior Java". **Next: step 0**
->   (freeze the comparison compilations; the list of landlocked kabupaten; OCR check), push, then extraction.
-> - **E238** `experiments/E238_toponym_matching_null/` — deepening P23: 170 charter village names matched to modern
->   desa by fixed spelling and sound rules, own region against two control regions of equal size and syllable-shuffled
->   decoys. **Next: step 0** (build and freeze the two control gazetteers; try for hamlet-level names), push, then match.
->   SUCCESS (≥ 30 defensible candidates) would unpark E226.
-> - Order: E237 first. Both are frozen as pushed; changes after that are logged as deviations.
-
-> **2026-11-30 — program direction decided (K6, PI; Mata Elang #20): records taphonomy. This line now carries the
-> program.** Order of work:
-> 1. **Claude (no PI needed):** P23 dataset follow-ups of 19 Oct (normalised-name column; the 9 known rows; re-check of
->    the three error formulas; appendix table). **DHQ pre-submission inquiry:** frame drafted 30 Nov
->    (`docs/correspondence/EMAIL_DHQ_P23_INQUIRY_DRAFT_20261130.md`); the paragraph describing the article is the
->    PI's to write (DHQ's AI policy; G16), then he sends.
-> 2. **PI:** P23 prose (G16), budgeted at ≤ 8 sittings. If DHQ answers no, or not at all within 14 days, the venue is
->    re-opened (survey to include hybrid journals with a free subscription route) and Naskah B moves ahead.
-> 3. **E225 phase 2** — its own pre-registration (schema fixes, de-duplication, OCR, coverage check) — is now
->    unblocked: it is the program's register instrument and the manifesto's channel 2a. After item 1.
-> 4. **D4 NusaTemu** stays the slow track. E226 (T7) stays parked for want of toponym lists.
->
-> Decided 9 Nov (PI): P23's G10 goes by route S, no new email to a reader; T5/VEGAN parked.
->
-> **Later on 30 Nov — the PI put the DHQ inquiry and P23's prose on hold** ("ga dulu … penelitiannya saja diperdalam").
-> So items 1's inquiry and item 2 are void for now: **P23 has no venue and no prose is asked of the PI.** What stays:
-> the dataset follow-ups (Claude), and **E225 phase 2 as the next research** (item 3) — the PI asked what to run next
-> and this was the recommendation; it starts with a one-page pre-registration for him to read. A way to deepen P23
-> itself, second in line: attack its bottleneck (matching the charter village names to places, with a null model for
-> false matches), which would also unpark E226.
+> **2026-11-30 (evening session) — E238 done (NEGATIVE); E237 step 0 done, run in progress; P23 data follow-ups done.**
+> PI: "baca handoff dan lanjutkan riset sesuai rekomendasi". This line carries the program (K6, records taphonomy).
+> - **E238** `experiments/E238_toponym_matching_null/` — **FAILED / NEGATIVE.** 4 % of the 170 charter names match a
+>   modern desa in their own region vs 7 % in each of two far control regions (sign test p = 0.97); |G| = 1 (*rasuk* →
+>   Rasukan). Deviation Dev-1: the DESIGN's control lists were too short (2,112 / 1,851 < 2,276) and were extended with
+>   far neighbours before any matching. Hamlet sources (OSM, GeoNames) not comparable → desa level only. E226 stays parked.
+> - **E237** `experiments/E237_register_dated_contexts/` — step 0 pushed `765d7df`: three lab-coded comparators frozen
+>   (Cochrane 2021 S1; Kaharudin et al. 2020 *JIPA*; Bronson & Glover 1984 *SPAFA Digest*) + D2; **XRONOS holds no
+>   Indonesian date**, p3k14c excludes SE Asia; 36 landlocked kabupaten; OCR = rapidocr (installed, free). Scripts
+>   01–05 written and smoke-tested (4 docs, 42 records, 0 guard failures). **In progress:** download of all 1,676 PDFs,
+>   OCR in 7 shards, then `03` (DeepSeek, 8 workers, stop at USD 5.00; balance 5.79 on 30 Nov), `04`, `05`.
+>   **Then (next session):** 100 % hand check of `candidates_pre400.csv`; precision sample 100; recall reading of 60
+>   docs by a separate reader that never sees pipeline output; R2 matching against C1–C4; R3 with Gunung Sewu control.
+> - **P23 data** (no venue, no prose asked; PI 30 Nov): v2026-11-30 in `papers/P23_sima_village_toponyms/data/`
+>   (12 rows corrected incl. one new case of the *kinon sumusuka* formula; normalised-name column; 266 → 265 names);
+>   appendix table `validation/APPENDIX_TABLE_E233.md`. DHQ inquiry stays on hold.
+> - D4 NusaTemu stays the slow track. Decided 9 Nov (PI): P23's G10 by route S; T5/VEGAN parked.
 
 > **2026-10-22 — Nastiti follow-up SENT 09:16 WIB** (orbit; PI "Kirim sekarang"): reply in the 2 Oct thread, text of
 > `docs/correspondence/FOLLOWUP_DRAFTS_20261023.md` §1 unchanged, the same village list re-attached (`papers/P23_sima_village_toponyms/data/daftar_desa_prasasti_abad8-10_v20261002.xlsx`).

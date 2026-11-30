@@ -12413,3 +12413,40 @@ tidak ada dari Go Frendi.
 - **Handoff:** `docs/HANDOFF_20261201.md` (berbahasa Indonesia, dengan kamus singkat kode, karena PI hari ini bertanya
   "apa ini?" dan "apa itu DHQ?"); handoff 30 Nov diarsipkan.
 - **Commit dan push** atas kata PI; pra-registrasi E237 dan E238 beku sejak push itu.
+
+## 2026-11-30 (Senin, sesi sore) — E237 langkah 0; E238 dijalankan: NEGATIVE; data P23 v2  [line 05]
+
+- **PI:** "baca handoff dan lanjutkan riset sesuai rekomendasi". Kotak surat dicek (sejak 28 Nov): tidak ada surel
+  JCAA atau *Oceanic Linguistics*. Portal tidak dicek (login PI). Kanari hijau 230; inBox kosong.
+- **E237 langkah 0** (push `765d7df`, sebelum ekstraksi apa pun):
+  - (a) Pembanding dibekukan dengan SHA-256 (`results/step0_compilations.csv`; berkas di `data/raw/e237_compilations/`,
+    di-gitignore): C1 suplemen Cochrane dkk. 2021 (CC BY 4.0); C2 Kaharudin, Alifah, Ramadhan & Kealy 2020, *JIPA* 44
+    (Tabel 1, 99 situs gua/ceruk); C3 Bronson & Glover 1984 di *SPAFA Digest* 5(2) (terbuka); C4 D2. Tidak terjangkau:
+    versi *Indonesia Circle* 1984 (paywall). **XRONOS (ekspor penuh, 314.832 tanggal) tidak memuat satu pun tanggal
+    Indonesia**; p3k14c tidak mencakup Asia Tenggara; PARD (Oseania) hanya penampil daring. Pertanyaan 2 dijalankan.
+  - Koreksi diri: catatan awal menyebut ulasan *JIPA* merujuk versi SPAFA; dicek ke PDF-nya, ternyata merujuk versi
+    *Indonesia Circle* (65 catatan). Catatan di skrip dan README diperbaiki sebelum commit.
+  - (b) 36 dari 78 kabupaten/kota Jateng, DIY, Jatim tak berpantai (peta ADM2 geoBoundaries; dicek ke garis pantai
+    Natural Earth; satu beda, Kota Probolinggo, diputus oleh peta administrasi sesuai DESIGN).
+  - (c) OCR: `rapidocr` ternyata sudah terpasang; urutan kotak teks diperbaiki per kolom (halaman dua kolom tercampur
+    pada uji pertama). Dokumen pindaian di-OCR, tidak dicatat tak terbaca.
+- **E237 pipeline** (skrip 01–05, push `3be943f`): skema DESIGN §3 + rentang dengan satuan tiap ujung; rentang hanya
+  dipakai bila ujung mudanya tercetak di kutipan atau teks (menutup celah E225: kalibrasi buatan model); pemisah ribuan
+  Indonesia (6.065 cal BP) ditangani. Prefilter dikalibrasi pada korpus uji coba: varian "broad" mengirim 37 % teks dan
+  kehilangan 3 dari 296 halaman tanggal radiometrik; varian hemat kehilangan 5–10 % → "broad" dipakai. Uji asap 4
+  dokumen: 42 catatan, 0 gagal penjaga, model yang melayani `deepseek-flash`, biaya USD 0,023. Saldo DeepSeek 30 Nov:
+  USD 5,79 → batas henti skrip USD 5,00 (DESIGN: ≤ 10). Unduhan 1.676 PDF dan OCR (7 shard paralel) sedang berjalan.
+- **E238** (langkah 0 + run, push `3be943f`, `32f20f0`): **NEGATIVE.** T1∪T2: 7 dari 170 nama cocok di wilayah sendiri,
+  12 di K1, 12 di K2; uji tanda satu sisi p = 0,97 terhadap keduanya; |G| = 1 (*rasuk* → Desa Rasukan, Ngombol);
+  O4: 0 dari 13 kunci beridentifikasi terbit. **Penyimpangan Dev-1:** daftar kabupaten pembanding di DESIGN terlalu
+  pendek (K1 2.112, K2 1.851 < 2.276) — salah hitung saat desain; diperpanjang sebelum pencocokan dengan tetangga yang
+  ≥ 60 km dari wilayah sendiri dan penyangga (K1 + Trenggalek, Bojonegoro; K2 + Tuban, Lamongan). Nama dusun: OSM dan
+  GeoNames jauh lebih rapat di wilayah sendiri (rasio pembanding 0,34–0,58; aturan 0,67–1,5 ditulis sebelum hitungan)
+  → uji tingkat desa saja. E226 tetap terparkir. **[BRIDGE → 04]** P8 tidak tersentuh; untuk P23 "lokasi adalah leher
+  botol" kini terukur.
+- **Data P23 v2026-11-30** (push `cb4e392`): 12 kemunculan dikoreksi (9 baris salah E233 + 2 desa terlewat + satu kasus
+  baru formula *kinon sumusuka … vuAra kuṭi i X* di HujungGaluh-Sangsang#002); *hulu vanua* TajiGunung#018/#027 → '?'
+  (diperdebatkan). Kolom nama ternormalkan (ṁ→ṅ, gemination dilipat, ḥ→h) sama dengan ejaan editor pada 21 dari 37
+  baris; sisanya kebiasaan penerjemah tertentu. Tabel lampiran `validation/APPENDIX_TABLE_E233.md`.
+  **Bendera ranah:** penilaian formula Jawa Kuno di atas oleh Claude dari KWIC dan terjemahan DHARMA; tanpa epigraf.
+- **Belum:** C106 (baca ulang kaki Dieng E214, line 03) tidak disentuh sesi ini.

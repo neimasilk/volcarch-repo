@@ -23,6 +23,10 @@ MIN_CHARS, DPI = 1000, 200
 
 no_ocr = "--no-ocr" in sys.argv
 limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
+# --shard i/n: process only every n-th file (OCR in parallel processes); a shard writes text_log_shard_i.csv, and a
+# final run without --shard (everything then cached) writes the real text_log.csv.
+shard = sys.argv[sys.argv.index("--shard") + 1] if "--shard" in sys.argv else None
+THREADS = 4 if shard else -1
 _ocr = None
 
 
@@ -30,7 +34,9 @@ def ocr_page(page):
     global _ocr
     if _ocr is None:
         from rapidocr import RapidOCR  # loaded only when a scan is met
-        _ocr = RapidOCR()
+        # Several shards run side by side (--shard), so each engine gets a few threads instead of all 32.
+        _ocr = RapidOCR(params={"EngineConfig.onnxruntime.intra_op_num_threads": THREADS,
+                                "EngineConfig.onnxruntime.inter_op_num_threads": 1})
     pix = page.get_pixmap(dpi=DPI)
     res = _ocr(pix.tobytes("png"))
     if not res.txts:
@@ -54,8 +60,16 @@ if "--probe" in sys.argv:  # --probe FILE.pdf PAGE(0-based): print the OCR text 
     sys.exit(0)
 
 files = [r["file"] for r in csv.DictReader((HERE / "results" / "download_log.csv").open(encoding="utf-8")) if r["file"]]
-if "--files" in sys.argv:  # a smoke test on named files; the full run rewrites text_log.csv afterwards
-    files = sys.argv[sys.argv.index("--files") + 1].split(",")
+if "--files" in sys.argv:  # named files (or @list.txt); the full run rewrites text_log.csv afterwards
+    arg = sys.argv[sys.argv.index("--files") + 1]
+    files = Path(arg[1:]).read_text(encoding="utf-8").split() if arg.startswith("@") else arg.split(",")
+if "--on-disk" in sys.argv:  # every PDF already downloaded, while the download is still running
+    files = sorted(p.name for p in PDF_DIR.glob("*.pdf"))
+log_name = "text_log.csv"
+if shard:
+    i, n = map(int, shard.split("/"))
+    files = [f for j, f in enumerate(files) if j % n == i]
+    log_name = f"text_log_shard_{i}.csv"
 rows = []
 for n, name in enumerate(files[:limit]):
     out = TXT_DIR / (Path(name).stem + ".json")
@@ -85,7 +99,7 @@ for n, name in enumerate(files[:limit]):
     if (n + 1) % 100 == 0:
         print(n + 1, "docs;", sum(r["readable"] for r in rows), "readable;", sum(1 for r in rows if r["source"] == "ocr"), "OCR", flush=True)
 
-with (HERE / "results" / "text_log.csv").open("w", newline="", encoding="utf-8") as f:
+with (HERE / "results" / log_name).open("w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0]))
     w.writeheader()
     w.writerows(rows)

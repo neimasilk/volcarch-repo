@@ -1,6 +1,6 @@
 # Experiment Index
 
-**Generated:** 2026-11-30 12:26
+**Generated:** 2026-11-30 15:49
 **Total:** 230 experiments
 **Regenerate:** `python tools/scan_experiments.py`
 
@@ -10,12 +10,12 @@
 - **UNKNOWN:** 33
 - **INFO NEG:** 16
 - **REVISIT:** 10
+- **FAILED:** 5
 - **INCONCLUSIVE:** 5
 - **IN PROGRESS:** 4
-- **FAILED:** 4
 - **PARTIAL:** 4
-- **PRE-REGISTERED (DESI:** 3
 - **SUPERSEDED:** 2
+- **PRE-REGISTERED (DESI:** 2
 - **QUEUED:** 1
 - **BLOCKED (needs E001 :** 1
 - **READY TO RUN:** 1
@@ -294,7 +294,7 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 | E235 | Elevation or volcanic setting? A band-by-band cont | INCONCLUSIVE | 01_spatial |  | P2 |  |
 | E236 | P2's real-data results on a cleaned presence set ( | SUCCESS | 01_spatial |  | P2 |  |
 | E237 | Register pertanggalan radiometrik dari lima jurnal | PRE-REGISTERED (DESI | 05_archival_nlp |  |  |  |
-| E238 | Mencocokkan nama desa prasasti dengan nama desa se | PRE-REGISTERED (DESI | 05_archival_nlp,04_language_text |  | P23 |  |
+| E238 | Mencocokkan nama desa prasasti dengan nama desa se | FAILED | 05_archival_nlp,04_language_text |  | P23 |  |
 
 ## Revisit Candidates
 
@@ -342,6 +342,7 @@ Experiments that failed or were inconclusive but could be revisited with new dat
 | E224 | Does target-group background work once t | FAILED | *(check README)* |
 | E226 | T7 detection calibration (villages named | REVISIT | *(check README)* |
 | E235 | Elevation or volcanic setting? A band-by | INCONCLUSIVE | *(check README)* |
+| E238 | Mencocokkan nama desa prasasti dengan na | FAILED | *(check README)* |
 
 ---
 

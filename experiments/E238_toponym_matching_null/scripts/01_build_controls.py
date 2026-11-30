@@ -6,12 +6,12 @@ Rule (DESIGN §2): take the kabupaten in the listed order until the desa/kelurah
 own region, zone = frame) or more; then draw exactly 2,276 at random (seed 20261130).
 Only "Kabupaten X" units are taken (DESIGN names kabupaten); desa and kelurahan both enter, as in the own region.
 
-DEVIATION D1 (found at step 0, 2026-11-30, before any matching): the DESIGN lists hold too few villages: K1 2,112 and
+DEVIATION Dev-1 (found at step 0, 2026-11-30, before any matching): the DESIGN lists hold too few villages: K1 2,112 and
 K2 1,851, both under 2,276. Each list is extended, in the order given, by kabupaten that border the block, lie at least
 60 km from the own region and the E226 buffer (distances from the geoBoundaries polygons), and are not used by the
 other control: K1 + Trenggalek (61.5 km), Bojonegoro (63.3 km); K2 + Tuban (83.9 km), Lamongan (134.7 km), i.e. the
 north-coast band continued into East Java. Excluded on the way: Pacitan (7.1 km), Kendal (E226 buffer), Sragen,
-Karanganyar and Wonogiri (touching the own region or its buffer). README §D1 records this.
+Karanganyar and Wonogiri (touching the own region or its buffer). README §Dev-1 records this.
 
 Run: python experiments/E238_toponym_matching_null/scripts/01_build_controls.py
 """
@@ -26,9 +26,9 @@ OUT = Path(__file__).resolve().parents[1] / "results"
 SEED = 20261130
 ORDER = {
     "K1": ["Ngawi", "Magetan", "Madiun", "Ponorogo", "Nganjuk", "Kediri", "Tulungagung", "Blitar",
-           "Trenggalek", "Bojonegoro"],                                     # last two: deviation D1
+           "Trenggalek", "Bojonegoro"],                                     # last two: deviation Dev-1
     "K2": ["Pati", "Rembang", "Blora", "Jepara", "Kudus", "Grobogan", "Demak",
-           "Tuban", "Lamongan"],                                            # last two: deviation D1 (East Java)
+           "Tuban", "Lamongan"],                                            # last two: deviation Dev-1 (East Java)
 }
 PROV = {"Tuban": "35", "Lamongan": "35"}  # province of each kabupaten; default by control below
 DEFAULT_PROV = {"K1": "35", "K2": "33"}
