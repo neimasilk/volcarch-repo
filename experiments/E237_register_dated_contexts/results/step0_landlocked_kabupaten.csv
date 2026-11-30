@@ -1,0 +1,79 @@
+kode,provinsi,nama_kemendagri,shapeName_geoBoundaries,coast_shared_km_admin,dist_to_ne50m_coast_km,landlocked_admin,landlocked_ne,agree,landlocked
+33.01,Jawa Tengah,Kabupaten Cilacap,Cilacap,99.07,0.0,False,False,True,False
+33.02,Jawa Tengah,Kabupaten Banyumas,Banyumas,0.0,6.84,True,True,True,True
+33.03,Jawa Tengah,Kabupaten Purbalingga,Purbalingga,0.0,24.15,True,True,True,True
+33.04,Jawa Tengah,Kabupaten Banjarnegara,Banjarnegara,0.0,20.61,True,True,True,True
+33.05,Jawa Tengah,Kabupaten Kebumen,Kebumen,63.05,0.0,False,False,True,False
+33.06,Jawa Tengah,Kabupaten Purworejo,Purworejo,21.49,0.0,False,False,True,False
+33.07,Jawa Tengah,Kabupaten Wonosobo,Wonosobo,0.0,21.9,True,True,True,True
+33.08,Jawa Tengah,Kabupaten Magelang,Magelang,0.0,29.08,True,True,True,True
+33.09,Jawa Tengah,Kabupaten Boyolali,Boyolali,0.0,36.04,True,True,True,True
+33.10,Jawa Tengah,Kabupaten Klaten,Klaten,0.0,31.83,True,True,True,True
+33.11,Jawa Tengah,Kabupaten Sukoharjo,Sukoharjo,0.0,38.43,True,True,True,True
+33.12,Jawa Tengah,Kabupaten Wonogiri,Wonogiri,10.72,0.0,False,False,True,False
+33.13,Jawa Tengah,Kabupaten Karanganyar,Karanganyar,0.0,49.44,True,True,True,True
+33.14,Jawa Tengah,Kabupaten Sragen,Sragen,0.0,51.31,True,True,True,True
+33.15,Jawa Tengah,Kabupaten Grobogan,Grobogan,0.0,14.4,True,True,True,True
+33.16,Jawa Tengah,Kabupaten Blora,Blora,0.0,17.19,True,True,True,True
+33.17,Jawa Tengah,Kabupaten Rembang,Rembang,70.44,0.0,False,False,True,False
+33.18,Jawa Tengah,Kabupaten Pati,Pati,48.14,0.0,False,False,True,False
+33.19,Jawa Tengah,Kabupaten Kudus,Kudus,0.0,17.02,True,True,True,True
+33.20,Jawa Tengah,Kabupaten Jepara,Jepara,199.61,0.0,False,False,True,False
+33.21,Jawa Tengah,Kabupaten Demak,Demak,49.38,0.0,False,False,True,False
+33.22,Jawa Tengah,Kabupaten Semarang,Semarang,0.0,14.87,True,True,True,True
+33.23,Jawa Tengah,Kabupaten Temanggung,Temanggung,0.0,19.89,True,True,True,True
+33.24,Jawa Tengah,Kabupaten Kendal,Kendal,44.88,0.0,False,False,True,False
+33.25,Jawa Tengah,Kabupaten Batang,Batang,37.09,0.0,False,False,True,False
+33.26,Jawa Tengah,Kabupaten Pekalongan,Pekalongan,8.36,0.0,False,False,True,False
+33.27,Jawa Tengah,Kabupaten Pemalang,Pemalang,36.87,0.0,False,False,True,False
+33.28,Jawa Tengah,Kabupaten Tegal,Tegal,22.1,0.0,False,False,True,False
+33.29,Jawa Tengah,Kabupaten Brebes,Brebes,56.66,0.0,False,False,True,False
+33.71,Jawa Tengah,Kota Magelang,Kota Magelang,0.0,46.56,True,True,True,True
+33.72,Jawa Tengah,Kota Surakarta,Kota Surakarta,0.0,65.05,True,True,True,True
+33.73,Jawa Tengah,Kota Salatiga,Kota Salatiga,0.0,37.99,True,True,True,True
+33.74,Jawa Tengah,Kota Semarang,Kota Semarang,32.19,0.0,False,False,True,False
+33.75,Jawa Tengah,Kota Pekalongan,Kota Pekalongan,6.29,0.0,False,False,True,False
+33.76,Jawa Tengah,Kota Tegal,Kota Tegal,7.22,0.11,False,False,True,False
+34.01,DI Yogyakarta,Kabupaten Kulon Progo,Kulon Progo,24.9,0.0,False,False,True,False
+34.02,DI Yogyakarta,Kabupaten Bantul,Bantul,16.12,0.0,False,False,True,False
+34.03,DI Yogyakarta,Kabupaten Gunungkidul,Gunung Kidul,72.94,0.0,False,False,True,False
+34.04,DI Yogyakarta,Kabupaten Sleman,Sleman,0.0,16.52,True,True,True,True
+34.71,DI Yogyakarta,Kota Yogyakarta,Kota Yogyakarta,0.0,20.89,True,True,True,True
+35.01,Jawa Timur,Kabupaten Pacitan,Pacitan,102.88,0.0,False,False,True,False
+35.02,Jawa Timur,Kabupaten Ponorogo,Ponorogo,0.0,11.36,True,True,True,True
+35.03,Jawa Timur,Kabupaten Trenggalek,Trenggalek,136.92,0.0,False,False,True,False
+35.04,Jawa Timur,Kabupaten Tulungagung,Tulungagung,54.59,0.96,False,False,True,False
+35.05,Jawa Timur,Kabupaten Blitar,Blitar,55.9,0.0,False,False,True,False
+35.06,Jawa Timur,Kabupaten Kediri,Kediri,0.0,34.0,True,True,True,True
+35.07,Jawa Timur,Kabupaten Malang,Malang,145.72,0.0,False,False,True,False
+35.08,Jawa Timur,Kabupaten Lumajang,Lumajang,41.83,0.0,False,False,True,False
+35.09,Jawa Timur,Kabupaten Jember,Jember,182.94,0.0,False,False,True,False
+35.10,Jawa Timur,Kabupaten Banyuwangi,Banyuwangi,287.58,0.0,False,False,True,False
+35.11,Jawa Timur,Kabupaten Bondowoso,Bondowoso,0.0,9.4,True,True,True,True
+35.12,Jawa Timur,Kabupaten Situbondo,Situbondo,148.13,0.0,False,False,True,False
+35.13,Jawa Timur,Kabupaten Probolinggo,Probolinggo,74.1,0.0,False,False,True,False
+35.14,Jawa Timur,Kabupaten Pasuruan,Pasuruan,31.73,0.0,False,False,True,False
+35.15,Jawa Timur,Kabupaten Sidoarjo,Sidoarjo,43.37,0.0,False,False,True,False
+35.16,Jawa Timur,Kabupaten Mojokerto,Mojokerto,0.0,13.71,True,True,True,True
+35.17,Jawa Timur,Kabupaten Jombang,Jombang,0.0,35.98,True,True,True,True
+35.18,Jawa Timur,Kabupaten Nganjuk,Nganjuk,0.0,52.77,True,True,True,True
+35.19,Jawa Timur,Kabupaten Madiun,Madiun,0.0,54.15,True,True,True,True
+35.20,Jawa Timur,Kabupaten Magetan,Magetan,0.0,50.88,True,True,True,True
+35.21,Jawa Timur,Kabupaten Ngawi,Ngawi,0.0,61.28,True,True,True,True
+35.22,Jawa Timur,Kabupaten Bojonegoro,Bojonegoro,0.0,18.63,True,True,True,True
+35.23,Jawa Timur,Kabupaten Tuban,Tuban,67.05,0.0,False,False,True,False
+35.24,Jawa Timur,Kabupaten Lamongan,Lamongan,47.48,0.0,False,False,True,False
+35.25,Jawa Timur,Kabupaten Gresik,Gresik,189.84,0.0,False,False,True,False
+35.26,Jawa Timur,Kabupaten Bangkalan,Bangkalan,128.93,0.0,False,False,True,False
+35.27,Jawa Timur,Kabupaten Sampang,Sampang,93.49,0.0,False,False,True,False
+35.28,Jawa Timur,Kabupaten Pamekasan,Pamekasan,60.04,0.0,False,False,True,False
+35.29,Jawa Timur,Kabupaten Sumenep,Sumenep,1015.65,0.0,False,False,True,False
+35.71,Jawa Timur,Kota Kediri,Kota Kediri,0.0,49.46,True,True,True,True
+35.72,Jawa Timur,Kota Blitar,Kota Blitar,0.0,21.15,True,True,True,True
+35.73,Jawa Timur,Kota Malang,Kota Malang,0.0,38.99,True,True,True,True
+35.74,Jawa Timur,Kota Probolinggo,Kota Probolinggo,17.71,1.27,False,True,False,False
+35.75,Jawa Timur,Kota Pasuruan,Kota Pasuruan,7.15,0.0,False,False,True,False
+35.76,Jawa Timur,Kota Mojokerto,Kota Mojokerto,0.0,32.75,True,True,True,True
+35.77,Jawa Timur,Kota Madiun,Kota Madiun,0.0,66.86,True,True,True,True
+35.78,Jawa Timur,Kota Surabaya,Kota Surabaya,58.87,0.0,False,False,True,False
+35.79,Jawa Timur,Kota Batu,Kota Batu,0.0,31.5,True,True,True,True
