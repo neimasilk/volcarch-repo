@@ -1,7 +1,21 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-20 · **Temperature:** 🟠 REWRITE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
+**Updated:** 2026-11-30 · **Temperature:** 🔴 REWRITE OVERDUE — P2 round 2 uploaded 2 Nov; the editor does not accept AI-written text → **author rewrite, replacement ≤ 30 Nov**; P17 withdrawn; P11 parked
 
+> ## 🔴 30 Nov — **P2: promised date reached, replacement not ready; candidate v0.5 built from the PI's own sentences; nothing uploaded or sent**
+> - No sitting 21–29 Nov. The PI asked for Claude-written, "humanized" text and a same-day upload; **declined** (line
+>   contract: Claude translates only). Log: `PI_PROSE_LOG_R3.md` "Session 9".
+> - **v0.4:** defaults F79, F82, FS7 applied; **C099 = B** (16.4–31.1 % compiled, 26.4–37.8 % cleaned — rule 3's
+>   "31–45 % … turn over" is the old 1 − J figure: the share of a top decile replaced is **16–31 %**); Figure 2 cited;
+>   11,410 words; 37 pp.; G1 clean (4 known); K1 verifier now reads v0.4 (C100), 39/39.
+> - **v0.5** (`rewrite_r3/build_v05_authors_words.py`): abstract (299 words), lean Introduction, Conclusions assembled
+>   from the PI's existing sentences; Claude's ≈ 990 words of §1 deleted; captions = labels and keys; 31 pp.;
+>   11 references. **Not ready:** R1-A and R2-A (round 1) are no longer answered; supplement (C096, S9), response
+>   letter, AI declaration, C098 review, G16 signature all open.
+> - **PI decisions waiting:** send the extension note (drafted, not sent) or upload lean; his words for I5, I7–I8
+>   (≈ 350) or the full §1 (≈ 990); C098 sentence; approvals. Sheet: `rewrite_r3/FACTS_S9_INTRO_CONCL_ABSTRACT.md`.
+> - **Open (Claude):** Table S6 + supplement v0.4; response-letter fact skeleton. Ledger C100 closed, **C101 open** (F83).
+>
 > ## 🟠 20 Nov — **P2 session 8 DONE: the five C098 pieces are the PI's text; freeze-blocker tags 0; the manuscript is NOT ~500 over**
 > - **Length corrected:** the 19 Nov "≈ 12,056" counted the review PDF's line numbers (801 of 829 extra tokens are bare
 >   integers). By the journal rule, everything included (title, abstract, text, tables, captions, statements,

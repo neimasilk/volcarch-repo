@@ -103,9 +103,14 @@ def part_d(p_sets, p_turn):
     fringe_elev = s[s.set == "contingent"].set_index("algorithm")["elevation_median_m"].to_dict()
     t = pd.read_csv(p_turn)
     turn = 1 - t.groupby(["algorithm", "design"])["jaccard"].mean()
+    # C099 (2026-11-20, applied 2026-11-30): 1 - J is the share of the UNION of two top deciles found in only one map.
+    # The manuscript's sentences describe the share of ONE map's top decile that is replaced, (1 - J)/(1 + J), which
+    # the E221 script already stores per pair as replaced_share. Both are kept; the text and Table S9 use the second.
+    repl = t.groupby(["algorithm", "design"])["replaced_share"].mean()
     return {"density_robust": piv["robust"].round(2).to_dict(), "density_contingent": piv["contingent"].round(2).to_dict(),
             "ratio": {k: round(v, 2) for k, v in ratio.items()}, "fringe_elevation_median_m": fringe_elev,
             "turnover_range": [float(turn.min()), float(turn.max())],
+            "replaced_share_range": [float(repl.min()), float(repl.max())],
             "verdict": verdict(all(v > 1.5 for v in ratio.values()), any(v <= 1.0 for v in ratio.values()))}
 
 

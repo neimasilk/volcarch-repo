@@ -1,6 +1,26 @@
 # WORKSTATE — Orbit Dashboard
 
-**Updated:** 2026-11-20 · **This file is short by design. Keep it that way.**
+**Updated:** 2026-11-30 · **This file is short by design. Keep it that way.**
+
+> ## 🔴 2026-11-30 — **P2: the promised date arrived with the replacement NOT ready; nothing uploaded; nothing sent to the editor**
+> No sitting on 21–29 Nov. Today the PI asked Claude to write and "humanize" the rest and to submit; **Claude declined
+> to draft or disguise manuscript text** (editor's ruling 2 Nov, the PI's reply of 3 Nov) and did everything else.
+> **Done:** checkpoint `8faf6d0`; defaults F79/F82/FS7; **C099 = B** (turnover 16.4–31.1 % / 26.4–37.8 %); Figure 2
+> cited; G1 (4 known); **C100** (K1 verifier read v0.3 → fixed, 39/39 on v0.4); Crossref on all 30 references (clean);
+> reviewer-point scan (clean); fact sheet `rewrite_r3/FACTS_S9_INTRO_CONCL_ABSTRACT.md`; **C101/F83**.
+> **Candidate `submission_jcaa_v0.5.tex`** = abstract, lean Introduction and Conclusions assembled only from sentences
+> the PI already wrote (31 pp., 11 references). **Honest but not ready:** it no longer answers round-1 R1-A
+> (archaeological ENM literature) and R2-A (four-mechanism taxonomy).
+> **Waiting on the PI (in this order):**
+> 1. **"kirim"** → the extension note (`docs/correspondence/EMAIL_JCAA_EXTENSION_DRAFT_20261130.txt`, asks for 14 Dec) —
+>    or the decision to upload the lean v0.5 (needs his reading, G16 signature and login);
+> 2. his own words for **I5 + I7–I8** (taxonomy, literature; ≈ 350 words) — this is what makes the paper answer the
+>    reviewers again; then I2–I3, I9, I10 if he wants the full Introduction back;
+> 3. one sentence on sessions 1–6 (C098: were any of those Indonesian texts composed by another AI?);
+> 4. approval of the assembled abstract and conclusions, the response to the reviewers, the AI declaration.
+> **Claude's part still open:** Table S6 (C096) + supplement PDF v0.4; response-letter fact skeleton; the cause of the
+> mail tool's 0-row searches. Mailbox (visible rows, ~21–30 Nov): nothing from JCAA or OL.
+> Handoff `docs/HANDOFF_20261130.md`. Ledger next **C102**; canary 228; next free E237.
 
 > ## 🟠 2026-11-20 — **P2 rewrite session 8 DONE: the five C098 pieces are the PI's text (freeze-blocker tags 0); length is NOT ~500 over**
 > The 19 Nov "≈ 12,056" counted the review PDF's line numbers. Journal rule, everything included, compiled without line

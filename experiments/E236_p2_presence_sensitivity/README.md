@@ -49,7 +49,8 @@ modern monuments or misplaced (C081).
 | **C** own-background criterion 0.0 → 0.3 → 1.0 | 0.721 → 0.738 → 0.844 | 0.697 → 0.739 → 0.866 | **HOLDS** |
 | C, common background 0.0 → 0.3 → 1.0 | 0.699 → 0.695 → 0.602 | 0.680 → **0.713** → 0.656 | — |
 | **D** site density robust / contingent, ratio (RF, XGB, MaxEnt) | 1.93, 4.34, 5.62 | 2.54, 8.51, 5.30 | **HOLDS** |
-| D, seed turnover of the top decile | 28.1–47.4 % | 41.6–54.8 % | descriptive |
+| D, seed turnover of the top decile, as 1 − Jaccard (share of the union of two top deciles found in only one map) | 28.1–47.4 % | 41.6–54.8 % | descriptive |
+| D, the same pairs as the share of one top decile replaced, (1 − J)/(1 + J) — added 2026-11-30 (ledger C099); this is the figure the manuscript's sentences describe | 16.4–31.1 % | 26.4–37.8 % | descriptive |
 | **F** disjoint ensembles, Jaccard at k = 1 → k = 5 (XGB, RF, MaxEnt) | 0.548 → 0.759, 0.702 → 0.861, 0.699 → 0.849 | 0.467 → 0.701, 0.517 → 0.725, 0.579 → 0.768 | **HOLDS** (averaging helps, both sets) |
 | **E** E235 near − far, XGBoost, below 1,000 m | primary +0.049 / +0.049 / +0.060 (random / TGB / hybrid); 10/30 km −0.002; 15/30 km +0.016 | primary +0.046 / +0.046 / +0.060; 10/30 km −0.000 / −0.001 / +0.018; 15/30 km +0.019 / +0.018 / +0.037 | as E235: primary INCONCLUSIVE; 10/30 INCONCLUSIVE; 15/30 NOT SPECIFIC. **No volcano-specific effect in either set** |
 

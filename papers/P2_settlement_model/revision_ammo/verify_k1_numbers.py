@@ -13,7 +13,12 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
-TEX = (HERE / "submission_jcaa_v0.3.tex").read_text(encoding="utf-8")
+# 2026-11-30: the manuscript file is an argument (default: the author-rewrite file v0.4). Until today the script read
+# v0.3, so "in_text" said nothing about v0.4.   python verify_k1_numbers.py [submission_jcaa_vX.tex]
+import sys
+TEX_NAME = sys.argv[1] if len(sys.argv) > 1 else "submission_jcaa_v0.4.tex"
+TEX = (HERE / TEX_NAME).read_text(encoding="utf-8")
+print("checking against", TEX_NAME)
 RES = ROOT / "experiments" / "E236_p2_presence_sensitivity" / "results"
 
 full = json.loads((RES / "summary_full.json").read_text(encoding="utf-8"))
@@ -47,7 +52,7 @@ checks = [
     # compiled set, Section 3.2
     ("3.2 redesign (mean)", "-0.0142", float(f"{fpiv.d.mean():.4f}") == -0.0142),
     ("3.2 redesign interval lo", f"{flo:+.3f}".lstrip("+"), abs(round(flo, 3)) == 0.021),
-    ("3.2 redesign cells positive", "3 of 15", int((fpiv.d > 0).sum()) == 3),
+    ("3.2 redesign cells positive", "3 of 15|3 of the 15", int((fpiv.d > 0).sum()) == 3),
     ("3.2 river feature", "+0.0424", round(full["A_e217b"]["river_common"], 4) == 0.0424),
     # cleaned set, Section 3.3
     ("3.3 five seeds", "+0.0507", round(clean["A_e217b"]["redesign_common"], 4) == 0.0507),
@@ -66,7 +71,7 @@ checks = [
     ("B cleaned cells", "54 of 60", clean["B_e218a"]["hybrid_inflation_positive"] == "54/60"),
     ("B cleaned mean", "+0.041", round(clean["B_e218a"]["hybrid_inflation_mean"], 3) == 0.041),
     ("B full mean", "+0.037", round(full["B_e218a"]["hybrid_inflation_mean"], 3) == 0.037),
-    ("B cleaned wins", "3/3 algorithms", all(v == 3 for v in clean["B_e218a"]["wins_hybrid_over_random"].values())),
+    ("B cleaned wins", "3/3 algorithms|for all three algorithms", all(v == 3 for v in clean["B_e218a"]["wins_hybrid_over_random"].values())),
     ("B TGB cleaned own", "-0.005", round(clean["A_e217b"]["tgb_minus_random_own"], 3) == -0.005),
     ("B TGB cleaned common", "+0.001", round(clean["A_e217b"]["tgb_minus_random_common"], 3) == 0.001),
     # criterion, claim C
@@ -79,8 +84,9 @@ checks = [
     ("D ratios clean", "2.54", round(clean["D_e221"]["ratio"]["randomforest"], 2) == 2.54),
     ("D ratios clean 2", "8.51", round(clean["D_e221"]["ratio"]["xgboost"], 2) == 8.51),
     ("D ratios clean 3", "5.30", round(clean["D_e221"]["ratio"]["maxent"], 2) == 5.30),
-    ("D turnover lo", "41.6", pct(clean["D_e221"]["turnover_range"][0]) == "41.6"),
-    ("D turnover hi", "54.8", pct(clean["D_e221"]["turnover_range"][1]) == "54.8"),
+    # C099 (2026-11-30): the text now gives the share of one top decile replaced, not 1 - J.
+    ("D turnover lo", "26.4", pct(clean["D_e221"]["replaced_share_range"][0]) == "26.4"),
+    ("D turnover hi", "37.8", pct(clean["D_e221"]["replaced_share_range"][1]) == "37.8"),
     ("F clean k5 lo", "0.70", f"{min(clean['F_disjoint']['J_k5'].values()):.2f}" == "0.70"),
     ("F clean k5 hi", "0.77", f"{max(clean['F_disjoint']['J_k5'].values()):.2f}" == "0.77"),
     ("F full k5 lo", "0.76", f"{min(full['F_disjoint']['J_k5'].values()):.2f}" == "0.76"),
@@ -93,7 +99,7 @@ checks = [
 
 bad = 0
 for label, needle, derived_ok in checks:
-    in_text = needle in TEX
+    in_text = any(n in TEX for n in needle.split("|"))  # "a|b": v0.3 wording | v0.4 (author-rewrite) wording
     status = "ok " if (in_text and derived_ok) else "FAIL"
     if status == "FAIL":
         bad += 1

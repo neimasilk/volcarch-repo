@@ -325,10 +325,10 @@ The prediction under test is that, if the evaluation artefact is real, the hybri
 In the hybrid design, 11 values of \texttt{hard\_frac} (0 to 1 in steps of 0.1) are tested.
 E218b (5 seeds $\times$ 3 algorithms) is the source of the numbers in Sections~\ref{sec:nooptimum}--\ref{sec:diverge} and Figure~\ref{fig:dial}; E220 repeats it (20 seeds $\times$ 3 algorithms) and scores the own background and a common uniform background on the same folds.
 
-% E221 -- PI prose 2026-11-20 (session 8; /voice dictation, translated by Claude). Replaces the ChatGPT-composed paragraph and title of 16 Nov (C098; deleted). F79 OPEN: "50 subsets per k" holds for k = 3-7 only (k = 1, 2, 8, 9 use all 10/45/45/10 combinations); default "at most 50". Log PI_PROSE_LOG_R3.md, session 8.
+% E221 -- PI prose 2026-11-20 (session 8; /voice dictation, translated by Claude). Replaces the ChatGPT-composed paragraph and title of 16 Nov (C098; deleted). F79 CLOSED 2026-11-30 at the default told on 20 Nov ("at most 50": k = 1, 2, 8, 9 use all 10/45/45/10 combinations), under the PI's "selesaikan end to end". Log PI_PROSE_LOG_R3.md, session 8.
 \paragraph{E221.}
 Ten seeds produce 90 surfaces (3 designs $\times$ 3 algorithms) over the whole study area, trained on all presences.
-Jaccard measures top-decile agreement between an ensemble of $k$ seeds and one of 10 seeds, with 50 subsets per $k$.
+Jaccard measures top-decile agreement between an ensemble of $k$ seeds and one of 10 seeds, with at most 50 subsets per $k$.
 Turnover is computed from 405 pairs of single seeds ($45 \times 3 \times 3$).
 
 % E222 label -- 2026-11-20 (session 8, PI decision): reduced to the code; the ChatGPT-composed title "synthetic worlds A--D" (16 Nov, C098) deleted. Claude's one-line summary deleted 2026-11-16 (F38, the PI's decision).
@@ -362,7 +362,7 @@ There are 120 runs and 30 pairs per group; see Section~\ref{sec:tgbnull}.
 \subsection{The reported ladder}
 \label{sec:ladder}
 
-The seven experiments (E007--E013) show the AUC rising from 0.659 under a random background (E007) to a 20-seed average of 0.751 under the hybrid design (E013).
+The seven experiments (E007--E013) show the AUC rising from 0.659 under a random background (E007) to a 20-seed average of 0.751 under the hybrid design (E013; Figure~\ref{fig:progression}).
 That rise of 0.092 runs through the addition of environmental features, the introduction of target-group background (TGB), and the combination of several background-selection strategies.
 For E013 the seed-averaged AUC and TSS are $0.751 \pm 0.013$ and $0.465 \pm 0.021$ respectively.
 At first sight, this supports the reading that increasingly realistic background designs improve model performance.
@@ -501,7 +501,7 @@ Raising the hard-negative share from $0.0$ to $1.0$ lifts the own-background AUC
 The configuration with the highest own-background AUC therefore has the lowest common-background score: on this set the criterion does not merely fail to stop, it steers the choice away from the best setting.
 
 Priority maps remain unstable.
-Robust-core to contingent-fringe density ratios are $2.54$, $8.51$ and $5.30$ (Random Forest, XGBoost and MaxEnt); the top decile turns over by $41.6$--$54.8$~\% between seed pairs; two disjoint five-seed ensembles agree at a Jaccard overlap of $0.70$--$0.77$, against $0.76$--$0.86$ on the compiled records.
+Robust-core to contingent-fringe density ratios are $2.54$, $8.51$ and $5.30$ (Random Forest, XGBoost and MaxEnt); the top decile turns over by $26.4$--$37.8$~\% between seed pairs; two disjoint five-seed ensembles agree at a Jaccard overlap of $0.70$--$0.77$, against $0.76$--$0.86$ on the compiled records.
 % F77 (19 Nov, PI yes): counts reordered to match the Random Forest, XGBoost, MaxEnt order of the sentence above
 % (E236 D_e221: RF 15, XGBoost 5, MaxEnt 5); was "5, 15 and 5".
 The fringe holds only 15, 5 and 5 sites, so the ratios indicate a direction rather than a precise size.
@@ -516,9 +516,9 @@ The section's summary stands: the redesign can deliver a real gain, but its size
 
 The selection criterion is the AUC computed on a design's own background.
 In the synthetic worlds it rises from $0.7367$ at a hard-negative share of $0.0$ to $0.8904$ at $1.0$.
-On the real data it moves from $0.7208$ to $0.8435$ across the eleven points tested, with one dip of $0.0071$ between $0.0$ and $0.1$ and a continuous rise after it.
+On the real data (E218b) it moves from $0.7208$ to $0.8435$ across the eleven points tested, with one dip of $0.0071$ between $0.0$ and $0.1$ and a continuous rise after it.
 % FS7 -- PI prose 2026-11-20 (session 8; typed by the PI, PI's statement "ketik sendiri"; translated by Claude). FS8 approved by the PI (the E218b sentence that repeated the line above is dropped). Replaces the two ChatGPT-composed sentences of 16 Nov (C098; deleted). F82 open: "(E218b)" in the line above. Log PI_PROSE_LOG_R3.md, session 8.
-In E220, the own-background AUC rises at 10 of 10 steps, from $0.7071$ at a \texttt{hard\_frac} of $0.0$ to $0.8422$ at $1.0$; at the first step it rises from $0.7071$ to $0.7113$.
+In E220, the own-background AUC rises at 10 of 10 steps, from $0.7071$ at a \texttt{hard\_frac} of $0.0$ to $0.8422$ at $1.0$; the first step rises to $0.7113$.
 In both kinds of data, then, the maximum lies at the end of the range tested, not inside it (Figure~\ref{fig:dial}).
 The criterion gives no indication of when to stop adding hard negatives.
 
@@ -579,8 +579,11 @@ A gain of that size is not yet detected at this sample size, but that does not m
 
 In conservation practice, it is the priority map, rather than the AUC figure alone, that is used more directly to decide which locations should be examined or protected.
 These maps, however, turn out to be fairly sensitive to the seed.
-Across 405 paired comparisons, an average of 28.1--47.4\% of the cells in the top 10\%, depending on the combination of algorithm and design, change simply because a different seed is used.
-Random Forest with TGB is comparatively the most stable (28.1\%), and XGBoost with hybrid changes the most (47.4\%).
+% C099 (default B, told to the PI 20 Nov; applied 30 Nov under the PI's "selesaikan end to end"): the numbers are now the
+% share of one map's top decile that is replaced, (1 - J)/(1 + J), mean over the 45 seed pairs of each cell
+% (e221_turnover_pairs.csv, column replaced_share). They were 28.1--47.4 (= 1 - J, the share of the union). Sentences unchanged.
+Across 405 paired comparisons, an average of 16.4--31.1\% of the cells in the top 10\%, depending on the combination of algorithm and design, change simply because a different seed is used.
+Random Forest with TGB is comparatively the most stable (16.4\%), and XGBoost with hybrid changes the most (31.1\%).
 Combining several seeds does help, but how many are needed depends on how agreement is measured.
 A comparison with a 10-seed ensemble that still shares seeds with the ensemble being compared gives the impression that 4--7 seeds are enough to reach a Jaccard above 0.90.
 A fairer measure is to compare two ensembles that share no seed: with five seeds, the Jaccard is only 0.76 for XGBoost, 0.85 for MaxEnt and 0.86 for Random Forest; with one seed it ranges from 0.55 to 0.70 (Figure~\ref{fig:stabilisation}).
@@ -713,7 +716,7 @@ The element that gives the model its archaeological context can thus also become
 % deleted under rule 6.
 For heritage management in East Java, priority maps can help the Balai Pelestarian Kebudayaan (BPK) Wilayah XI decide which areas need further attention within the framework of Law No.~11 of 2010 on Cultural Heritage (Cagar Budaya).
 We would not, however, treat these maps as a definite guide to where sites are.
-The results change between seeds: the top decile turns over by $28$--$47\%$ on the compiled records and by $42$--$55\%$ on the cleaned sites (Sections~\ref{sec:prioritymaps} and~\ref{sec:presence}).
+The results change between seeds: the top decile turns over by $16$--$31\%$ on the compiled records and by $26$--$38\%$ on the cleaned sites (Sections~\ref{sec:prioritymaps} and~\ref{sec:presence}).
 Two five-seed ensembles that share no seed still agree, with a Jaccard overlap of $0.76$--$0.86$ and $0.70$--$0.77$ respectively.
 The maps should therefore be used as ensembles, with seven seeds as a minimum rather than as a guarantee that the result is stable.
 The robust core can help to set priorities, because its density of known sites is $1.9$--$5.6$ times that of the fringe on the compiled records and $2.5$--$8.5$ times on the cleaned sites.

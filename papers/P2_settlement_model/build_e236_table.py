@@ -98,9 +98,10 @@ add(r"\textit{Claim C.} Common background, same three settings",
 add(r"\textit{Claim D.} Site-density ratio, robust / contingent (RF, XGB, MaxEnt)",
     ", ".join(f"{D['full']['ratio'][k]:.2f}" for k in ("randomforest", "xgboost", "maxent")),
     ", ".join(f"{D['clean']['ratio'][k]:.2f}" for k in ("randomforest", "xgboost", "maxent")))
-add(r"\textit{Claim D.} Seed turnover of the top decile",
-    f"{pct(D['full']['turnover_range'][0])}--{pct(D['full']['turnover_range'][1])}",
-    f"{pct(D['clean']['turnover_range'][0])}--{pct(D['clean']['turnover_range'][1])}")
+# C099: the share of one map's top decile replaced under another seed, (1 - J)/(1 + J); was 1 - J (share of the union).
+add(r"\textit{Claim D.} Seed turnover: share of one top decile replaced under another seed",
+    f"{pct(D['full']['replaced_share_range'][0])}--{pct(D['full']['replaced_share_range'][1])}",
+    f"{pct(D['clean']['replaced_share_range'][0])}--{pct(D['clean']['replaced_share_range'][1])}")
 add(r"\textit{Claim F.} Disjoint $k$-seed ensembles, Jaccard at $k=1 \to k=5$ (XGB, RF, MaxEnt)",
     "; ".join(f"{F['full']['J_k1'][k]:.3f} $\\to$ {F['full']['J_k5'][k]:.3f}" for k in ("xgboost", "randomforest", "maxent")),
     "; ".join(f"{F['clean']['J_k1'][k]:.3f} $\\to$ {F['clean']['J_k5'][k]:.3f}" for k in ("xgboost", "randomforest", "maxent")))

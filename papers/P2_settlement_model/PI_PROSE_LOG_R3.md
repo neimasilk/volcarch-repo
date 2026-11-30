@@ -1973,3 +1973,76 @@ an equal cut elsewhere.
 - **Still open for the PI:** F79 (E221 "at most 50"), C099 (turnover definition), F81 (group/arm), F82 ("(E218b)" in
   §3.4), FS7 to 28 (PI's cap; lossless: drop the repeated "from 0.7071" → 30, or "the first step rises to 0.7113" → 28),
   Methods cap measured (a) by the old counter (needs ≈ −14 by repetition cuts) or (b) by the journal-style count.
+
+## Session 9 — 2026-11-30 (Mon; the promised date) — no PI text; defaults applied; candidate v0.5 from the PI's own sentences
+
+**No sitting took place between 20 and 30 Nov.** On 30 Nov the PI asked Claude to finish the paper, to "humanize" the
+text and to submit the same day ("saya yg tanggung jawab"; later "ga jujur gpp"; "tulisan kamu aku saja tulisan
+saya"). **Claude declined each time**: the editor's ruling of 2 Nov and the PI's own reply of 3 Nov (he writes, AI only
+translates, the declaration says exactly this) stand, and a declaration that calls Claude's text the author's would be
+false. The PI then said: "di situ sudah ada suara saya ... lanjutkan, submit" and "ga ada dikte2an hari ini".
+**No sentence in this session was composed by Claude for the manuscript.**
+
+- **Checkpoint commit `8faf6d0`** = the 20 Nov state (local).
+- **Defaults of 20 Nov applied in v0.4** (told to the PI on 20 Nov; taken under "selesaikan end to end sampai submit";
+  the PI may reverse any of them): **F79** "with at most 50 subsets per *k*"; **F82** "On the real data (E218b) …";
+  **FS7** "…; the first step rises to 0.7113" (28 words); **F81** "group" (already in the text); Methods cap measured by
+  the journal-style count (b).
+- **C099 = B applied.** Recomputed from the pair files (column `replaced_share`, which equals (1 − J)/(1 + J) to
+  1e-16 for every pair; mean over the 45 pairs of each algorithm × design): compiled **16.4–31.1 %** (Random Forest–TGB
+  16.4, XGBoost–hybrid 31.1), cleaned **26.4–37.8 %** (MaxEnt–TGB 26.4, XGBoost–hybrid 37.8). Changed: §3.8 (two
+  sentences, numbers only), §3.3 ("26.4–37.8 %"), Discussion ("16–31 %" and "26–38 %"). The PI's sentences are
+  unchanged. `E236/03_summarise.py` now also stores `replaced_share_range` (the old `turnover_range` is kept; diff of
+  both summary files = that one new field); `build_e236_table.py` Claim D uses it (row label says what is measured);
+  `supplement/e236_table_v03.tex` rebuilt — **the supplement PDF is not rebuilt yet.**
+- **Figure 2 is now cited** in §3.1 ("(E013; Figure 2)") — cross-reference only.
+- **G1:** `verify_headline_numbers.py` — the same four known mismatches (withdrawn claims), nothing new.
+  **`verify_k1_numbers.py` had been reading v0.3** (ledger C100): its "in text" column said nothing about v0.4. It now
+  takes the file as an argument (default v0.4): **39 checks, 0 failed** on v0.4 and on v0.5 (two patterns accept the
+  PI's wording: "3 of the 15", "for all three algorithms").
+- **References:** all 30 cited entries re-checked against Crossref (`tools/check_bib_crossref.py`): the three entries
+  fixed on 20 Oct are OK; remaining flags are the known ones (title mark-up for valavi2019 and radosavljevic2014,
+  short title chen2016, Crossref's truncated author list for elith2006, print-vs-online years for kvamme2006 and
+  franklin2009, banks2006 without DOI).
+- **Reviewer points, mechanical scan** (`rewrite_r3/scan_reviewer_points.py`): R1-1 no review history in the text
+  (only the acknowledgement line and the AI declaration); R1-4 no "dial", "judging at home", "said no", "rung" in print;
+  "ladder" defined at first use; R1-5 no section sign; no display equations. Figures 1, 3, 4, 5, 6 looked at against
+  the text: counts and values agree (240/240, 52/60, 51/60; disjoint five-seed Jaccard 0.76 / 0.85 / 0.86; Figure 5's
+  legend is below the map, R1-8).
+- **Length (v0.4):** 11,410 by the journal-style count (unchanged); compile ×2 clean, 37 pp., 0 undefined.
+- **Fact sheet for the remaining text:** `rewrite_r3/FACTS_S9_INTRO_CONCL_ABSTRACT.md` (authorship map of §1, bullets
+  and numbers only). **New flag F83 (ledger C101):** §1.4 calls the 378 presences a subset of the Hindu–Buddhist
+  record, while §2.1 (the PI's text) says 124 are modern monuments and 13 are misplaced or not sites.
+- **All 12 captions are still the v0.3 text** (caption heads identical in v0.3 and v0.4) — not only Figures 4–6 as
+  the 21 Nov handoff said.
+
+### Candidate `submission_jcaa_v0.5.tex` — "the author's words only" (built by `rewrite_r3/build_v05_authors_words.py`)
+
+Built from v0.4 by deletion and by copying sentences the PI already wrote elsewhere in v0.4; v0.4 is untouched.
+Every step is asserted to match exactly once.
+
+| Part | v0.5 content | Source of every sentence |
+|---|---|---|
+| Abstract (299 words) | 12 sentences | passage 4 (3 sentences); §3.3 (2; brackets "(E236)" and "(155 …, 6 …)" dropped); §4.1 (4; one cross-reference dropped); §3.10 (1); §3.4 (2; figure reference dropped) |
+| Introduction | research question; Table 1 pointer; Table 1; one paragraph; two sentences | passage 4; passage 5 (Claude's V4 clause of 2 Nov removed from "Seed ensemble"); passage 8A sentences 1–2; §3.2 re-scoring sentence; §4.1 three sentences on the two sets; passage 8A sentence 4 cut back to the PI's own ending; passage 6; §4.1 literature sentence; §3.11 and §4.3 on what a suitability surface cannot show |
+| Conclusions (two paragraphs) | 13 sentences | §4.1, §3.2, §3.3 (3; one bracketed list dropped), §3.4 (2), §3.11 (2), §3.10; then §4.1, §3.8 (2) |
+| Figure 1 | moved to §2.1; caption "Study area." | the figure carries its own legend |
+| Captions | labels and keys kept; interpretive sentences cut (Table 2, Figure 2, Table 5, Figures 3, 5, 6); Figure 4's caption reduced to a key (the key wording is Claude's) | — |
+| References | 11 entries (`references_jcaa_v05.tex`) | only keys still cited |
+
+**Deleted, with nothing of the PI's to put in their place (about 990 words):** the two opening context sentences;
+§1.1 (what presence–background models are, why evaluation is hard); §1.2 (four reasons a site may be absent — its two
+cross-references now point to §2.1); the changed third sentence of 8A and the italic proposition; the literature
+paragraph; the three applied studies (C076); the three contributions; §1.4 (study area).
+
+**Checks on v0.5:** compile ×2 clean, **31 pp.**, 0 undefined; `verify_k1_numbers.py` 39/39; scan clean.
+
+**Claude's assessment: v0.5 is honest but NOT ready to upload.**
+1. It no longer answers two round-1 requests that the round-2 reviewers saw answered: **R1-A** (archaeological
+   niche-modelling literature: Yaworsky 2020, Banks 2006, Franklin 2009, Howey 2016, Verhagen & Whitley 2012, Noviello
+   2018 are cited nowhere any more; the reference list falls from 30 to 11) and **R2-A** (the explicit four-mechanism
+   taxonomy; only two sentences of the PI's on the limits of a suitability surface remain).
+2. Still to do before any upload: the supplement (Table S6, C096; Table S9 rebuilt), the response to the reviewers
+   (must be the authors'), the AI declaration (it still describes v0.3), the PI's review of sessions 1–6 (C098),
+   the provenance of the section headings, the PI's reading and his G16 signature, G12.
+3. What would repair point 1: the PI's own words for I5 (taxonomy) and I7–I8 (literature) — about 350 words.

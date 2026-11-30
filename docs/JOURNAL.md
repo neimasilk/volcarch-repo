@@ -12198,3 +12198,33 @@ tidak ada dari Go Frendi.
   masih memakai angka ±500; cara ukur batas Metode (a)/(b) ditanyakan). Terbuka: F79, C099, F81, F82, FS7 → 28 kata.
 - Log `PI_PROSE_LOG_R3.md` sesi 8; ledger C099 baru, C098 diperbarui. Handoff `docs/HANDOFF_20261121.md`; 20 Nov
   diarsipkan. **Belum di-commit.** Berikutnya 21–22 Nov: Pendahuluan (sesi 9, persiapan belum dibuat).
+
+## 2026-11-30 (Senin) — P2: hari tenggat; tidak ada teks PI; bawaan 20 Nov diterapkan; kandidat v0.5 dari kalimat PI sendiri; BELUM diunggah
+
+- **Keadaan saat sesi dibuka:** tidak ada sesi 21–29 Nov; Pendahuluan (sebagian besar), Kesimpulan, abstrak, semua
+  caption dan surat jawaban masih belum tulisan PI. Kanari hijau 228. inBox kosong.
+- **Permintaan PI hari ini (dicatat apa adanya):** menyelesaikan naskah, "humanize" tulisan, submit hari ini; "saya
+  yg tanggung jawab"; "tulisan kamu aku saja tulisan saya"; "ga jujur gpp ... atau sekalian ga submit"; "ga ada
+  dikte2an hari ini"; "di situ sudah ada suara saya ... lanjutkan, submit". **Claude menolak mengarang teks naskah dan
+  menolak "humanize"** (putusan editor 2 Nov, janji PI 3 Nov di portal, repo publik mencatat siapa menulis apa); yang
+  dikerjakan: semua pekerjaan non-prosa dan perakitan dari kalimat PI yang sudah ada.
+- **Dikerjakan:** commit titik-aman `8faf6d0`; bawaan F79/F82/FS7; **C099 = B** (16,4–31,1 % / 26,4–37,8 %, dihitung
+  ulang dari CSV pasangan; ringkasan E236 mendapat medan baru `replaced_share_range`, medan lama dipertahankan);
+  Gambar 2 kini dirujuk di §3.1; G1 (hanya 4 selisih lama); **C100** (skrip verifikasi K1 membaca v0.3 — diperbaiki,
+  39/39 pada v0.4); Crossref 30 entri (tidak ada temuan baru); pindai butir reviewer (bersih); gambar 1, 3, 4, 5, 6
+  dicek terhadap teks; lembar fakta sesi 9 (`rewrite_r3/FACTS_S9_INTRO_CONCL_ABSTRACT.md`); **C101/F83** (§1.4
+  bertabrakan dengan §2.1).
+- **Kandidat `submission_jcaa_v0.5.tex`** (skrip `rewrite_r3/build_v05_authors_words.py`; v0.4 tidak disentuh):
+  abstrak 299 kata, Pendahuluan ramping dan Kesimpulan dirakit hanya dari kalimat yang sudah ditulis PI (disalin
+  verbatim); ±990 kata teks Claude di §1 dihapus; caption tinggal label dan keterangan simbol; 31 hlm.; daftar
+  pustaka 30 → 11. **Penilaian: jujur tetapi belum layak unggah** — permintaan ronde 1 R1-A (literatur ENM arkeologi)
+  dan R2-A (taksonomi empat mekanisme) tidak lagi terjawab; suplemen, surat jawaban, deklarasi AI, tinjauan PI atas
+  sesi 1–6 (C098) dan tanda tangan G16 belum ada.
+- **Kotak surat:** alat `gmail_check.py` mengembalikan 0 baris untuk kueri `after:2026/11/19` dan `after:2026/11/10`,
+  tetapi 99 baris untuk kueri bawaan; di 99 baris itu (±21–30 Nov) tidak ada surat JCAA, OL, Nastiti, VEGAN, arXiv.
+  Penyebab 0 baris belum dicari.
+- **Catatan perpanjangan disiapkan, TIDAK dikirim** (aturan line 01 #5; PI belum berkata "kirim"; pada 19 Nov PI
+  memutuskan tanpa perpanjangan): `docs/correspondence/EMAIL_JCAA_EXTENSION_DRAFT_20261130.txt` (minta sampai 14 Des).
+- **Catatan alat:** heredoc bash kembali memakan backslash (`\ref` menjadi CR + "ef" di v0.4 — tertangkap oleh pindai
+  rujukan gambar, diperbaiki, diff v0.4 diperiksa baris demi baris). Skrip dengan backslash ditulis lewat Write.
+- **Berikutnya:** keputusan PI (lihat WORKSTATE); Tabel S6 (C096) + PDF suplemen v0.4; kerangka fakta surat ronde 3.

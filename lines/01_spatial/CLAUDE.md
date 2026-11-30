@@ -108,7 +108,9 @@ Never use the old 7-volcano `volcanoes.csv` — see [02_taphonomy](../02_taphono
    availability domain is meaningless. State background design, benchmark, and selection rule
    explicitly in every claim.
 3. **≥7 seeds for any published map or AUC** (E221: k\*=7 for XGB at J≥0.9). Single-seed results are
-   not reportable — 31–45% of top-decile cells turn over on seed alone. *(2026-10-26, C083: the k\*=7 curve compares
+   not reportable — 16–31% of a top decile is replaced on seed alone (compiled records; 26–38% on the cleaned sites).
+   *(2026-11-30, C099: the earlier "31–45%" was 1 − Jaccard, the share of the union of two top deciles, not the share
+   of one map's top decile that changes.)* *(2026-10-26, C083: the k\*=7 curve compares
    each k-seed ensemble with a 10-seed ensemble that contains it, so it flatters; two disjoint 5-seed ensembles agree
    at J 0.75–0.87. Keep the rule as a floor; do not quote k\*=7 as "stable" until an independent curve exists.)*
 4. **No absolute quantifiers** ("always", "never", "all") without the fraction next to them. K3 is

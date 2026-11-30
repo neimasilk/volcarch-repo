@@ -233,6 +233,11 @@ def apply(tex_path):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     tex = sys.argv[1]
+    # 2026-11-30: --out=NAME writes the list to another file, so a candidate manuscript with a different set of
+    # citations (v0.5) does not overwrite the list v0.4 compiles with.
+    for a in sys.argv[2:]:
+        if a.startswith("--out="):
+            OUT = HERE / a.split("=", 1)[1]
     items, plain = build(tex)
     print(f"{len(items)} cited entries -> {OUT.name}")
     if "--apply" in sys.argv:
