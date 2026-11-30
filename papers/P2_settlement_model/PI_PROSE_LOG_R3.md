@@ -2156,3 +2156,24 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
   assistant's reply relayed by the PI. Discussing and deciding with another AI is allowed and declared; it does not by
   itself show who composed A2–A4. The PI's statement ("iya saya ketik sendiri") stands as recorded; Claude told him of
   this trace once and offered to replace A2–A4 with a `/voice` version if any of it was composed elsewhere.
+
+### Session 9 — supplement v0.4 and the replacement response assembled (2026-11-30, no PI text involved)
+
+- **Table S6 (C096 closed):** `build_supplement.py::table_s6()` now reads seeds or worlds, algorithms, designs and
+  evaluation backgrounds from the result files (15 rows; E223 split into A, B, C); the feature-set column and three
+  evaluation-background cells that no CSV holds are set from the scripts (file and line in the docstring). Against the
+  uploaded v0.3 table: E217 own only; E218 B 5 seeds × 3 algorithms, uniform background, three block sizes; E218 C and
+  E218b three algorithms; E220 20 seeds, own + common, three algorithms; E221 no evaluation background; E222/E224 use
+  the real covariate grid with synthetic presences ("quota" = hybrid at share 0.0). `supplementary_tables_v0.4.pdf`,
+  8 pp., no overfull boxes; diff against v0.3 = Table S6 and the Claim D row of Table S9 only. The manuscript's
+  Supplementary Materials line now names v0.4 and the third build script.
+- **Response to the reviewers** (`response_to_reviewers_r3.pdf`, 3 pp.; `rewrite_r3/build_response_r3.py`): each
+  round-2 point in paraphrase, where it is answered (numbers read from the compiled file), and **13 quotations of the
+  PI's sentences** taken from the manuscript source; for points about layout, figures and references, **17 short
+  statements of what was done**, written by Claude and each checked on the compiled files (Figures 1, 2, 3, 4, 5, 6
+  viewed; scan for review history, idioms and the section sign; Crossref run of 30 Nov). A list "Corrections found
+  while rewriting" discloses C099, C096, C094 and the Figure 2 citation. **Open:** the PI's own one or two sentences
+  to the editor (marked `TODO-PI-EDITOR-NOTE`), and his approval or replacement of the 17 statements — the reply of
+  3 Nov promised a response written by the authors.
+- **Note:** `submission_jcaa_v0.5.pdf` was open in a viewer, so the 09:36 compile could not overwrite it; the current
+  build is `submission_jcaa_v0.5_build.pdf` (33 pp., 0 undefined).
