@@ -2223,3 +2223,12 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
 - **Journal pages re-read 30 Nov** (submissions, editorial policies, waiver): rules unchanged since 2–3 Nov.
 - **Frozen:** `upload_r3_20261130/` (three PDFs, `abstract_plain.txt`, `MANIFEST.txt` with SHA-1). SIG readout appended
   to `SIG_signoff.md`: CONDITIONAL GO on the PI's decisions for G9 and G14; open: co-author's approval, push, login.
+
+### Session 9 — the PI's go-ahead for the upload (2026-11-30)
+
+- **PI, typed in chat:** "1. iya, saya sudah kirim pakai wa dan beliau sudah baca. 2. ok, 3. iya, kirimkan. 4. silahkan
+  push, setuju push apa adanya. 5. sudah saya loginkan". Read as: (1) the co-author received this version by WhatsApp
+  and has read it (the PI's report; the question was whether he had seen it and agreed); (2) the AI declaration as
+  shown is approved; (3) the short message to the editor with the plain abstract may be posted; (4) push the
+  repository as it is; (5) the PI is logged in to the portal.
+- Portal read before uploading: no message from the editor after 3 Nov; round-2 status unchanged.

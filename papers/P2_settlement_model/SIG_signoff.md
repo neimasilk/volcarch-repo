@@ -175,6 +175,6 @@ again if the manuscript changes in response to G9.*
 | G16 authorial voice | 🟡 PI's statement | Methods, Results, Discussion: sessions 1–8. Introduction pieces A2–A4 received 30 Nov as a pasted block; provenance asked; PI: "iya saya ketik sendiri" (traces on record in `PI_PROSE_LOG_R3.md`). Abstract, Conclusions and one Introduction paragraph are assembled from the PI's sentences (declared). PI read and approved abstract, Introduction, Conclusions (30 Nov). **The PI signs this line himself.** |
 | AI declaration | 🟢 | rebuilt from the PI's answers of 30 Nov; lists Claude and ChatGPT uses, the translation, the assembling, captions, tables, back matter |
 
-**Open before the upload:** (1) the co-author — the manuscript says both authors read and approved the final text;
+**Open before the upload (state at the readout; all three closed the same day, see the prose log):** (1) the co-author — the manuscript says both authors read and approved the final text;
 G.F.G. has not seen this version; (2) push (Data Availability names the repository); (3) the PI's login.
 **Verdict:** CONDITIONAL GO on the PI's decisions for G9 and G14, once (1) is true.
