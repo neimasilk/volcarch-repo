@@ -31,7 +31,7 @@ EXP = REPO / "experiments"
 SUP = HERE / "supplement"
 
 VERSION = sys.argv[1] if len(sys.argv) > 1 else "v0.2"
-assert VERSION in ("v0.2", "v0.3"), VERSION
+assert VERSION in ("v0.2", "v0.3", "v0.4"), VERSION
 OUT = HERE / f"supplementary_tables_{VERSION}.tex"
 
 
@@ -231,46 +231,112 @@ def table_s5():
 
 # ---------------------------------------------------------------- S6
 def table_s6():
-    """Covariate/design inclusion for the refutation suite, extending Table 2."""
+    """Design matrix of the refutation suite, extending the covariate-inclusion table of the main text.
+
+    Ledger C096 (2026-11-13; rebuilt 2026-11-30): the rows used to be typed by hand and four contradicted the result
+    files. Seeds or worlds, algorithms, designs and evaluation backgrounds are now READ FROM THE CSVs. Two columns
+    cannot be read from them and are set from the scripts, checked on 2026-11-30:
+      - feature set: E218, E218b, E220, E221, E222 and E223 use base.FULL_COLS = the terrain+river set
+        (E218 01_artefact_robustness.py l. 52; E222 01_synthetic_truth.py l. 45); E217/E217b run both sets
+        (01_maxent_benchmark.py l. 83, column feature_set);
+      - evaluation background where the file has a single AUC column: E217 own; E218 B uniform (stage_b, l. 250);
+        E218 D own and common on the ~150 m lattice, XGBoost only (stage_d, l. 300-315).
+    E222 uses the real covariate grid with synthetic presences (not "synthetic covariates", as the old row said);
+    its "quota" design is hybrid with a hard-negative share of 0.0 (02_world_c_regional_bias.py l. 14).
+    """
+    R = lambda rel: pd.read_csv(EXP / rel)
+    ALG = {"maxent": "MaxEnt", "xgboost": "XGB", "randomforest": "RF"}
+
+    def algs(df):
+        return ", ".join(ALG[a] for a in ("maxent", "xgboost", "randomforest") if a in set(df["algorithm"]))
+
+    def shares(df):
+        v = sorted(df.loc[df["hard_frac"] >= 0, "hard_frac"].unique())
+        return v
+
+    e217 = R("E217_maxent_benchmark/results/e217_raw_results.csv")
+    e217b = R("E217_maxent_benchmark/results/e217b_raw_results.csv")
+    a = R("E218_evaluation_artefact/results/e218_stageA_raw.csv")
+    b = R("E218_evaluation_artefact/results/e218_stageB_blocksize.csv")
+    c = R("E218_evaluation_artefact/results/e218_stageC_dissimilarity.csv")
+    d = R("E218_evaluation_artefact/results/e218_stageD_decimation.csv")
+    hb = R("E218_evaluation_artefact/results/e218b_hardfrac_sweep.csv")
+    e220 = R("E220_wrong_direction_selection/results/e220_sweep.csv")
+    e221 = R("E221_seed_ensemble_stability/results/e221_turnover_pairs.csv")
+    e222 = R("E222_synthetic_ground_truth/results/e222_runs.csv")
+    e222c = R("E222_synthetic_ground_truth/results/e222c_runs.csv")
+    e222d = R("E222_synthetic_ground_truth/results/e222d_runs.csv")
+    e223a = R("E223_statistical_robustness/results/e223a_equivalence_ci.csv")
+    e223b = R("E223_statistical_robustness/results/e223b_block_bootstrap.csv")
+    e223c = R("E223_statistical_robustness/results/e223c_maxent_beta.csv")
+    e224 = R("E224_road_feature_tgb/results/e224_runs.csv")
+
+    assert set(e217["feature_set"]) == {"terrain", "terrain_river"} == set(e217b["feature_set"])
+    assert set(e217["background"]) == {"random", "tgb", "hybrid"}
+    assert set(e217b["design"]) == {"random_buffered", "random_nobuffer", "tgb", "hybrid"}
+    assert set(a["eval_background"]) == {"uniform", "tgb", "hybrid", "stratified"}
+    assert "algorithm" not in d.columns and len(d) == d["seed"].nunique() * d["train_design"].nunique()
+    n221 = len(set(e221["seed_i"]) | set(e221["seed_j"]))
+    for df in (e222, e222c, e222d):
+        assert set(df["config"]) == {"random", "tgb", "hybrid"} and shares(df) == [0.0, 0.3, 0.7, 1.0]
+    assert set(e224["arm"]) == {"no_road", "with_road"} and set(e224["config"]) == {"random", "tgb"}
+    assert set(e223a["n"]) == {20}
+    hf = lambda df: (f"hybrid, hard-negative share {df['hard_frac'].min():.1f}--{df['hard_frac'].max():.1f} "
+                     f"({df['hard_frac'].nunique()} values)")
+    syn = "random, tgb, hybrid at shares 0.0 (quota only), 0.3, 0.7, 1.0"
+    both = "terrain; terrain+river"
+    full = "terrain+river"
     rows = [
-        ("E217", "terrain / terrain+river", "no", "random, tgb, hybrid",
-         "own + common", "5", "MaxEnt, XGB, RF"),
-        ("E217b", "terrain / terrain+river", "no", "random, tgb, hybrid",
-         "own + common", "5", "MaxEnt, XGB, RF"),
-        ("E218 A", "terrain+river", "no", "random, tgb, hybrid",
-         "uniform, tgb, hybrid, stratified", "20", "MaxEnt, XGB, RF"),
-        ("E218 B", "terrain+river", "no", "random, tgb, hybrid",
-         "common (block-size sweep)", "20", "XGB"),
-        ("E218 C", "terrain+river", "no", "dissimilarity sweep", "common", "5", "XGB"),
-        ("E218 D", "terrain+river", "no", "random, tgb, hybrid",
-         r"own + common ($\sim$150 m lattice)", "5", "XGB"),
-        ("E218b", "terrain+river", "no", r"hybrid, \texttt{hard\_frac} 0.0--1.0",
-         "own + common", "5", "XGB"),
-        ("E220", "terrain+river", "no", r"\texttt{hard\_frac} dial", "own", "5", "XGB"),
-        ("E221", "terrain+river", "no", "random, tgb, hybrid", "own", "10",
-         "MaxEnt, XGB, RF"),
-        ("E222", "synthetic covariates", "no", "random, tgb, hybrid, quota",
-         "own + ground truth", "30", "MaxEnt, XGB, RF"),
-        ("E222c/d", "synthetic covariates", "no", "random, tgb, hybrid, quota",
-         "own + ground truth", "30", "MaxEnt, XGB, RF"),
-        ("E223", "terrain+river", "no", "random, tgb, hybrid",
-         "own + common (bootstrap)", "30", "MaxEnt, XGB, RF"),
-        ("E224", "synthetic covariates", r"\textbf{yes} (the manipulation)",
-         "random, tgb", "own + ground truth", "30", "MaxEnt, XGB, RF"),
+        ("E217", both, "no", "random, tgb, hybrid", "own", f"{e217['seed'].nunique()} seeds", algs(e217)),
+        ("E217b", both, "no", "random (buffered), random (no buffer), tgb, hybrid", "own + common",
+         f"{e217b['seed'].nunique()} seeds", algs(e217b)),
+        ("E218 A", full, "no", "random, tgb, hybrid", "uniform, tgb, hybrid, stratified",
+         f"{a['seed'].nunique()} seeds", algs(a)),
+        ("E218 B", full, "no", "random, tgb, hybrid",
+         f"uniform; block sizes {', '.join(sorted(b['block'].unique()))}".replace("~", r"$\sim$"),
+         f"{b['seed'].nunique()} seeds", algs(b)),
+        ("E218 C", full, "no",
+         f"{c['zdist_target'].nunique()} bands of environmental distance from the sites "
+         f"(target $z$ {c['zdist_target'].min():.2f}--{c['zdist_target'].max():.2f})",
+         "own + common", f"{c['seed'].nunique()} seeds", algs(c)),
+        ("E218 D", full, "no", "random, tgb, hybrid", r"own + common ($\sim$150 m lattice)",
+         f"{d['seed'].nunique()} seeds", "XGB"),
+        ("E218b", full, "no", hf(hb), "own + common", f"{hb['seed'].nunique()} seeds", algs(hb)),
+        ("E220", full, "no", hf(e220), "own + common", f"{e220['seed'].nunique()} seeds", algs(e220)),
+        ("E221", full, "no", "random, tgb, hybrid", "none: maps trained on all presences; top-decile agreement",
+         f"{n221} seeds", algs(e221)),
+        ("E222 (worlds A, B)", full + "; synthetic presences on the real grid", "no", syn, "own + known truth",
+         f"{e222['world'].nunique()} worlds $\\times$ {e222['surface'].nunique()} surfaces", algs(e222)),
+        ("E222c, E222d (worlds C, D)", full + "; synthetic presences on the real grid", "no", syn, "own + known truth",
+         f"{e222c['world'].nunique()} worlds each", algs(e222c)),
+        ("E223 A", full, "no", "random, tgb, hybrid (the E218 A runs)", "uniform, tgb, hybrid, stratified",
+         f"{int(e223a['n'].iloc[0])} seeds (paired)", algs(e223a)),
+        ("E223 B", full, "no", "random, tgb, hybrid", "out-of-bag sites of a presence-block bootstrap",
+         f"{e223b['replicate'].nunique()} usable replicates", algs(e223b)),
+        ("E223 C", full, "no", "random, tgb, hybrid",
+         "uniform; MaxEnt $\\beta$ " + ", ".join(f"{x:g}" for x in sorted(e223c['beta'].unique())),
+         f"{e223c['seed'].nunique()} seeds", "MaxEnt"),
+        ("E224", full + r" $\pm$ \texttt{road\_dist}; synthetic presences", r"\textbf{yes}, in one of the two groups",
+         "random, tgb", "own + known truth", f"{e224['world'].nunique()} worlds $\\times$ {e224['arm'].nunique()} groups",
+         algs(e224)),
     ]
     out = pd.DataFrame(rows, columns=[
         "Exp.", "Feature set", r"\texttt{road\_dist} a feature?",
-        "Background designs", "Evaluation background", "Seeds", "Algorithms"])
-    note = (r"\texttt{road\_dist} is a training feature in E224 only, and there only "
-            "because withholding it was the explanation under test; the test failed "
-            r"(manuscript \S3.6). Everywhere else it builds the background and is never "
-            "a predictor, exactly as in E007--E013.")
-    return latex_table(
+        "Background designs", "Evaluation background", "Seeds or worlds", "Algorithms"])
+    note = (r"\texttt{road\_dist} is a training feature in E224 only, in one of its two groups, because withholding "
+            "it was the explanation under test; the test failed (main text, Section 3.6). Everywhere else it builds "
+            "the background and is not a predictor, as in E007--E013. Seeds or worlds, algorithms, designs and "
+            "evaluation backgrounds are read from the result files; feature sets are those set in the analysis scripts.")
+    tex = latex_table(
         out,
         "Table S6. Per-experiment design matrix for the refutation suite E217--E224, "
-        "extending Table 2 of the manuscript. Built by reading the analysis scripts, "
-        "not the prose.",
-        "tab:s6", colfmt="llp{2.1cm}p{3.0cm}p{2.9cm}cl", note=note)
+        "extending Table 2 of the manuscript.",
+        "tab:s6", colfmt="p{2.5cm}p{3.4cm}p{2.1cm}p{5.3cm}p{4.6cm}p{2.6cm}p{2.6cm}", note=note)
+    # Fifteen rows of wrapped cells: smaller type and tighter columns keep the table on one landscape page, and the
+    # note starts its own paragraph (otherwise its first word is set beside the table).
+    tex = tex.replace("\\small\n\\begin{tabular}", "\\footnotesize\\setlength{\\tabcolsep}{4pt}\n\\begin{tabular}", 1)
+    tex = tex.replace("\\end{tabular}\n\\vspace{2pt}", "\\end{tabular}\n\n\\vspace{2pt}", 1)
+    return tex
 
 
 V03_WORDING = [
@@ -335,7 +401,7 @@ quantities on the cleaned presence set as on the compiled records (Section~3.3, 
 
 
 def main():
-    if VERSION == "v0.3":
+    if VERSION in ("v0.3", "v0.4"):  # v0.4 (2026-11-30): Table S6 read from the CSVs (C096); Table S9 row (C099)
         return main_v03()
     parts = [table_s1(), table_s2(), table_s3(), table_s4(), table_s5(), table_s6()]
 

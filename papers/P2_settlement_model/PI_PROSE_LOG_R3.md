@@ -2150,3 +2150,9 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
   and prior work (passage 8A, sentences from §3.2 and §4.1, passage 6, A3, A4). No sentence of Claude's is left in the
   abstract, the Introduction or the Conclusions of v0.5. Still Claude's or mechanical in v0.5: caption labels and
   keys, the Table 1 pointer sentence, section headings from earlier versions, back matter, alt text.
+- **Further trace, same day (recorded, not acted on beyond telling the PI):** the PI's next message read "PDF beku belum
+  saya terima di percakapan ini. Setelah kamu mengirimkannya, lima bagian yang diminta akan saya periksa … Saya akan
+  menjawab 'ok' bila tidak ada masalah, atau memberikan koreksi spesifik bila menemukannya" — the wording of an
+  assistant's reply relayed by the PI. Discussing and deciding with another AI is allowed and declared; it does not by
+  itself show who composed A2–A4. The PI's statement ("iya saya ketik sendiri") stands as recorded; Claude told him of
+  this trace once and offered to replace A2–A4 with a `/voice` version if any of it was composed elsewhere.
