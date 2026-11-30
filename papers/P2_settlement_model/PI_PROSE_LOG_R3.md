@@ -2177,3 +2177,22 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
   3 Nov promised a response written by the authors.
 - **Note:** `submission_jcaa_v0.5.pdf` was open in a viewer, so the 09:36 compile could not overwrite it; the current
   build is `submission_jcaa_v0.5_build.pdf` (33 pp., 0 undefined).
+
+### Session 9 — the PI's reading of v0.5 (2026-11-30) and G1 on the front matter
+
+- **PI, typed in chat:** "1. abstract sudah ok, 2. intro, sudah ok juga, tapi cek semua angka sudah sesuai ya, saya hanya
+  baca tidak ngecek angka, 3. conclusion sudah ok, 4. declaration of AI, saya pakai claude dan chatgpt untuk cek dan
+  rechek kata2nya". Recorded as: the assembled abstract and conclusions and the Introduction of v0.5 are **approved by
+  the PI as read**; numbers left to Claude; one statement for the AI declaration (Claude and ChatGPT were used to check
+  and re-check the wording). The PI invited further questions.
+- **G1 on the abstract, Introduction and Conclusions of v0.5** (new script
+  `revision_ammo/verify_front_matter_numbers.py`, 16 checks, 0 failed; with `verify_k1_numbers.py` 39/39): −0.0142
+  and +0.0316 (E217b, hybrid − random without buffer, common and own background); 60 of 60 and 54 of 60 cells
+  (E218 A, compiled and cleaned); 240 of 240 synthetic runs; 0.7367 → 0.8904 (E222, criterion at shares 0 and 1);
+  the 0.0071 decrease between shares 0 and 0.1 and the rise at every later step (E218b); 0.659 (E007), 0.751 (E013,
+  mean of 20 seeds), a single decrease at E009; Jaccard 0.55–0.70 (two single seeds) and 0.76–0.86 (two disjoint
+  five-seed ensembles). The remaining K1 numbers (+0.0510 [+0.039, +0.063], 29 of 30, +0.0507, +0.098, +0.047,
+  interval −0.021 to −0.005) are in the K1 script. **Not re-derived today, taken from earlier records:** the record
+  counts 378 / 335 / 85 / 124 / 8 / 161 (reproduced end to end on 12 Nov; today only "Presences: 161" in the E236 run
+  log was looked at); the Table 1 parameters 12 km, 30 %, z 2–5, 0.45°, five folds, 200 m (checked against the code on
+  22 Oct); Castiello & Tonini 0.71–0.72 and Wang, Shi & Oguchi 0.82–0.90 (read in the full texts on 20 Oct).
