@@ -1,5 +1,8 @@
 # P23 — pre-submission inquiry to DHQ (DRAFT, not sent)
 
+> **ON HOLD — PI, 2026-11-30:** not now; the research is to be deepened first. Nothing here is to be sent or written
+> until the PI reopens the question of a venue for P23.
+
 **To:** dhqinfo@digitalhumanities.org · **From:** the PI's university address · **Sent by:** the PI (line 07 rule 3)
 **Why:** SIG G15 (venue first). Open since the validation passed on 2026-10-19. DHQ's FAQ offers feedback on an
 abstract or draft to judge suitability (`papers/P23_sima_village_toponyms/VENUE.md` §1.1).

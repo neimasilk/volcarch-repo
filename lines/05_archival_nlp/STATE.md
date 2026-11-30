@@ -1,5 +1,17 @@
 # STATE — Line 05 ARCHIVAL NLP
 
+> **2026-11-30 (end of day) — two experiments pre-registered and pushed; neither is run.** PI: "lakukan rekomendasi 1
+> dan 2, buat pre riset dulu … nanti kita lanjutkan sampai beberapa sesi".
+> - **E237** `experiments/E237_register_dated_contexts/` — phase 2 of E225: all 1,676 articles of the five BRIN
+>   journals, corrected schema, every pre-400 record hand-checked against its PDF page, a fixed precision sample (100)
+>   and recall sample (60), Gunung Sewu as the positive control for "nothing from interior Java". **Next: step 0**
+>   (freeze the comparison compilations; the list of landlocked kabupaten; OCR check), push, then extraction.
+> - **E238** `experiments/E238_toponym_matching_null/` — deepening P23: 170 charter village names matched to modern
+>   desa by fixed spelling and sound rules, own region against two control regions of equal size and syllable-shuffled
+>   decoys. **Next: step 0** (build and freeze the two control gazetteers; try for hamlet-level names), push, then match.
+>   SUCCESS (≥ 30 defensible candidates) would unpark E226.
+> - Order: E237 first. Both are frozen as pushed; changes after that are logged as deviations.
+
 > **2026-11-30 — program direction decided (K6, PI; Mata Elang #20): records taphonomy. This line now carries the
 > program.** Order of work:
 > 1. **Claude (no PI needed):** P23 dataset follow-ups of 19 Oct (normalised-name column; the 9 known rows; re-check of
@@ -13,6 +25,13 @@
 > 4. **D4 NusaTemu** stays the slow track. E226 (T7) stays parked for want of toponym lists.
 >
 > Decided 9 Nov (PI): P23's G10 goes by route S, no new email to a reader; T5/VEGAN parked.
+>
+> **Later on 30 Nov — the PI put the DHQ inquiry and P23's prose on hold** ("ga dulu … penelitiannya saja diperdalam").
+> So items 1's inquiry and item 2 are void for now: **P23 has no venue and no prose is asked of the PI.** What stays:
+> the dataset follow-ups (Claude), and **E225 phase 2 as the next research** (item 3) — the PI asked what to run next
+> and this was the recommendation; it starts with a one-page pre-registration for him to read. A way to deepen P23
+> itself, second in line: attack its bottleneck (matching the charter village names to places, with a null model for
+> false matches), which would also unpark E226.
 
 > **2026-10-22 — Nastiti follow-up SENT 09:16 WIB** (orbit; PI "Kirim sekarang"): reply in the 2 Oct thread, text of
 > `docs/correspondence/FOLLOWUP_DRAFTS_20261023.md` §1 unchanged, the same village list re-attached (`papers/P23_sima_village_toponyms/data/daftar_desa_prasasti_abad8-10_v20261002.xlsx`).

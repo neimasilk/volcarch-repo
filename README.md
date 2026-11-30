@@ -66,7 +66,7 @@ The preprint at [10.5281/zenodo.19081502](https://doi.org/10.5281/zenodo.1908150
 
 ```
 lines/          entry layer: one folder per line of inquiry (contract + current state, pointers only)
-experiments/    228 numbered experiments (E001–E236), each with a README: hypothesis, method, data, result, status
+experiments/    230 numbered experiments (E001–E238), each with a README: hypothesis, method, data, result, status
 papers/         manuscripts and their revision records; parked papers keep a PARKED.md with unpark conditions
 data/           raw (never modified) and processed data; sources and licences in data/sources.md
 tools/          shared scripts (document-sync check, experiment index, text pipelines)
@@ -74,7 +74,7 @@ docs/           WORKSTATE.md (dashboard) · JOURNAL.md (append-only log) · CRIT
                 SUBMISSION_INTEGRITY_GATE.md · L1_CONSTITUTION.md · research_notes/ · archive/
 ```
 
-Failed and refuted experiments are kept and labelled, not deleted. Most of the 228 experiments date from the first
+Failed and refuted experiments are kept and labelled, not deleted. Most of the experiments date from the first
 ten weeks; a large share were later downgraded, and each README states its current status. Setup: [`SETUP.md`](SETUP.md).
 
 ## Use of AI

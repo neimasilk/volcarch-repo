@@ -1,7 +1,7 @@
 # Experiment Index
 
-**Generated:** 2026-11-30 11:30
-**Total:** 228 experiments
+**Generated:** 2026-11-30 12:26
+**Total:** 230 experiments
 **Regenerate:** `python tools/scan_experiments.py`
 
 ## Status Summary
@@ -14,6 +14,7 @@
 - **IN PROGRESS:** 4
 - **FAILED:** 4
 - **PARTIAL:** 4
+- **PRE-REGISTERED (DESI:** 3
 - **SUPERSEDED:** 2
 - **QUEUED:** 1
 - **BLOCKED (needs E001 :** 1
@@ -25,7 +26,6 @@
 - **SCOPING — Phase 0 (p:** 1
 - **Phase 0 — corpus sec:** 1
 - **PRE-REGISTERED (deci:** 1
-- **PRE-REGISTERED (DESI:** 1
 
 ## By Line of Inquiry
 
@@ -47,11 +47,11 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 
 ### `04_language_text` — Language & text
 
-**69** experiments (68 primary): E022 · E023 · E025 · E026 · E027 · E028 · E029 · E030 · E032 · E033 · E034 · E035 · E036 · E037 · E038 · E039 · E040 · E041 · E042 · E043 · E044 · E049 · E050 · E051 · E054 · E056 · E057 · E058 · E061 · E063 · E067 · E074 · E082 · E085 · E087 · E088 · E089 · E090 · E094 · E095 · E096 · E102 · E105 · E107 · E111 · E112 · E113 · E114 · E130 · E131 · E134 · E146 · E147 · E150 · E160 · E165 · E169 · E181 · E186 · E198 · E205 · E208 · E227 · E228 · E229 · E230 · E231 · E232 · E233
+**70** experiments (68 primary): E022 · E023 · E025 · E026 · E027 · E028 · E029 · E030 · E032 · E033 · E034 · E035 · E036 · E037 · E038 · E039 · E040 · E041 · E042 · E043 · E044 · E049 · E050 · E051 · E054 · E056 · E057 · E058 · E061 · E063 · E067 · E074 · E082 · E085 · E087 · E088 · E089 · E090 · E094 · E095 · E096 · E102 · E105 · E107 · E111 · E112 · E113 · E114 · E130 · E131 · E134 · E146 · E147 · E150 · E160 · E165 · E169 · E181 · E186 · E198 · E205 · E208 · E227 · E228 · E229 · E230 · E231 · E232 · E233 · E238
 
 ### `05_archival_nlp` — Colonial archives & NLP
 
-**17** experiments (15 primary): E070 · E091 · E093 · E098 · E125 · E128 · E141 · E142 · E143 · E197 · E200 · E206 · E207 · E211 · E225 · E226 · E233
+**19** experiments (17 primary): E070 · E091 · E093 · E098 · E125 · E128 · E141 · E142 · E143 · E197 · E200 · E206 · E207 · E211 · E225 · E226 · E233 · E237 · E238
 
 ### `06_thesis` — Original question / synthesis
 
@@ -293,6 +293,8 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 | E234 | E216's assumptions checked against published value | SUCCESS | 03_paleoenv |  |  |  |
 | E235 | Elevation or volcanic setting? A band-by-band cont | INCONCLUSIVE | 01_spatial |  | P2 |  |
 | E236 | P2's real-data results on a cleaned presence set ( | SUCCESS | 01_spatial |  | P2 |  |
+| E237 | Register pertanggalan radiometrik dari lima jurnal | PRE-REGISTERED (DESI | 05_archival_nlp |  |  |  |
+| E238 | Mencocokkan nama desa prasasti dengan nama desa se | PRE-REGISTERED (DESI | 05_archival_nlp,04_language_text |  | P23 |  |
 
 ## Revisit Candidates
 

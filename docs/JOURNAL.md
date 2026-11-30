@@ -12386,3 +12386,30 @@ tidak ada dari Go Frendi.
   2 Okt). Catatan untuk sesi berikut: jelaskan ulang P23 dan venuenya sebelum meminta prosanya.
 - **Commit dan push** atas kata PI. README publik dan blok amandemen L1 ikut ter-push tanpa dibaca PI lebih dulu;
   keduanya tetap ada di WORKSTATE §1 sebagai bacaan yang ditunggu.
+
+## 2026-11-30 (Senin, akhir hari) — DHQ ditunda; E237 dan E238 dipra-registrasi; handoff  [line 05]
+
+- **PI tentang surel DHQ:** "oh, ga dulu kalau gitu.. penelitiannya saja diperdalam" → surel pra-submisi dan prosa P23
+  ditunda; P23 tanpa venue untuk sementara. Kerangka surel disimpan dengan tanda ON HOLD.
+- **PI bertanya penelitian apa berikutnya.** Rekomendasi: (1) fase 2 E225, yaitu register pertanggalan radiometrik dari
+  seluruh lima jurnal arkeologi BRIN; (2) memperdalam P23 dengan menyerang leher botolnya, pencocokan nama desa
+  prasasti dengan desa sekarang memakai uji pembanding. **PI:** "ok, lakukan rekomendasi 1 dan 2, buat pre riset dulu,
+  kemudian push dan catat, nanti kita lanjutkan sampai beberapa sesi … bikin handoff".
+- **E237** `experiments/E237_register_dated_contexts/` (DESIGN + README; PRE-REGISTERED, belum dijalankan): kerangka OAI
+  E225 yang dibekukan (1.676 artikel), skema diperbaiki (era Saka/Hijriah, ujung muda rentang, satuan ka, negara,
+  diukur-sendiri vs dikutip), penjaga kutipan, de-duplikasi kode lab, cek tangan 100 % untuk catatan pra-400 M, sampel
+  presisi 100 dan recall 60 (seed 20261130), kontrol positif Gunung Sewu untuk hasil "pedalaman Jawa", aturan keputusan
+  atas recall (≥ 0,80 SUCCESS; 0,50–0,79 PARTIAL; < 0,50 FAILED). Langkah 0: bekukan kompilasi pembanding, daftar
+  kabupaten tak berpantai, cek OCR (Tesseract tidak terpasang).
+- **E238** `experiments/E238_toponym_matching_null/` (DESIGN + README; PRE-REGISTERED, belum dijalankan): 170 nama
+  "primary" kerangka E226; wilayah sendiri 2.276 desa; dua wilayah pembanding sama besar (Jawa Timur barat; pantai utara
+  Jawa Tengah) dari berkas Kepmendagri yang sama; umpan suku-kata-diacak; aturan ejaan/bunyi deterministik tiga tingkat;
+  uji tanda eksak; SUCCESS bila lebih sering cocok di wilayah sendiri terhadap kedua pembanding (p ≤ 0,01) dan ≥ 30
+  calon yang bisa dipertahankan → membuka E226. Perancang sudah melihat 11 identifikasi terbit; dinyatakan di desain.
+  **Bendera ranah:** aturan bunyi Jawa Kuno → Jawa Baru di §3 disusun dari padanan umum, tanpa ahli linguistik
+  historis; hasil negatif berkata tentang aturan itu saja.
+- **Hitungan:** 230 folder eksperimen (E001–E238); berikutnya bebas E239; kanari hijau 230; indeks diregenerasi
+  (line 05: 19; line 04: 70).
+- **Handoff:** `docs/HANDOFF_20261201.md` (berbahasa Indonesia, dengan kamus singkat kode, karena PI hari ini bertanya
+  "apa ini?" dan "apa itu DHQ?"); handoff 30 Nov diarsipkan.
+- **Commit dan push** atas kata PI; pra-registrasi E237 dan E238 beku sejak push itu.

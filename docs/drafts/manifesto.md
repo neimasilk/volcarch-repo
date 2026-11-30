@@ -115,7 +115,7 @@ mereka.
 
 # §3 — State Saat Ini (*Current State*) — bertanggal; bagian ini sengaja kedaluwarsa
 
-**Per 2026-11-30 · 228 eksperimen lokal (E001–E236) · 0 accepted (1 bersyarat: P8, R1 di putaran kedua sejak 15 Okt) · 7 rejected · 1 di ronde 2 (P2: berkas pengganti diunggah 30 Nov) · 1 ditarik (P17).** Angka di kotak ini
+**Per 2026-11-30 · 230 eksperimen lokal (E001–E238) · 0 accepted (1 bersyarat: P8, R1 di putaran kedua sejak 15 Okt) · 7 rejected · 1 di ronde 2 (P2: berkas pengganti diunggah 30 Nov) · 1 ditarik (P17).** Angka di kotak ini
 adalah cuplikan; sumber otoritatif ada di `docs/WORKSTATE.md`, `docs/EXPERIMENT_INDEX.md` dan `lines/*/STATE.md`.
 
 - **Bertahan (per audit 1 Okt 2026; rincian di `docs/research_notes/OBJECTIVE_ANSWER_20261001.md` §2):** batas

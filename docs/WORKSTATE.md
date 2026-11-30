@@ -24,14 +24,14 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 | # | Action | Owner | State |
 |---|---|---|---|
-| 1 | **P23: pre-submission inquiry to DHQ** (*Digital Humanities Quarterly*; open since the validation passed, 19 Oct). Frame ready: `docs/correspondence/EMAIL_DHQ_P23_INQUIRY_DRAFT_20261130.md` | **PI writes the 120–150-word paragraph on the article** (DHQ: content must be the author's), then sends | waiting on the PI |
+| 1 | ~~P23: pre-submission inquiry to DHQ~~ — **on hold (PI, 30 Nov: "ga dulu … penelitiannya saja diperdalam")**. P23 has no venue for now and no prose is asked of the PI; the frame of the inquiry is kept in `docs/correspondence/EMAIL_DHQ_P23_INQUIRY_DRAFT_20261130.md` | — | parked |
 | 2 | Read the **L1 amendment block** and the rewritten public `README.md` (both pushed 30 Nov on the PI's word; wording by Claude) | PI | 10 minutes; say what to change |
 
 🅿 Parked by the PI (unchanged): PhD correspondence (Verberne, Lamqaddam, Cohen, Vossen) · P7 preprint notice.
 
-**Scorecard: 0 final acceptances · 1 conditional (P8) · 1 in round 2 (P2) · 7 rejections · 1 withdrawn (P17) · 228 experiments**
-(E001–E236; next free **E237**). Data DOIs: D1 `10.5281/zenodo.21882007`, D2 `10.5281/zenodo.21882247`, P8 release
-`10.5281/zenodo.23202245`. The experiment count is a cost figure, not an achievement: 201 of the 228 date from Feb–Apr.
+**Scorecard: 0 final acceptances · 1 conditional (P8) · 1 in round 2 (P2) · 7 rejections · 1 withdrawn (P17) · 230 experiments**
+(E001–E238; next free **E239**). Data DOIs: D1 `10.5281/zenodo.21882007`, D2 `10.5281/zenodo.21882247`, P8 release
+`10.5281/zenodo.23202245`. The experiment count is a cost figure, not an achievement: 201 of them date from Feb–Apr.
 
 ## 2. Clock
 
@@ -50,14 +50,15 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 | 02 | [taphonomy](../lines/02_taphonomy/STATE.md) | 🅿 H1b parked | C024 audit of the burial-rate anchors is owed before any P1 submission; P1 stays held | Claude, when warm |
 | 03 | [paleoenv](../lines/03_paleoenv/STATE.md) | 🅿 E216 parked | E234 (30 Nov) withdrew E216's headline: the "0.000" came from an uncited 1/100 factor; only two of seven cores have an established 0–500 CE section, and every terrestrial record that covers the window is in West Java (`experiments/E234_e216_source_route/results/headline_status.md`). E216 parked by the PI. Owed: re-read E214's Dieng leg (C106) | Claude, when warm |
 | 04 | [language_text](../lines/04_language_text/STATE.md) | 🟢 waiting | P8 R1 in second review. E232 designed, runs only after round 2 and the PI's read of the design | journal |
-| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | 📝 P23 | Claude: dataset follow-ups + DHQ inquiry draft. PI: prose (G16), ≤ 8 sittings. Then **E225 phase 2** pre-registration (unblocked by K6) | PI + Claude |
+| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237** (register of radiometric dates from five Indonesian archaeology journals; phase 2 of E225) and **E238** (matching charter village names to modern villages, against control regions) — both pre-registered and pushed 30 Nov, **not run**; next = step 0 of each · P23: venue and prose on hold (PI, 30 Nov) | Claude |
 | 06 | [thesis](../lines/06_thesis/STATE.md) | 🛑 fallow | Manifesto §1–§2 in the PI's words, whenever he has time. Nothing else | PI |
 | 07 | [career](../lines/07_career/STATE.md) | ✅ clear | Waiting on journals. After P23: **Naskah B** (Indonesian synthesis, national zero-APC journal) | — |
 
 ## 4. Decisions waiting on the PI (at most three per sitting)
 
-1. Ledger items 1 and 2 above (a paragraph and a reading).
-2. **P23 venue** once the DHQ answer is in; if negative or silent for 14 days, Naskah B moves ahead (ME#20 S4).
+1. Ledger item 2 above (a reading).
+2. Nothing blocks the next research: the PI approved both designs' being written and pushed (30 Nov). He may still
+   change either design before its step 0 runs; after that, deviations are logged, not edited in.
 
 Carried over, not urgent: DJKI HKI filing (4 documents in `docs/HKI/`) · ratify SIG G1-bis · dashboard model on the
 30-volcano inventory · courtesy closing notes to Verberne and Lamqaddam (PI's call).
@@ -93,7 +94,7 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
 - **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C107**). No new letter families for codes (C012).
 - **Mata Elang:** only on a journal decision, a new submission, or 14 days. Records in `docs/research_notes/`.
 - **Stop list (K9, as amended 30 Nov):** no new computational experiment for the burial thesis without partner data ·
-  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E234, then E225 phase 2**; E232
+  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237, then E238** (E234 done); E232
   waits for P8's second round · no date is promised to anyone outside that needs more than the measured writing rate
   (November: eight sittings in four weeks).
 - **Ideas are kept, not chased:** `docs/IDEA_REGISTRY.md` · `docs/TRIGGER_MAP.md` · `papers/*/PARKED.md` · `docs/drafts/`.

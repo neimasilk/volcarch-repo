@@ -3281,5 +3281,29 @@
     "lines": [
       "01_spatial"
     ]
+  },
+  {
+    "id": "E237",
+    "dir": "E237_register_dated_contexts",
+    "has_readme": true,
+    "title": "Register pertanggalan radiometrik dari lima jurnal arkeologi Indonesia (fase 2 d",
+    "status": "PRE-REGISTERED (DESI",
+    "lines": [
+      "05_archival_nlp"
+    ]
+  },
+  {
+    "id": "E238",
+    "dir": "E238_toponym_matching_null",
+    "has_readme": true,
+    "title": "Mencocokkan nama desa prasasti dengan nama desa sekarang, dengan uji pembanding",
+    "status": "PRE-REGISTERED (DESI",
+    "papers": [
+      "P23"
+    ],
+    "lines": [
+      "05_archival_nlp",
+      "04_language_text"
+    ]
   }
 ]

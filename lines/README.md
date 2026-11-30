@@ -31,8 +31,8 @@ costs two files, not a migration.
 | **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 80 | 🟢 P2 with JCAA (round 2; replacement uploaded 2026-11-30) |
 | **02** | [`02_taphonomy`](02_taphonomy/) | Does volcanism actually destroy or hide the record? | P1, D2, ~~P7~~, ~~P3~~ | 47 | 🅿 H1b parked (K6); C024 audit owed before P1 |
 | **03** | [`03_paleoenv`](03_paleoenv/) | Can a paleo-environmental measurement *falsify* the thesis? | ~~(E216 → VHA)~~ | 4 | 🅿 E216 parked 2026-11-30 after E234 withdrew its headline; E214 re-read owed |
-| **04** | [`04_language_text`](04_language_text/) | What do language and texts preserve of the substrate? | P8, P9, ~~P5~~, P19, ~~P16~~ | 69 | 🟢 P8 R1 in second review; E232 designed |
-| **05** | [`05_archival_nlp`](05_archival_nlp/) | What do archives and inscriptions record, and can NLP extract it? | **P23**, D1, **D4 NusaTemu**, P21 (+ HKI product) | 17 | 📝 P23 drafting; E225 phase 2 next |
+| **04** | [`04_language_text`](04_language_text/) | What do language and texts preserve of the substrate? | P8, P9, ~~P5~~, P19, ~~P16~~ | 70 | 🟢 P8 R1 in second review; E232 designed |
+| **05** | [`05_archival_nlp`](05_archival_nlp/) | What do archives and inscriptions record, and can NLP extract it? | **P23**, D1, **D4 NusaTemu**, P21 (+ HKI product) | 19 | ▶ E237 (register of dates) and E238 (village-name matching) pre-registered 2026-11-30, not run; P23 venue and prose on hold |
 | **06** | [`06_thesis`](06_thesis/) | The original question. Synthesis. | P0/MASTERPIECE, P18, Naskah B | 30 | 🛑 **fallow — subtract-only**; L1 amended, manifesto v5.1 |
 | **07** | [`07_career`](07_career/) | PhD, funding, exposure, HKI. *Not a research line.* | — | 0 | ✅ nothing unsent; waiting on journals |
 
@@ -40,8 +40,8 @@ costs two files, not a migration.
 (H1b) is parked with unpark triggers in `docs/TRIGGER_MAP.md`. Live status of each line: its `STATE.md`.
 
 Strikethrough = discontinued or parked; the folder and its record stay.
-**All 228 local experiments are mapped** (E001–E236; 8 numbers never created: E021, E045–E047,
-E072, E077, E180, E212). Counts sum above 228 because 19 experiments serve two lines.
+**All 230 local experiments are mapped** (E001–E238; 8 numbers never created: E021, E045–E047,
+E072, E077, E180, E212). Counts sum above 230 because 20 experiments serve two lines.
 The population-evidence channel (E053 → 02+06, E203 → 06) was a separate repo 2026-06-10 → 2026-09
 and was **re-merged 2026-10-01**; see `docs/COMPANION_REPOS.md`.
 Authoritative per-line lists: `docs/EXPERIMENT_INDEX.md` §"By Line of Inquiry".
