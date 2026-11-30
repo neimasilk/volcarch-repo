@@ -147,7 +147,9 @@ intro_new = "\n".join([
     "\\subsection{Contribution and relation to prior work}",
     "",
     "% PI prose 2026-10-22 (passage 8A, sentences 1, 2 and 4; passage 6) and 2026-11-03/19 (sentences from 3.2 and 4.1).",
-    A8_1, A8_2, R32_a, D41_4, D41_5, D41_6, A8_4, P6,
+    # R33_a and R33_d_trim (the PI's two sentences on the records, as in the abstract) were added on 30 Nov after the
+    # PI's reading, so that "compiled records" and "cleaned sites" are introduced before they are used. Told to the PI.
+    A8_1, A8_2, R32_a, R33_a, R33_d_trim, D41_4, D41_5, D41_6, A8_4, P6,
     "",
     "% PI prose 2026-11-30 (session 9, A3 and A4; PI's statement \"iya saya ketik sendiri\"; translated by Claude). Round 1, R1-A.",
     a34_block.strip("\n"),

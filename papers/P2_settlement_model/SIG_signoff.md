@@ -148,3 +148,33 @@ Table S1 (`supplement/e013_seed_stability.csv`), which the manuscript cites.
 
 *Replaces the 3 Aug sign-off. Re-run G1 and this sign-off once more immediately before upload, and
 again if the manuscript changes in response to G9.*
+
+---
+
+## 2026-11-30 — replacement files for round 2 (author rewrite): gate readout before the upload
+
+**Files:** `upload_r3_20261130/` — `P2_revised_manuscript.pdf` (= `submission_jcaa_v0.5`, 33 pp.),
+`P2_supplementary_tables.pdf` (= v0.4, 8 pp.), `P2_response_to_reviewers.pdf` (= r3, 3 pp.), `abstract_plain.txt`
+(299 words); checksums in `MANIFEST.txt`.
+
+| Gate | Status | Evidence / note |
+|---|---|---|
+| G1 re-derivation | 🟢 | `verify_headline_numbers.py`: 4 known (withdrawn claims); `verify_k1_numbers.py` 39/39 on v0.5; `verify_front_matter_numbers.py` 16/16 (abstract, Introduction, Conclusions); 150 m lattice values re-read from the CSV. Not re-derived today: record counts (12 Nov), Table 1 parameters (22 Oct), the two applied studies' AUCs (20 Oct) |
+| G1-bis data/unit/direction, uploaded file | 🟡 | C099 fixed (turnover = share of one top decile replaced); Table S6 rebuilt from CSVs (C096); the public repository does **not** yet hold today's scripts — push before or right after the upload |
+| G2 domain | 🟡 | unchanged since round 2; the regional paragraph of the old §1.4 is gone (C101) |
+| G3 canonical data | 🟢 | 30-centre inventory; 378 / 161 presence sets as in round 2 |
+| G6 counter-evidence | 🟢 | the cleaned-set result (+0.051) and the corrections found while rewriting are stated in the paper and the letter |
+| G8 overstatement | 🟢 | scan: no absolute quantifier without its fraction except "always lies at the end of the range tested" (K6 wording) |
+| G9 independent critical read | 🔴 not done | only Claude's own full read of 30 Nov (no numeric or cross-reference error found). **PI decision 30 Nov: upload today** |
+| G10 domain reader | 🟡 | route S as in round 2; nothing new |
+| G11 non-numeric claims | 🟢 | every statement of the response letter checked on the compiled files; Figures 1–6 viewed |
+| G12 re-download | ⏳ | after the upload |
+| G13 WIP | 🟢 | P2 and P8 only |
+| G14 rest ≥ 14 days | 🔴 not met | text completed 30 Nov. **PI decision 30 Nov: "tetap unggah hari ini"** |
+| G15 venue / cost | 🟡 | journal pages re-read 30 Nov: 11,500 words incl. references (ours 10,267), abstract ≤ 300 (299), ≤ 6 keywords (6), alt text ≤ 10 words (7 of 7), Harvard list with DOIs; APC £651, waiver on acceptance (PI decision 21 Oct) |
+| G16 authorial voice | 🟡 PI's statement | Methods, Results, Discussion: sessions 1–8. Introduction pieces A2–A4 received 30 Nov as a pasted block; provenance asked; PI: "iya saya ketik sendiri" (traces on record in `PI_PROSE_LOG_R3.md`). Abstract, Conclusions and one Introduction paragraph are assembled from the PI's sentences (declared). PI read and approved abstract, Introduction, Conclusions (30 Nov). **The PI signs this line himself.** |
+| AI declaration | 🟢 | rebuilt from the PI's answers of 30 Nov; lists Claude and ChatGPT uses, the translation, the assembling, captions, tables, back matter |
+
+**Open before the upload:** (1) the co-author — the manuscript says both authors read and approved the final text;
+G.F.G. has not seen this version; (2) push (Data Availability names the repository); (3) the PI's login.
+**Verdict:** CONDITIONAL GO on the PI's decisions for G9 and G14, once (1) is true.

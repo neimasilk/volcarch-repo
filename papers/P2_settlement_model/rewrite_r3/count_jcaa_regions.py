@@ -22,8 +22,13 @@ from pathlib import Path
 P2 = Path(__file__).resolve().parent.parent
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(tempfile.gettempdir()) / "p2_wc_build"
 OUT.mkdir(exist_ok=True)
-src = (P2 / "submission_jcaa_v0.4.tex").read_text(encoding="utf-8")
-(OUT / "references_jcaa.tex").write_text((P2 / "references_jcaa.tex").read_text(encoding="utf-8"), encoding="utf-8")
+# 2026-11-30: the manuscript and its reference list can be named (argv[2], argv[3]); default is still v0.4.
+#   python count_jcaa_regions.py OUTDIR submission_jcaa_v0.5.tex references_jcaa_v05.tex
+TEX_NAME = sys.argv[2] if len(sys.argv) > 2 else "submission_jcaa_v0.4.tex"
+REF_NAME = sys.argv[3] if len(sys.argv) > 3 else "references_jcaa.tex"
+print("counting", TEX_NAME, "with", REF_NAME)
+src = (P2 / TEX_NAME).read_text(encoding="utf-8")
+(OUT / REF_NAME).write_text((P2 / REF_NAME).read_text(encoding="utf-8"), encoding="utf-8")
 
 MARKS = [
     (r"\section{Introduction}", "QQINTRO"),
@@ -33,7 +38,7 @@ MARKS = [
     (r"\section{Conclusions}", "QQCONCLUSIONS"),
     (r"\section*{Supplementary Materials}", "QQSUPPL"),
     (r"\section*{Acknowledgements}", "QQENDMATTER"),
-    (r"\input{references_jcaa.tex}", "QQREFERENCES"),
+    ("\\input{" + REF_NAME + "}", "QQREFERENCES"),
     (r"\section*{Figure Alt Text}", "QQALTTEXT"),
 ]
 ORDER = ["QQFRONT"] + [m for _, m in MARKS]

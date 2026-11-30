@@ -143,8 +143,8 @@ A("")
 A("Replaces the response uploaded on 2 November 2026. Section, figure and table numbers are those of the "
   "replacement manuscript.")
 A("")
-A("% PI: one or two sentences to the editor on the rewriting of the text go here (the PI's own words).")
-A("% TODO-PI-EDITOR-NOTE")
+A("% PI, 30 Nov 2026: no separate note to the editor in this letter (\"tidak ada\"); the 17 statements of what was")
+A("% done were read and approved by the PI (\"iya dan ok\").")
 A("")
 A("Each point is given in paraphrase, followed by the place where it is answered and by the text that now stands "
   "there, quoted from the manuscript.")

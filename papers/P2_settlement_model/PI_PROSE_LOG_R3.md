@@ -2196,3 +2196,30 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
   counts 378 / 335 / 85 / 124 / 8 / 161 (reproduced end to end on 12 Nov; today only "Presences: 161" in the E236 run
   log was looked at); the Table 1 parameters 12 km, 30 %, z 2–5, 0.45°, five folds, 200 m (checked against the code on
   22 Oct); Castiello & Tonini 0.71–0.72 and Wang, Shi & Oguchi 0.82–0.90 (read in the full texts on 20 Oct).
+
+### Session 9 — the PI's answers for the declaration and the letter; freeze (2026-11-30)
+
+- **PI, typed in chat (answers to nine numbered questions):** "1. saya tulis dalam bahasa indonesia, kamu yg
+  nerjemahkan, 2. iya, sesuai dengan catatan kamu, 3. hanya itu, dan diskusi, tanya jawab. 5. iya. 5. tidak ada.
+  6. iya dan ok, 7. ok, 8. iya. 9. tetap unggah hari ini, tapi sebelumnya, cek adakah kesalahan fatal, ketidak
+  sesuaian fakta dll.. kalau semua sudah sesuai, maka akan saya unggah hari ini, silahkan di unggah pakai playwright".
+  Read as: (1) text written in Indonesian, translated by Claude; (2) Claude's other uses as listed (code, figures,
+  number and reference checks, drafts of the experiment designs); (3) ChatGPT: checking the wording, discussion,
+  questions and answers; (4, typed "5") the assembling of abstract and conclusions may be stated; (5) no note to the
+  editor in the letter; (6) letter read, the 17 statements approved; (7) F84–F87 at default; (8) section headings
+  accepted as they stand; (9) upload today after a check for fatal errors.
+- **AI declaration rebuilt** from these answers (tex comment lists them). Added by Claude for completeness, told to the
+  PI: "part of the Introduction" among the assembled text; captions; Tables 2–5; back-matter statements; alt text.
+- **Applied:** F84 ("…target-group background (TGB), a correction that is now established"), F85 ("the Canton of
+  Zurich"); Table 1 "TGB (target-group background)" so the abbreviation is defined at first use; the PI's two
+  sentences on the records (378 → 161) added to the Introduction paragraph of v0.5 so that "compiled records" and
+  "cleaned sites" are introduced before use (told to the PI).
+- **Claude's full read of v0.5 (30 Nov):** no numeric error and no broken cross-reference found. §2.6's 150 m lattice
+  values re-read from the CSV (0.711 → 0.757 own; 0.705 → 0.704 common). Weak points, not errors: the Introduction no
+  longer has the primer on presence–background models or the study-area paragraph; abstract and conclusions repeat body
+  sentences; in §2.6 "The random, TGB and hybrid designs are tested at hard_frac 0.0, 0.3, 0.7 and 1.0" is loose (only
+  the hybrid has a share).
+- **Length:** v0.5 **10,267** words by the journal-style count (strictest 10,433; limit 11,500).
+- **Journal pages re-read 30 Nov** (submissions, editorial policies, waiver): rules unchanged since 2–3 Nov.
+- **Frozen:** `upload_r3_20261130/` (three PDFs, `abstract_plain.txt`, `MANIFEST.txt` with SHA-1). SIG readout appended
+  to `SIG_signoff.md`: CONDITIONAL GO on the PI's decisions for G9 and G14; open: co-author's approval, push, login.

@@ -1,0 +1,4 @@
+P2_revised_manuscript.pdf  <-  submission_jcaa_v0.5_build.pdf  3866142 bytes  sha1 3717ed1fbefcff078893329db3fc62db05aa77d4
+P2_supplementary_tables.pdf  <-  supplementary_tables_v0.4.pdf  217051 bytes  sha1 8b5cd71f748805b28a664695357ba8657694b755
+P2_response_to_reviewers.pdf  <-  response_to_reviewers_r3.pdf  108363 bytes  sha1 bd0da2e67319534025f03b3c6ac6a00881e8b62b
+abstract_plain.txt  299 words

@@ -93,7 +93,7 @@ Table~\ref{tab:keyterms} defines the key terms used throughout the paper.
 Term & Definition \\
 \midrule
 Presence--background model & A model trained on sites whose presence is known (presences) and on background points whose presence status is unknown, so that it produces a relative suitability score, not a probability that a site is present. \\
-Background design & The rule for selecting background points: \emph{random} samples uniformly across the whole study area; \emph{TGB} weights the selection by distance to roads, with an exponential decay scale of 12~km; \emph{hybrid} combines the TGB pool, a quota per region and hard negatives, with a target share of 30\%. \\
+Background design & The rule for selecting background points: \emph{random} samples uniformly across the whole study area; \emph{TGB} (target-group background) weights the selection by distance to roads, with an exponential decay scale of 12~km; \emph{hybrid} combines the TGB pool, a quota per region and hard negatives, with a target share of 30\%. \\
 Hard negatives & Background points whose environment lies at a standardised distance of 2--5 from the mean site environment ($z$, in standard-deviation units across the model's features; Section~\ref{sec:progression}). In this paper the term denotes points selected by their distance from the typical site environment, not, as usually in machine learning, points that resemble the sites. \\
 Evaluation background & The background points used to assess model performance on test data: an \emph{own} background uses the same design as the one the model was trained with, whereas a \emph{common} background uses one fixed set of points for all designs, in this study mainly a uniform sample. \\
 Availability domain & The geographical area from which background or evaluation points are drawn; it sets the context of the comparison, so the value of an evaluation metric must be interpreted relative to that area \citep{barve2011}. \\
@@ -125,6 +125,8 @@ Conversely, a high score indicates greater environmental suitability, but it is 
 Every background design is benchmarked against Maximum Entropy (MaxEnt), a widely used presence--background modelling method \citep{elith2006}, on the same cross-validation folds; this comparison is the decisive analysis of the study.
 An initial analysis showed a `ladder': a sequence of seven experiments (E007--E013) whose reported AUC rose from 0.659 (E007) to 0.751 (E013, mean over seeds), with a single dip at E009.
 To test whether the AUC rise in the preceding experiments reflects a real gain in model skill, every design was re-scored on the same evaluation background.
+The presence data consist of 378 records at 335 distinct coordinates, compiled from public sources rather than from a verified site catalogue.
+Every analysis was therefore repeated on a cleaned subset: the 85 records geocoded from a name in a Wikipedia list, the 124 modern monuments and the 8 other non-site records were removed, leaving 161 sites.
 On the compiled records the redesign gives $-0.0142$ on the common background, though $+0.0316$ on its own background.
 On the cleaned sites the gain on the common background is $+0.0510$ (interval [$+0.039$, $+0.063$], 29 of 30 cells positive; Section~\ref{sec:presence}).
 So the design gain depends on the presence data.
@@ -134,7 +136,9 @@ The selection criterion, AUC computed on a design's own background, does not pro
 % PI prose 2026-11-30 (session 9, A3 and A4; PI's statement "iya saya ketik sendiri"; translated by Claude). Round 1, R1-A.
 \citet{lobo2008} showed that AUC values cannot simply be compared when the evaluation backgrounds differ.
 \citet{barve2011} stressed the importance of the accessible area in modelling and evaluation, while \citet{hijmans2012} showed that the spatial arrangement of the background can inflate AUC.
-\citet{phillips2009} discussed target-group background as an established correction.
+% F84 (PI "ok", 30 Nov): "as an established correction" -> ", a correction that is now established" (it is our
+% description, not Phillips et al.'s); "(TGB)" added so that the abbreviation is defined in the Introduction.
+\citet{phillips2009} discussed target-group background (TGB), a correction that is now established.
 \citet{barbet2012} and \citet{senay2013} showed that the choice of pseudo-absences also affects reported performance.
 
 Modelling of this kind has already been used in archaeology, among others by \citet{banks2006}, \citet{verhagen2012}, \citet{howey2016}, \citet{noviello2018} and \citet{yaworsky2020}, with \citet{franklin2009} as a general reference.
@@ -143,7 +147,8 @@ Its contribution is to compare several background designs, to test their effect 
 The paper also distinguishes between scoring on each design's own background and scoring on a common evaluation background.
 
 % PI prose 2026-11-30 (session 9, A4; same block and statement). Replaces the sentence Claude drafted on 22 Oct (C076; deleted).
-\citet{castiello2021} used Random Forest for Roman settlements in Zurich, with an AUC of 0.71--0.72.
+% F85 (PI "ok", 30 Nov): "in Zurich" -> "in the Canton of Zurich" (the study area of that paper is the canton).
+\citet{castiello2021} used Random Forest for Roman settlements in the Canton of Zurich, with an AUC of 0.71--0.72.
 \citet{wang2023} reported AUCs of 0.82--0.90 in Japan and Shaanxi.
 \citet{comer2023} showed that the way training and test samples are selected changes the measured performance; that study is the closest to the argument of our paper.
 
@@ -819,11 +824,20 @@ Both authors read and approved the final manuscript.
 
 \subsection*{Declaration of AI Use}
 
-We used Claude (Anthropic) throughout this study.
-It wrote and debugged the analysis code, produced the figures, drafted the designs of the experiments described in Section~\ref{sec:refutation}, checked the references against Crossref and the cited papers, and re-derived every reported number from the raw result files.
-It also helped with the text.
-The earlier drafts of the Methods, Results and Discussion were generated with Claude from our analyses and notes, and were then revised by us.
-In this version, new passages were written by the first author in Indonesian and translated into English with Claude, and the restatements of the abstract, the conclusions and the affected parts of the Results and Discussion were drafted with Claude at the first author's request and then checked and approved by the author.
+% Declaration rebuilt 2026-11-30 from the PI's answers, typed in chat the same day (log PI_PROSE_LOG_R3.md, session 9):
+%  "saya pakai claude dan chatgpt untuk cek dan rechek kata2nya"; "saya tulis dalam bahasa indonesia, kamu yg
+%  nerjemahkan"; Claude's other uses "iya, sesuai dengan catatan kamu" (code, figures, number checks, reference checks,
+%  drafts of the experiment designs); ChatGPT "hanya itu, dan diskusi, tanya jawab"; abstract and conclusions assembled
+%  from his sentences, Claude selecting and ordering: "iya". Sentence 2 is the 2 Nov sentence, confirmed by the PI, with
+%  "and their captions" added. Added by Claude for completeness and told to the PI: the Introduction paragraph that
+%  repeats body sentences; the tables, back-matter statements and alt text. The two closing sentences are unchanged.
+We used Claude (Anthropic) and ChatGPT (OpenAI) in this study.
+Claude wrote and debugged the analysis code, produced the figures and their captions, drafted the designs of the experiments described in Section~\ref{sec:refutation}, checked the references against Crossref and the cited papers, and re-derived every reported number from the raw result files.
+The first author wrote the text of Sections 1 to 5 in Indonesian, and Claude translated it into English.
+Claude and ChatGPT were used to check and re-check the wording.
+The abstract, the conclusions and part of the Introduction repeat sentences from the body of the paper; Claude selected and ordered them.
+Claude also prepared Tables~\ref{tab:roles} to~\ref{tab:nullmodel}, the statements that follow the conclusions and the alt text of the figures.
+ChatGPT was otherwise used only for discussion and for questions and answers.
 The research questions, the decisions about what to test and what to claim, and the interpretation are ours.
 We checked every statement and number against the results and take full responsibility for the content.
 
