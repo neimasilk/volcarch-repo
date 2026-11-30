@@ -62,11 +62,31 @@ tidak dicatat sebagai tak terbaca.** Penjaga kutipan berjalan pada teks OCR; cek
 Perkiraan beban: bila 15 % dari 1.676 dokumen adalah pindaian (laju uji coba), ±250 dokumen, beberapa ribu halaman,
 beberapa jam CPU; dijalankan di latar belakang.
 
+## Pipeline (2026-11-30)
+
+Skrip `01_download.py` → `02_text_ocr.py` → `03_llm_extract.py` → `04_verify_classify.py` → `05_samples.py`. Uji asap
+pada 4 dokumen uji coba: 42 catatan, 0 gagal penjaga kutipan, model yang melayani `deepseek-flash`, USD 0,023.
+Prefilter dikalibrasi pada korpus uji coba: mengirim 37 % teks, kehilangan 3 dari 296 halaman tanggal radiometrik.
+
+## ⏸ Ekstraksi DITAHAN (PI, 2026-11-30)
+
+PI: "jangan jalankan deepseek sekarang, untuk pembacaan ntar kita pikirkan mana yg murah, pakai haiku atau pakai
+deepseek". Unduhan dan OCR (tanpa model bahasa) tetap jalan. `03_llm_extract.py` menolak berjalan tanpa `--go`.
+
+Bahan untuk keputusan (perkiraan dari korpus uji coba, belum dari korpus penuh): ±1.800 potongan teks, ±7–8 juta token
+masukan dan ±1–1,5 juta token keluaran. DeepSeek V4.1-Flash dengan tarif Oktober: ±USD 3–4; saldo 30 Nov USD 5,79.
+Tarif Haiku belum dicek; dicek dari dokumentasi resmi saat keputusan diambil, bukan dari ingatan.
+
+**Bila Haiku yang dipilih**, itu penyimpangan dari DESIGN §3 ("Model: DeepSeek seperti E225") dan dicatat di sini
+sebelum run. Akibat yang harus dinyatakan: (1) model pengekstraksi dan pemeriksa (Claude) berasal dari keluarga yang
+sama, jadi keterpisahan pemeriksaan melemah. Penjaga kutipan dan aturan klasifikasi di skrip tidak berubah. (2) Pembaca
+kedua untuk sampel recall juga harus berbeda dari pengekstraksi: bila ekstraksi oleh Haiku, pembaca recall bukan Haiku.
+
 ## Berikutnya
 
-1. Skrip ekstraksi E225 disesuaikan dengan skema DESIGN §3 (era, rentang, satuan ka/kya, negara, diukur sendiri vs
-   dikutip, log model yang melayani, batas keluaran lebih besar, potong per halaman).
-2. Unduh sisa PDF (1.445), teks + OCR, jalankan ekstraksi, lalu cek tangan.
+1. Unduhan dan OCR selesai → `02_text_ocr.py` tanpa `--shard` untuk `text_log.csv` penuh.
+2. Keputusan PI: DeepSeek atau Haiku → dicatat di atas → `03_llm_extract.py --go`.
+3. `04`, `05`, lalu cek tangan, sampel presisi, pembacaan recall, R2 dan R3.
 
 **Result:** — (belum dijalankan)
 

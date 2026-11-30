@@ -50,15 +50,16 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 | 02 | [taphonomy](../lines/02_taphonomy/STATE.md) | 🅿 H1b parked | C024 audit of the burial-rate anchors is owed before any P1 submission; P1 stays held | Claude, when warm |
 | 03 | [paleoenv](../lines/03_paleoenv/STATE.md) | 🅿 E216 parked | E234 (30 Nov) withdrew E216's headline: the "0.000" came from an uncited 1/100 factor; only two of seven cores have an established 0–500 CE section, and every terrestrial record that covers the window is in West Java (`experiments/E234_e216_source_route/results/headline_status.md`). E216 parked by the PI. Owed: re-read E214's Dieng leg (C106) | Claude, when warm |
 | 04 | [language_text](../lines/04_language_text/STATE.md) | 🟢 waiting | P8 R1 in second review. E232 designed, runs only after round 2 and the PI's read of the design | journal |
-| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E238 done 30 Nov: NEGATIVE** (charter names match modern desa in their own region no more often than in far controls, 4 % vs 7 %; E226 stays parked). **E237** step 0 done (XRONOS has no Indonesian date; 3 lab-coded comparators frozen); full run in progress, then the hand check and recall reading (next session) · P23 data v2 done; venue and prose on hold (PI, 30 Nov) | Claude |
+| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E238 done 30 Nov: NEGATIVE** (charter names match modern desa in their own region no more often than in far controls, 4 % vs 7 %; E226 stays parked). **E237** step 0 done (XRONOS has no Indonesian date; 3 lab-coded comparators frozen); download + OCR running; **extraction on hold** until the PI picks DeepSeek or Haiku (§4) · P23 data v2 done; venue and prose on hold (PI, 30 Nov) | Claude |
 | 06 | [thesis](../lines/06_thesis/STATE.md) | 🛑 fallow | Manifesto §1–§2 in the PI's words, whenever he has time. Nothing else | PI |
 | 07 | [career](../lines/07_career/STATE.md) | ✅ clear | Waiting on journals. After P23: **Naskah B** (Indonesian synthesis, national zero-APC journal) | — |
 
 ## 4. Decisions waiting on the PI (at most three per sitting)
 
 1. Ledger item 2 above (a reading).
-2. Nothing blocks the next research: the PI approved both designs' being written and pushed (30 Nov). He may still
-   change either design before its step 0 runs; after that, deviations are logged, not edited in.
+2. **E237 extraction model: DeepSeek (as pre-registered) or Haiku — the cheaper one** (PI 30 Nov: "jangan jalankan
+   deepseek sekarang … ntar kita pikirkan"). Extraction is on hold until then; download and OCR run. Cost figures for
+   the choice: E237 README §"Ekstraksi DITAHAN".
 
 Carried over, not urgent: DJKI HKI filing (4 documents in `docs/HKI/`) · ratify SIG G1-bis · dashboard model on the
 30-volcano inventory · courtesy closing notes to Verberne and Lamqaddam (PI's call).

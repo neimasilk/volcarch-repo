@@ -9,8 +9,10 @@
 > - **E237** `experiments/E237_register_dated_contexts/` — step 0 pushed `765d7df`: three lab-coded comparators frozen
 >   (Cochrane 2021 S1; Kaharudin et al. 2020 *JIPA*; Bronson & Glover 1984 *SPAFA Digest*) + D2; **XRONOS holds no
 >   Indonesian date**, p3k14c excludes SE Asia; 36 landlocked kabupaten; OCR = rapidocr (installed, free). Scripts
->   01–05 written and smoke-tested (4 docs, 42 records, 0 guard failures). **In progress:** download of all 1,676 PDFs,
->   OCR in 7 shards, then `03` (DeepSeek, 8 workers, stop at USD 5.00; balance 5.79 on 30 Nov), `04`, `05`.
+>   01–05 written and smoke-tested (4 docs, 42 records, 0 guard failures). **In progress:** download of all 1,676 PDFs
+>   and OCR in 7 shards (no language model). **⏸ Extraction ON HOLD (PI 30 Nov: "jangan jalankan deepseek sekarang …
+>   pakai haiku atau pakai deepseek"):** the model is chosen later on cost; `03` refuses to run without `--go`. Haiku
+>   would be a logged deviation from DESIGN §3 (see E237 README).
 >   **Then (next session):** 100 % hand check of `candidates_pre400.csv`; precision sample 100; recall reading of 60
 >   docs by a separate reader that never sees pipeline output; R2 matching against C1–C4; R3 with Gunung Sewu control.
 > - **P23 data** (no venue, no prose asked; PI 30 Nov): v2026-11-30 in `papers/P23_sima_village_toponyms/data/`

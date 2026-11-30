@@ -12450,3 +12450,9 @@ tidak ada dari Go Frendi.
   baris; sisanya kebiasaan penerjemah tertentu. Tabel lampiran `validation/APPENDIX_TABLE_E233.md`.
   **Bendera ranah:** penilaian formula Jawa Kuno di atas oleh Claude dari KWIC dan terjemahan DHARMA; tanpa epigraf.
 - **Belum:** C106 (baca ulang kaki Dieng E214, line 03) tidak disentuh sesi ini.
+- **Keputusan PI (sore, sesudah bertanya "deepseek untuk apa?"):** "jangan jalankan deepseek sekarang, untuk pembacaan
+  ntar kita pikirkan mana yg murah, pakai haiku atau pakai deepseek". → Ekstraksi E237 **ditahan**; `03_llm_extract.py`
+  kini menolak berjalan tanpa `--go`. Unduhan PDF dan OCR (tanpa model bahasa) tetap berjalan. Bahan keputusan di README
+  E237 (perkiraan token; tarif Haiku belum dicek, akan dicek dari dokumentasi resmi). Bila Haiku dipilih: penyimpangan
+  dari DESIGN §3, dan keterpisahan pengekstraksi–pemeriksa melemah (keduanya keluarga Claude); pembaca recall harus
+  berbeda dari pengekstraksi. Tercatat di WORKSTATE §4 butir 2 dan STATE line 05.

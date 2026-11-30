@@ -128,6 +128,11 @@ def split_half(ch):
 
 
 def main():
+    # PI, 2026-11-30: "jangan jalankan deepseek sekarang" — the extraction model (DeepSeek as pre-registered, or Haiku)
+    # is chosen later on cost. Until then this script refuses to call any model unless told to go.
+    if "--go" not in sys.argv:
+        sys.exit("E237 extraction is ON HOLD (PI 2026-11-30): model choice DeepSeek vs Haiku pending. Pass --go only "
+                 "after the PI's decision is recorded in the README.")
     limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
     only = set(sys.argv[sys.argv.index("--files") + 1].split(",")) if "--files" in sys.argv else None
     key = load_key()
