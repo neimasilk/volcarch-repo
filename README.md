@@ -1,167 +1,108 @@
 # VOLCARCH
 
-**Volcanic Taphonomic Bias in Indonesian Archaeological Records**
+**A computational research repository on Java's early record: what volcanoes bury, and what records leave out.**
+Original project title: *Volcanic Taphonomic Bias in Indonesian Archaeological Records*.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19081502.svg)](https://doi.org/10.5281/zenodo.19081502)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Experiments](https://img.shields.io/badge/Experiments-175-green.svg)](#key-results)
 
-> Java has 45 active volcanoes. Its early archaeological record is almost empty. This is not a coincidence.
+> **Read this first (rewritten 2026-11-30).** Earlier versions of this page presented results that the project has
+> since withdrawn after auditing its own work: the multi-factor "visibility cascade", a Java-wide burial rate of
+> 4.4 mm/yr, a temple–inscription spatial segregation, a "West Java control", and site-count and population estimates
+> built on them. None of these should be cited from this repository. What was withdrawn, and why, is listed in
+> [`docs/CRITIQUE_LEDGER.md`](docs/CRITIQUE_LEDGER.md) and summarised below.
 
 ---
 
-## The Problem
+## The question
 
-Indonesia's "oldest" kingdom (Kutai, ~400 CE) is on Kalimantan — a region with **zero active volcanoes**. Java, despite being one of the most densely populated islands in human history and sitting on one of the most active volcanic arcs in the world, has virtually no open-air archaeological sites before 400 CE. The dominant explanation has been cultural: "people simply didn't live there yet." We argue the explanation is geological.
+This repository began in February 2026 with one question: *was there a society in Java before about 400 CE, the date of
+the first inscriptions, and did volcanism erase its record?*
 
-Volcanic eruptions deposit centimeters of ash every few decades. Over centuries, this buries archaeological sites meters underground — far below the reach of standard surface survey methods. At 4.4 mm/yr average sedimentation rate, a pre-400 CE site would lie at **7+ meters depth**. Surface survey can only detect down to ~50 cm, making it blind to everything before approximately 1900 CE in volcanic interior Java.
+## Where the question stands
 
-## The Framework
+This is the project's own working assessment (a research note, not a peer-reviewed result):
+[`docs/research_notes/OBJECTIVE_ANSWER_20261001.md`](docs/research_notes/OBJECTIVE_ANSWER_20261001.md), in Indonesian.
 
-A 5-factor visibility cascade explains why ~99.94% of pre-Hindu sites are invisible to current methods:
+- **What begins around 400 CE is the habit of carving Sanskrit royal inscriptions in stone**, which arrived across
+  Southeast Asia in stages. It is not the beginning of society, and volcanism is not needed to explain it. Complex
+  societies before 400 CE are documented by archaeology on Java's and Bali's coasts and by foreign texts.
+- **Burial by volcanic deposits is real in specific zones.** In the lahar corridors of the Merapi ring plain, temple
+  floors of the 9th century now lie about 2–7 m below the surface, so earlier surfaces there are at least as deep.
+- **Whether those buried earlier surfaces were inhabited has not been tested**, and it cannot be settled from a desk.
+  It needs dated sections or excavation data. The project has parked this question until such data or a field partner
+  exists.
 
-| Factor | Survival | Mechanism |
-|--------|----------|-----------|
-| Volcanic burial | 0.58 | Tephra and lahar cover sites at depth |
-| Organic decay | 0.20 | Acidic andisol soils destroy non-stone materials |
-| Survey deficit | 0.025 | No systematic subsurface survey in volcanic Java |
-| Recognition failure | 0.40 | Pre-literate, organic-material sites lack diagnostic markers |
-| Publication bias | 0.50 | Unreported finds never enter the record |
+## What the project works on now
 
-**Combined visibility: 0.058%** — consistent with the 0.031% observed (3 ambiguous sites out of ~3,000 expected).
+Since November 2026 the programme is **records taphonomy**: measuring how the records themselves — inscriptions,
+excavation reports, databases, colonial archives, model evaluations — filter and distort what we think we know. The
+results that survived the project's audits are all of this kind:
 
-Monte Carlo analysis (100,000 runs) confirms the model is robust: 92% of runs fall within 10x of observed values, and the result is correlation-robust across parameter covariance structures.
+| Output | What it shows | Status |
+|---|---|---|
+| **P2** Settlement model (JCAA) | A reported gain in presence–background site modelling was largely an artefact of scoring each design on its own background; a corrected protocol | In review, round 2 |
+| **P8** Linguistic fossils (*Oceanic Linguistics*) | What "uncoded" forms in a cognate database do and do not tell about substrate vocabulary in Sulawesi languages | Accepted pending revisions (Oct 2026); revision in second review. Preprint arXiv:2604.00023 |
+| **P23** Village names in 8th–10th c. Old Javanese charters | Extracting the names is cheap and checkable; locating the villages is the bottleneck | In preparation |
+| **D1** Colonial archaeological register | 52 entries | Published: [10.5281/zenodo.21882007](https://doi.org/10.5281/zenodo.21882007) |
+| **D2** Mini-NusaRC radiocarbon table | 80 sites | Published: [10.5281/zenodo.21882247](https://doi.org/10.5281/zenodo.21882247) |
+| P8 data release | Word lists, labels, scripts | Published: [10.5281/zenodo.23202245](https://doi.org/10.5281/zenodo.23202245) |
 
-## Testable Predictions
+## Withdrawn or corrected by the project itself
 
-The framework is **falsifiable**. Pre-registered prediction:
+| Claim once made here | What the audit found |
+|---|---|
+| Temples and inscriptions occupy separate landscapes ("Two Javas") | A geocoding artefact: 175 inscriptions sat on 42 coordinates. Paper withdrawn from the journal, October 2026 |
+| A Java-wide burial rate of 4.4 mm/yr and a general "detection horizon" | Rates came from assumed monument ages and vary by about an order of magnitude; the horizon holds only in specific lahar corridors |
+| A site deficit near volcanoes that survives survey control | The coefficient had been read with the wrong sign |
+| A five-factor "visibility cascade" matching the observed record | Over-parameterised; most random parameter draws match equally well. Kept only as illustration |
+| A "West Java control" for volcanic burial | Three of its four arms were factually wrong, and coast versus interior confounds it |
+| Deep-time sites lie 90–170 km from volcanoes | An inventory with 7 of Java's 30 volcanoes; the real figure is 33–53 km. Rejected in peer review, June 2026 |
 
-- **20 GPR surveys** at our highest-ranked targets should find **0-6 archaeological anomalies** (95% CI)
-- **P(zero finds) = 7%** — even a null result is informative
-- **Cost of the decisive test:** $40,000-100,000
+The preprint at [10.5281/zenodo.19081502](https://doi.org/10.5281/zenodo.19081502) carries a correction notice
+(2 October 2026) for the passages affected.
 
-## Key Results
-
-175 tracked experiments (E001-E175) across six evidence layers:
-
-| Result | Value | Experiment |
-|--------|-------|------------|
-| Sedimentation rate | 4.4 ± 1.2 mm/yr (51 eruption-site pairs, r = 0.951) | E005 |
-| Demographic gap | 3,220x between expected and observed pre-400 CE sites | E108 |
-| Detection horizon | Surface survey ~1900 CE; GPR ~776 CE; deep coring ~474 BCE | E117 |
-| Search efficiency gain | 3.5x over random survey; 29% entropy reduction | E118 |
-| Anomaly detection | 195,382 site-like cells with >1m burial across E. Java | E097 |
-| West Java control | Non-volcanic coast has 3-4 pre-400 CE sites; volcanic interior has 0 | E110 |
-| Inscription spatial bias | Inscriptions average 9.2 km farther from volcanoes than temples (p = 5.2 × 10⁻⁸) | E084 |
-| Substrate signal | z = 11.05, genuine pre-Indic linguistic signal in court zone vocabulary | E085 |
-| Cascade robustness | 92% of 100K Monte Carlo runs within 10x of observed | E115 |
-| Falsifiability | GPR predictions registered: expect 2.5 finds in [0,6] 95% CI | E116 |
-| Cross-regional validation | Cascade predicts visibility rank across 5 regions (rho = 1.0, p = 0.017) | E155 |
-| Population estimate | Java at 400 CE: 3.3 million (50K Monte Carlo, 7/7 calibration points) | E172 |
-| Ghost vocabulary | 230 pre-Indic words lost from inscriptions after 929 CE, including "aku" (I/self) | E165 |
-| FDR re-audit | 65/83 statistical tests survive Benjamini-Hochberg (78.3%, up from 73.2%) | E154 |
-
-### Six Evidence Layers
-
-1. **L1 — Volcanic Burial:** Sedimentation model calibrated against multiple volcanic systems (Kelud, Merapi, Sundoro)
-2. **L2 — Coastal Submersion:** Quantified land loss since 1500 BP (area-based, not archaeological)
-3. **L3 — Historiographic Bias:** Colonial and nationalist framing distorted the archaeological record
-4. **L4 — Cosmological Overwrite:** Sanskrit terminology replaced indigenous vocabulary in administrative texts
-5. **L5 — Genre Taphonomy:** Different text genres preserve different cultural information (raw p < 10⁻⁶)
-6. **L6 — Historiographic Periodicity:** Publication patterns reflect political cycles, not archaeological reality
-
-## Papers
-
-| Paper | Title | Target Journal | Status |
-|-------|-------|---------------|--------|
-| P1 | Taphonomic framework + cascade model | EGQSJ (Copernicus, Diamond OA) | Submitted (egqsj-2026-3) |
-| P2 | GIS settlement model | JCAA (Diamond OA) | Under review |
-| P7 | Theory of Motivated cartography | Antiquity Project Gallery (Q1) | Under review |
-| P8 | Linguistic fossils in Old Javanese | Oceanic Linguistics (Q1) | Under review |
-| P11 | Temples Without Villages | Archipel (INALCO, Diamond OA) | Submitted 2026-04-08 (under review) |
-| P16 | Computational textual archaeology | DHQ (ADHO, Diamond OA) | Drafting |
-| P17 | Two Javas: sacred vs. administrative landscapes | Archeologia e Calcolatori (Diamond OA) | Submitted 2026-04-09 (MS#365, under review) |
-
-**Preprint:** [Zenodo DOI 10.5281/zenodo.19081502](https://doi.org/10.5281/zenodo.19081502) (CC BY 4.0)
-
-## Repository Structure
+## Repository layout
 
 ```
-volcarch/
-├── docs/                  Research documents (layered governance: L1-L3)
-│   ├── L1_CONSTITUTION.md     Core hypotheses & philosophy (stable)
-│   ├── L2_STRATEGY.md         Current phase & methodology (per-phase)
-│   ├── L3_EXECUTION.md        Active tasks & experiments (per-week)
-│   ├── EVAL.md                Evaluation criteria & validation protocol
-│   ├── JOURNAL.md             Research log (append-only)
-│   ├── EXPERIMENT_INDEX.md    Master index of all 175 experiments
-│   └── dissemination/         Outreach materials, slides, scripts
-├── data/
-│   ├── raw/                   Original datasets (never modified)
-│   ├── processed/             Cleaned/transformed data
-│   └── schema.md              Data format definitions
-├── experiments/               175 tracked, self-contained experiments
-│   ├── E001_site_density_vs_volcanic_proximity/
-│   ├── E005_sedimentation_rate_calibration/
-│   ├── ...
-│   └── E175_candi_spatial_statistics/
-├── papers/                    Paper drafts, submission files, revision support material
-├── models/                    Trained models & configurations
-├── maps/                      Generated probability maps & visualizations
-└── tools/                     Utility scripts (sync checker, scrapers)
+lines/          entry layer: one folder per line of inquiry (contract + current state, pointers only)
+experiments/    228 numbered experiments (E001–E236), each with a README: hypothesis, method, data, result, status
+papers/         manuscripts and their revision records; parked papers keep a PARKED.md with unpark conditions
+data/           raw (never modified) and processed data; sources and licences in data/sources.md
+tools/          shared scripts (document-sync check, experiment index, text pipelines)
+docs/           WORKSTATE.md (dashboard) · JOURNAL.md (append-only log) · CRITIQUE_LEDGER.md ·
+                SUBMISSION_INTEGRITY_GATE.md · L1_CONSTITUTION.md · research_notes/ · archive/
 ```
 
-Each experiment directory contains a `README.md` with hypothesis, method, data, result, conclusion, and status (SUCCESS / FAILED / INCONCLUSIVE / REVISIT). Failed experiments are documented, not deleted.
+Failed and refuted experiments are kept and labelled, not deleted. Most of the 228 experiments date from the first
+ten weeks; a large share were later downgraded, and each README states its current status. Setup: [`SETUP.md`](SETUP.md).
 
-## Priority Fieldwork Candidates
+## Use of AI
 
-20 GPS coordinates identified across two volcanic zones in East Java, scoring highest on a 5-component weighted model (volcanic proximity, temple clustering, survey gap, terrain suitability, predicted burial depth):
+This project is AI-assisted throughout: experiment code, analyses, audits and most internal documents were produced
+with large language models (mainly Claude) under the author's direction. Each manuscript carries its own statement of
+what AI did. Where a journal requires author-written text, the text is written by the author.
 
-- **Zone A — Kelud western flank:** 6 targets, 5-8 km from crater, 5-8 m predicted burial
-- **Zone B — Arjuno-Welirang eastern flank:** 4 targets, 5-8 km from crater, 5-9 m predicted burial
+## Contact and collaboration
 
-All targets are near known candi (Penataran, Gambar Wetan, Sumberawan, Jawi), confirming historical occupation in zones where burial is deepest.
+Mukhlis Amien, Universitas Bhinneka Nusantara, Malang, Indonesia — **amien@ubhinus.ac.id**.
+Archaeologists, palynologists and geoarchaeologists working on Java are especially welcome: the open question above
+can only be settled with field data.
 
-## Technical Stack
+## How to cite
 
-- **Languages:** Python 3.10+
-- **Core libraries:** geopandas, rasterio, scikit-learn, xgboost, folium, matplotlib, scipy
-- **Data formats:** CSV, GeoJSON, shapefiles
-- **LaTeX:** Papers compiled with pdflatex + bibtex/biblatex
-
-## Collaboration
-
-This is an academic research project based at Universitas Bhinneka Nusantara, Malang, Indonesia. We are actively seeking collaboration partners for:
-
-- **GPR/LiDAR fieldwork** in East Java volcanic zones (highest priority)
-- **Phytolith analysis** of volcanic matrix samples
-- **Rescue archaeology** methodology development for Indonesia
-- **Remote sensing** validation of buried-site predictions
-
-If you are an archaeologist, volcanologist, geophysicist, or GIS specialist — or if you know someone who is — please open an issue or contact: **amien@ubhinus.ac.id**
-
-## How to Cite
+Cite the specific paper or dataset (DOIs above). For the repository as a whole:
 
 ```bibtex
 @misc{amien2026volcarch,
-  author       = {Amien, Mukhlis},
-  title        = {{VOLCARCH}: Volcanic Taphonomic Bias in Indonesian Archaeological Records},
-  year         = {2026},
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.19081502},
-  url          = {https://doi.org/10.5281/zenodo.19081502}
+  author    = {Amien, Mukhlis},
+  title     = {{VOLCARCH}: research repository},
+  year      = {2026},
+  url       = {https://doi.org/10.5281/zenodo.19081502},
+  note      = {See the correction notice on the record}
 }
 ```
 
 ## License
 
-- **Code:** MIT
-- **Papers and documents:** CC BY 4.0
-- **Data:** See individual source licenses in `data/sources.md`
-
----
-
-*"Kerajaan tertua Indonesia bukan kerajaan yang paling tua. Kerajaan tertua adalah kerajaan yang paling terlihat."*
-
-*The oldest kingdom in Indonesia is not the most ancient one. It is the most visible one.*
+Code: MIT · Papers and documents: CC BY 4.0 · Data: see the source licences in `data/sources.md`.

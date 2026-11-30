@@ -1,0 +1,13 @@
+population,land_model,concentration,local_cleared_pct,rise_at_mid_pp,detects_at_mid,n_grid,share_grid_detecting,rise_min_pp,rise_max_pp
+floor,A (E216 coupling),1.0,9.0,12.6,False,27,0.1481,6.6,19.9
+floor,A (E216 coupling),2.0,18.0,21.8,True,27,0.7037,12.2,32.7
+floor,A (E216 coupling),4.0,36.0,34.5,True,27,1.0,21.2,48.5
+floor,B (E216 coupling),1.0,1.1,1.7,False,27,0.0,0.9,2.9
+floor,B (E216 coupling),2.0,2.2,3.4,False,27,0.0,1.7,5.7
+floor,B (E216 coupling),4.0,4.3,6.6,False,27,0.0,3.3,10.7
+central,A (E216 coupling),1.0,18.1,21.9,True,27,0.7037,12.3,32.9
+central,A (E216 coupling),2.0,36.3,34.7,True,27,1.0,21.3,48.6
+central,A (E216 coupling),4.0,72.5,48.8,True,27,1.0,33.6,63.9
+central,B (E216 coupling),1.0,2.2,3.4,False,27,0.0,1.7,5.7
+central,B (E216 coupling),2.0,4.4,6.6,False,27,0.0,3.3,10.8
+central,B (E216 coupling),4.0,8.7,12.2,False,27,0.1481,6.4,19.3

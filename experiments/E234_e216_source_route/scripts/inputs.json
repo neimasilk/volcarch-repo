@@ -1,0 +1,17 @@
+{
+  "version": "v0 - E216's own values (written 2026-11-30 before any agent result was read)",
+  "note": "Every value here is E216's. Phases 2-3 replace values in a new file, inputs_v1.json, with the source of each change.",
+  "grid": {
+    "rpp_nap": [2.0, 3.0, 4.0],
+    "threshold": [0.15, 0.175, 0.20],
+    "alpha": [0.4, 0.55, 0.7]
+  },
+  "mid": {"rpp_nap": 3.0, "threshold": 0.175, "alpha": 0.55},
+  "rsap_km": {},
+  "published_rsap_max_km": {},
+  "core_overrides": {},
+  "core_sets": {},
+  "added_cores": [],
+  "corrected_points": {},
+  "per_person_ha": {}
+}

@@ -12247,3 +12247,142 @@ tidak ada dari Go Frendi.
 - **Berikutnya:** tidak ada yang jatuh tempo di JCAA; pantau kotak surat dan portal (balasan editor, keputusan ronde).
   K6 (arah program) kembali ke meja PI. Penyebab pencarian bertanggal `gmail_check.py` yang mengembalikan 0 baris
   belum dicari.
+
+## 2026-11-30 (Senin, sesi orbit sesudah unggah) — 🦅 Mata Elang #20: manifesto dibaca terhadap bukti
+
+- **Pemicu:** PI meminta manifesto dibaca sebagai cita-cita awal, proyek ditinjau menyeluruh, dan saran diberikan.
+  Syarat K9 terpenuhi (kiriman baru hari ini; 46 hari sejak tinjauan orbit 15 Okt). Model: Claude Fable 5.2.
+- **Awal sesi:** kanari hijau (228); `inBox/` kosong; handoff 30 Nov dibaca.
+- **Yang dikerjakan:** hanya membaca dan menulis catatan. Tidak ada eksperimen, tidak ada naskah, manifesto atau L1
+  yang diubah. Catatan: `docs/research_notes/MATA_ELANG_20_2026_11_30.md`.
+- **Temuan:**
+  - Manifesto v5.0 §1 ("uji yang menentukan" = eksperimen alami Jawa Barat) dan empat dari lima butir §3 "bertahan
+    dari semua scrutiny" sudah gugur atau dicabut menurut ledger (C023, C024, C032, C036; catatan 1 Okt §4–§5),
+    sementara kanari melaporkan manifesto OK karena hanya mencocokkan angka 228 → ledger **C104**.
+  - Jalur bunuh ke-3 manifesto (laju salah satu ordo) sudah tersentuh sebagian: horizon deteksi dicabut sebagai
+    klaim umum (C024).
+  - Usia proyek menurut git adalah 9 bulan (commit pertama 2026-02-23), bukan "14+ bulan" seperti di ME#17, ME#19,
+    rencana Fable dan kontrak line 07 → ledger **C103** (menunggu satu fakta dari PI).
+  - 201 dari 228 folder eksperimen pertama kali di-commit pada Feb–Apr (hitungan sendiri dari git; bulan commit
+    pertama dipakai sebagai pendekatan).
+  - Kendala pengikat kini jam menulis PI (rekaman penulisan ulang P2, 3–30 Nov).
+- **Saran utama (rincian S1–S8 di catatan):** K6 = ya, dirumuskan sebagai memilih mekanisme kedua manifesto (bias
+  pencatatan) dan memarkir H1b dengan pemicu buka; manifesto v5.1 ditulis PI; satu pemeriksaan pribadi PI atas asal
+  tiga potongan Pendahuluan P2 tanggal 30 Nov; jam menulis PI sebagai satuan perencanaan; Naskah B berbahasa
+  Indonesia sesudah P23; E234 sebagai falsifikasi berdiri kuartal ini, lalu E225 fase 2; kontak manusia yang dekat;
+  WORKSTATE dipangkas.
+- **Menunggu PI:** M1 (K6), M2 (teks §3 manifesto, Lampiran A), M3 (E234), M4 (pangkas WORKSTATE).
+- **Tidak diverifikasi:** isi pernyataan AI di P8 v0.4; status "inscription desert 77 %"; biaya jurnal hibrida untuk
+  P23. Naskah P2 v0.5 dan P8 v0.4 tidak dibaca di sesi ini.
+- **Berkas yang berubah:** catatan ME#20 (baru); `docs/CRITIQUE_LEDGER.md` (C103, C104); `docs/WORKSTATE.md` (blok
+  atas); `lines/06_thesis/STATE.md` (inbox). Belum di-commit.
+
+## 2026-11-30 (Senin, lanjutan) — PI: "setuju semua … waktunya bersih2" → K6 diputuskan, dokumen dibersihkan, E234 diluncurkan
+
+- **Keputusan PI atas ME#20 §5:** M1–M4 semuanya ya. C103 (usia proyek) belum dijawab.
+- **M1 — K6 = tafonomi catatan; H1b diparkir.** Blok amandemen delapan butir di kepala `docs/L1_CONSTITUTION.md`
+  (susunan kata Claude, untuk dibaca PI; badan L1 dibiarkan sebagai jejak); pemicu buka H1b di kepala
+  `docs/TRIGGER_MAP.md`; arah program dicatat di `CLAUDE.md`, `AGENTS.md`, `lines/README.md`, `README.md`; K6 ditutup
+  di `ORBIT_REVIEW_20261015.md`; ledger C006 ditutup.
+- **M2 — manifesto v5.1.** §3 diganti dengan teks Lampiran A ME#20; §1 "uji yang menentukan" dan §2 prioritas 1 diberi
+  catatan ⚠, kalimat PI tidak diubah. C104 → PARTIAL (tersisa: PI menulis ulang §1–§2).
+- **M4 dan pembersihan:**
+  - `docs/WORKSTATE.md` 691 → 110 baris (snapshot `docs/archive/WORKSTATE_snapshot_20261130.md`); `STATE.md` line 01
+    529 → 67 dan line 04 291 → 63 (snapshot di `docs/archive/line_states/`); blok pendek di line 02, 03, 05, 06, 07.
+  - Dipindah dengan `git mv`, tidak ada yang dihapus: L2, L3, EVAL, AUTORESEARCH_CONCEPT, NEXT_SESSION_BRIEF,
+    PAK_AMIEN_BRIEFING, SUBMISSION_TIMELINE, preprint_decision, ZENODO_UPLOAD_GUIDE, SUSTAINABILITY_ROADMAP,
+    cloudflare_check.png → `docs/archive/superseded/`; `docs/plans/` → `docs/archive/plans/`; empat handoff Februari
+    dan empat prompt Codex keluar dari `.claude/`; dua roadmap diseminasi → `docs/dissemination/`; roadmap hibah →
+    `docs/funding/`; dua berkas SLR → `docs/bibliography/`; MASTERPIECE_NOTES → `papers/MASTERPIECE/`. Rujukan hidup
+    dan jalur kanari disesuaikan; kanari hijau 228. Ledger C008 dan C010 ditutup.
+  - 35 snapshot peramban April (portal ArchCalc; tanpa rahasia, memuat alamat surel institusi) dikeluarkan dari
+    indeks git; foldernya memang sudah diabaikan. Empat tangkapan layar `compose-*.png` di akar dipindah ke
+    `tools/mail/` (diabaikan git). `.gitignore`: salinan `*_build.*`.
+  - **`README.md` publik ditulis ulang.** Versi 10 Juni masih memajang klaim yang sudah dicabut proyek sendiri
+    (kaskade lima faktor, 4,4 mm/thn, pemisahan candi–prasasti, "kontrol Jawa Barat", P7/P11/P17 "under review").
+    Naskah P2 menunjuk repo ini, jadi halaman depan itu dibaca editor. Versi baru: pertanyaan, keadaan jawabannya,
+    arah program, tabel yang dicabut, keluaran ber-DOI.
+  - Spanduk "historis, jangan dikutip" di `docs/master_evidence_map.md` dan `docs/VOLCARCH_STORY.md`.
+  - Kontrak: aturan panjang berkas keadaan di `CLAUDE.md`/`AGENTS.md`; angka yang cepat basi dibuang dari keduanya
+    dan dari `lines/07_career/CLAUDE.md` ("14+ months" → rujukan ke C103).
+  - **Tidak disentuh dengan sengaja:** `papers/P2_*` dan `papers/P8_*` (sedang dinilai), JOURNAL, `research_notes/`,
+    `drafts/`, `experiments/`.
+  - **Dicatat, tidak dikerjakan:** dasbor Streamlit publik masih menampilkan klasifikasi zona dan kedalaman
+    penguburan dari model lama (butir bawaan "regenerasi dasbor").
+- **P23:** kerangka surat pra-submisi DHQ (`docs/correspondence/EMAIL_DHQ_P23_INQUIRY_DRAFT_20261130.md`). Paragraf
+  yang menguraikan artikel dikosongkan untuk PI: kebijakan AI DHQ menuntut isi kiriman karya penulis; G16 berlaku.
+- **M3 — E234 diluncurkan** (desain beku di origin sejak 20 Okt, `3ac41cc`). Tujuh agen dengan prompt `PROMPTS.md`
+  apa adanya; penyimpangan dan klarifikasi dicatat di README E234 sebelum hasil dibaca.
+  - **Fase 5 putaran pertama (masukan E216 sendiri):** R0 lulus (E216 tereproduksi persis; cermin aturan alokasinya
+    cocok di 108 titik). R1: di bawah alokasi seragam (U) jaringan mendeteksi di 74 % titik grid pada populasi
+    tengah dan 19 % pada populasi lantai; C4 70 % / 15 %; Mode B nol di semua skenario. **Prediksi pra-registrasi
+    terkonfirmasi: H1 E216 ("0,000 di setiap titik") tidak bertahan menurut aturan §6.2.** Ini pernyataan tentang
+    model, dengan syarat penampang inti benar-benar me-resolve 0–500 M (I03); angka akhir menunggu rentang terbit.
+  - **Fase 1:** DR-A (Opus) 51 keberatan, DR-B (Sonnet) 54. Tanpa melihat desain, keduanya mengangkat O1, O2, O3,
+    O4, O6, O7; tidak ada yang mengangkat O5 (status *Plantago*).
+  - Fase 2–3 (dua pencari inventori, tiga pengekstrak sumber) masih berjalan saat entri ini ditulis.
+- **Memori:** indeks dipendekkan (17,8 → 8 KB); dua berkas baru (dokumen ramping; K6).
+
+## 2026-11-30 (Senin, penutup) — E234 SELESAI: klaim utama E216 dicabut atau dirumuskan ulang  [line 03]
+
+- **Jalannya:** tujuh agen (DR-A Opus; DR-B, IS-1, IS-2, EX-1, EX-2, EX-3 Sonnet), prompt `PROMPTS.md` apa adanya.
+  IS-1 48 rekaman, IS-2 31; EX-1 91 baris, EX-2 53, EX-3 66. Penjaga kutipan (`scripts/guard.py`, dijalankan terisolasi
+  atas teks tersimpan di luar repo): semua kutipan yang dipakai sebagai bukti ditemukan di teks sumbernya; baris
+  tanpa kutipan adalah petunjuk (M) atau "tidak ada sumber". Penyimpangan 1–12 dicatat di README E234 (antara lain:
+  IS-1 berjalan lebih dari dua kali lebih lama dan diberi satu pesan untuk menulis hasilnya; empat skenario post hoc
+  dilaporkan terpisah; berkas grid 15 MB tidak disimpan di repo).
+- **R0:** E216 tereproduksi persis; cermin aturan alokasinya cocok di 108 titik.
+- **Vonis 41 baris:** 6 AGREES, 12 PARTLY, 15 DISAGREES, 7 NO SOURCE, 1 INTERNAL. Tier 1 (15): 1 / 2 / 8 / 3 / 1.
+  Tanpa sumber di Tier 1: bobot lokal (M02), ambang deteksi (D01), pita derau (D02) → jalur S langkah 1 LENGKAP
+  (batas 4). Sakelar pemutus tidak terpicu.
+- **H1 dicabut sebagaimana tertulis.** Dengan rentang terbit: U 30 % (lantai) / 59 % (tengah) titik grid; C4 30 % /
+  52 %; E216-asli 0. Nolnya berasal dari faktor 1/100 tak bersumber.
+- **Inti mana yang menguji 0–500 M:** hanya J2 (Rawa Danau) dan J6 (inti Laut Jawa) yang mapan. Dieng: sumber
+  bertentangan (abstrak: tanggal dasar 1340 BP; lembar Indo-Pacific Pollen Database: sepuluh tanggal dengan urutan
+  terbalik, termasuk 1450, 1600, 3700 BP). J3, J4, J5, J7 tidak mencakup. Dua pencarian buta menemukan ±20 rekaman
+  Jawa di luar daftar E216 (kebanyakan dari lembar basis data itu), termasuk Situ Ciharus (tanggal 1720 BP). **Semua
+  rekaman darat yang mencakup jendela itu ada di Jawa Barat**; untuk skenario "tidak ada pembukaan lahan di barat
+  108,8° BT" (post hoc) deteksinya nol.
+- **Lahan per orang (E01):** kopling E216 1,84 ha/orang; sawah terbit 0,05–0,3 ha (tak langsung: rentang sumbu sebuah
+  gambar) → jaringan 0–7 % titik grid, inti di pusat ×4 hanya 3,1–15,8 pp (< 17,5); ladang dengan bera 1,8–5 ha →
+  setara atau di atas kopling E216 (batas atas, karena bera bukan lahan terbuka).
+- **H3 berubah** (serbuk sari padi bukan penanda; dua titik salah tempat; ada kandidat arsip di Borobudur: lempung
+  danau purba bertanggal sampai 1.700 ± 160 BP, polennya baru kualitatif); **H4** arah tetap, angka baru (sudut
+  konservatif gagal di 70 % grid); **H5** berubah tipis; **H2(b)** bertahan menurut aturannya, alasannya dikoreksi
+  (artikel Rawa Danau terbuka; hitungan J6 dan J4 terbuka). Label OUTCOME-3 E216 tidak berubah menurut aturannya.
+- **Bacaan ranah:** 105 keberatan, masing-masing diberi disposisi (21 diperbaiki jalankan-ulang, 36 klaim diturunkan,
+  0 ditolak, 48 terbuka). Keduanya merekomendasikan penolakan.
+- **Rujukan E216 yang keliru:** makalah Dieng ada di *Palaeogeography, Palaeoclimatology, Palaeoecology* 171:329–340;
+  inti Laut Jawa volume 238; nomor artikel "Song Gupuh" milik makalah Gua Mandung (Song Gupuh: Morwood dkk. 2008,
+  fauna); "±1770 M" Rawa Danau tidak tertulis di sumbernya.
+- **Propagasi hari yang sama:** catatan koreksi di README E216 dan kontrak line 03; STATE line 03; ledger **C105**
+  (E216) dan **C106** (kaki Dieng E214: menurut abstrak, rekamannya mulai saat pembukaan hutan sudah berjalan);
+  koreksi sebaris di `OBJECTIVE_ANSWER_20261001.md` baris H6; indeks eksperimen diregenerasi (E234 SUCCESS, E216
+  REVISIT); kanari hijau 228. Tidak ada naskah yang memakai E216.
+- **Batas:** sebagian besar sumber hanya terbaca sampai abstrak (penerbit menolak akses otomatis); Sugita 2007 teks
+  penuh, Stuijts 1993, tesis Poliakova dan makalah Dieng tidak terbaca; angka lahan per orang tak langsung; pembaca
+  ranah adalah AI.
+- **[BRIDGE → 06]** Jawaban §0 catatan 1 Okt tidak berubah; yang berubah adalah penopang H6: rekaman polen yang ada
+  tidak menguji interior Jawa Tengah/Timur ke arah mana pun.
+- **Menunggu PI:** E216 dibangun ulang atau diparkir; aturan 2 line 03. **Belum di-commit.**
+
+## 2026-11-30 (Senin, keputusan penutup) — E216 diparkir; aturan 2 line 03 diubah; C103 dijawab; commit dan push
+
+- **PI:** "1. silahkan commit dan push, 2. jalankan sesuai rekomendasi, 3. apa ini? lakukan juga sesuai rekomendasi.
+  4. apa itu DHQ? 5. ok, 6. sebelum itu, tapi tidak saya catat kapan mulainya".
+- **E216 diparkir** dengan E234 sebagai catatan penutup. Syarat buka (README E216): hitungan terbuka inti Laut Jawa dan
+  diagram Rawa Danau dibaca terhadap prediksi model dalam eksperimen baru yang dipra-registrasi; makalah Dieng dibaca
+  penuh; atau seorang paleoekolog bergabung. Dicatat juga di `docs/TRIGGER_MAP.md`, kontrak dan STATE line 03,
+  `lines/README.md`, WORKSTATE, ledger C105.
+- **Aturan 2 line 03** kini: tinjauan ranah wajib, lewat jalur H (palinolog membaca; dicari, tidak ditunggu) atau
+  jalur S (klaim dicek ke sumber terbit + pembaca ranah AI buta, seperti E234). Sebelumnya: rekan penulis palinolog
+  wajib. Catatan di `SUBMISSION_CHECKLIST.md` E216.
+- **C103 ditutup:** kerja proyek dimulai sebelum 23 Feb 2026, tanggal mulainya tidak dicatat PI. "14+ bulan" tidak
+  bisa dibuktikan maupun dibantah; rumusan yang dipakai: repo dimulai 2026-02-23, kerja lebih awal. Pernyataan
+  "9 bulan, bukan 14+" di ME#20 §2 berlaku untuk usia repo saja (catatan ditambahkan di sana).
+- **Butir 5** (pemeriksaan pribadi tiga potongan Pendahuluan P2): PI menjawab "ok"; tidak dilacak lagi di WORKSTATE.
+  C102 tetap terbuka sampai keputusan jurnal.
+- **Butir 4:** PI bertanya apa itu DHQ → dijelaskan di obrolan (*Digital Humanities Quarterly*, venue P23 yang dipilih
+  2 Okt). Catatan untuk sesi berikut: jelaskan ulang P23 dan venuenya sebelum meminta prosanya.
+- **Commit dan push** atas kata PI. README publik dan blok amandemen L1 ikut ter-push tanpa dibaca PI lebih dulu;
+  keduanya tetap ada di WORKSTATE §1 sebagai bacaan yang ditunggu.

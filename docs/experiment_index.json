@@ -3023,6 +3023,7 @@
     "dir": "E216_paleoecological_interferometer",
     "has_readme": true,
     "title": "The Paleo-Ecological Interferometer",
+    "status": "REVISIT",
     "lines": [
       "03_paleoenv"
     ]
@@ -3250,7 +3251,7 @@
     "dir": "E234_e216_source_route",
     "has_readme": true,
     "title": "E216's assumptions checked against published values (SIG G10 route S)",
-    "status": "PRE-REGISTERED (DESI",
+    "status": "SUCCESS",
     "lines": [
       "03_paleoenv"
     ]

@@ -11,9 +11,10 @@ to medium. The work here is not hard — it is **unsent**.
 ## Why this line exists at all
 
 The project's own diagnosis (ME#19, 2026-06-10, memory `feedback_non_exposure`) is that the binding
-constraint is **NON-EXPOSURE, not rigor.** 214 experiments (lokal, E001–E224), 14+ months,
-**0 acceptances, 7 rejections**. Adding rigor has repeatedly failed to change the outcome because the bottleneck is
-elsewhere: replies not sent, deposits not uploaded, filings not filed.
+constraint is **NON-EXPOSURE, not rigor.** (Scorecard: `docs/WORKSTATE.md` §1. The repository starts 2026-02-23; work
+began earlier, at a date the PI did not record — ledger C103. Do not state the project's age in months.) Adding rigor has repeatedly failed to
+change the outcome because the bottleneck is elsewhere: replies not sent, deposits not uploaded, filings not filed.
+Since November 2026 the scarce resource is the PI's writing hours (ME#20).
 
 The 2026-07-27 session is the clean illustration — it added an enormous amount of rigor (E217–E223, a
 9-document review package, a self-refutation of the flagship claim) and added **zero** exposure.
@@ -30,10 +31,10 @@ almost all of them are PI actions that cannot be delegated.
 |---|---|
 | Correspondence drafts | `docs/correspondence/` |
 | PhD track records | memory files: `project_phd_leiden`, `project_phd_edinburgh`, `project_phd_uva_blanke` |
-| Zenodo deposits | `docs/ZENODO_UPLOAD_GUIDE_20260610.md` |
-| Funding | `docs/funding/`, `docs/VOLCARCH_GrantRoadmap_v1.0.md` |
+| Zenodo deposits | `docs/archive/superseded/ZENODO_UPLOAD_GUIDE_20260610.md` |
+| Funding | `docs/funding/`, `docs/funding/VOLCARCH_GrantRoadmap_v1.0.md` |
 | HKI / DJKI | `docs/HKI/` (4 registration documents, ready) — product is in [05_archival_nlp](../05_archival_nlp/) |
-| Dissemination | `docs/dissemination/`, `docs/DISSEMINATION_ROADMAP.md`, `docs/VOLCARCH_Dissemination_Roadmap_v1.0.md` |
+| Dissemination | `docs/dissemination/`, `docs/dissemination/DISSEMINATION_ROADMAP.md`, `docs/dissemination/VOLCARCH_Dissemination_Roadmap_v1.0.md` |
 | Service & outreach | `docs/pengabdian/`, `docs/buku/` |
 | Venue intelligence | `docs/research_notes/SCOPUS_FREE_VENUE_MAP_2026_06_08.md`, `JOURNAL_SUBMISSION_GUIDES.md` |
 | Rejection patterns | `docs/research_notes/REJECTION_PATTERN_ANALYSIS.md` |

@@ -10,6 +10,11 @@ It began as one question — *was there a Nusantara society before 400 CE, and d
 record?* — and has since branched into several distinct method-communities, plus a career/PhD track.
 **The branching is intentional and fine.** `lines/` is how it is kept navigable.
 
+**Program direction (PI, 2026-11-30, decision K6): records taphonomy** — measuring how records (inscriptions,
+excavation reports, databases, colonial archives, model evaluations) filter the past. The burial half of the
+original question (H1b: was the buried pre-400 surface inhabited?) is **parked** until dated field data or a
+partner exists; unpark triggers are at the top of `docs/TRIGGER_MAP.md`. Amendment: `docs/L1_CONSTITUTION.md`.
+
 ---
 
 ## 1. Work out which MODE you are in BEFORE reading anything else
@@ -43,10 +48,11 @@ retargeting rejected papers, unparking ideas, and accounting for the forcing fun
 for doing a line's work — enter the line for that.
 
 > ⚠ **The documented failure mode of this project is using orbit mode as an escape hatch:** step out
-> one level, find an interesting new topic, and don't send the email that is months overdue. 227
-> experiments, 0 final acceptances (1 conditional: P8, 2026-10-05; R1 in review since 2026-10-15; P2 round-2 revision resubmitted 2026-11-02), 7 rejections. The binding constraint is **non-exposure, not rigor**
-> (ME#19, memory `feedback_non_exposure`). This is why `WORKSTATE.md` opens with the exposure ledger
-> and not with `IDEA_REGISTRY.md`.
+> one level, find an interesting new topic, and don't send the email that is months overdue. The scorecard is
+> in `docs/WORKSTATE.md` §1. The binding constraint was **non-exposure, not rigor** (ME#19, memory
+> `feedback_non_exposure`); since November 2026 it is **the PI's writing hours** (ME#20). Either way the cure is
+> finishing what is with a journal or a reader, not opening a topic. This is why `WORKSTATE.md` opens with the
+> exposure ledger and not with `IDEA_REGISTRY.md`.
 
 ---
 
@@ -69,7 +75,7 @@ for doing a line's work — enter the line for that.
 
 ### Experiment Protocol
 - Numbered directory: `experiments/ENNN_short_name/`. **Numbering is global and flat** — never
-  per-line, never recycled. Next free number: check `ls -d experiments/E*` (currently through E235; next free E236).
+  per-line, never recycled. Next free number: check `ls -d experiments/E*` (it is also stated in `docs/WORKSTATE.md` §1).
 - Every experiment has a `README.md` with hypothesis, method, data used, result, conclusion, and
   status (SUCCESS / FAILED / INCONCLUSIVE / REVISIT). Pre-register the design in `DESIGN.md` when
   the result could go either way — E217–E223 are the model to copy.
@@ -106,6 +112,9 @@ for doing a line's work — enter the line for that.
 - **Session end (MANDATORY):** update the `STATE.md` of every line you touched, and
   `docs/WORKSTATE.md` if a line's headline status or a PI decision changed. Append to `JOURNAL.md`.
 - **Rule:** never let work disappear between sessions. In-progress ⇒ it is written down.
+- **Rule (2026-11-30):** `docs/WORKSTATE.md` stays ≤ 120 lines and a line `STATE.md` ≤ ~150. Replace lines; do not
+  stack dated blocks. The dated narrative goes to `JOURNAL.md`; when a state file outgrows the limit, snapshot it to
+  `docs/archive/` and rewrite it short.
 - Handoff docs: only the **current** one lives in `docs/`. Older ones → `docs/archive/handoffs/`.
 
 ### inBox Protocol
@@ -139,15 +148,13 @@ volcarch-repo/
 │   └── NN_name/{CLAUDE.md, STATE.md}
 ├── docs/
 │   ├── WORKSTATE.md        ← ★ orbit dashboard (short, by design)
-│   ├── L1_CONSTITUTION.md  ← core hypotheses & ethics. Owned by line 06.
-│   ├── L2_STRATEGY.md      ← phase/methodology. Background; stale since 2026-03-30.
-│   ├── L3_EXECUTION.md     ← superseded by line STATE.md files. Background only.
-│   ├── EVAL.md             ← how success is measured
+│   ├── L1_CONSTITUTION.md  ← core hypotheses & ethics (amended 2026-11-30). Owned by line 06.
 │   ├── SUBMISSION_INTEGRITY_GATE.md  ← BINDING pre-submit gate
-│   ├── JOURNAL.md          ← append-only log (8.8k lines — grep it, don't read it)
+│   ├── JOURNAL.md          ← append-only log (12k+ lines — grep it, don't read it)
+│   ├── CRITIQUE_LEDGER.md  ← every critique, its disposition and status (C-NNN)
 │   ├── IDEA_REGISTRY.md · TRIGGER_MAP.md · COMPANION_REPOS.md
 │   ├── HANDOFF_<latest>.md ← current handoff only
-│   ├── archive/            ← superseded handoffs + WORKSTATE logs
+│   ├── archive/            ← superseded handoffs, WORKSTATE/STATE snapshots, L2/L3/EVAL (`superseded/`)
 │   ├── correspondence/ · research_notes/ · bibliography/ · funding/ · HKI/ · drafts/
 ├── experiments/ENNN_*/     ← flat, global, SHARED across lines (2.2 GB)
 ├── papers/PNN_*/           ← manuscripts, canonical (383 MB)

@@ -4,7 +4,25 @@
 
 **Convention:** Update this when blockers in IDEA_REGISTRY.md change. Review during weekly Mata Elang.
 
-**Last updated:** 2026-10-15 (I-153 Jatim bead provenance trigger added)
+**Last updated:** 2026-11-30 (H1b parked — unpark triggers below)
+
+---
+
+## ★ H1b — the parked burial question (decision K6, 2026-11-30)
+
+*Were the buried pre-400 CE surfaces of Java's volcanic interior inhabited?* Parked: no desk experiment can move it
+(`docs/research_notes/OBJECTIVE_ANSWER_20261001.md` §5, §9). It reopens when **any one** of these happens:
+
+| Trigger | What becomes possible | Line |
+|---|---|---|
+| Lab sheets or the 2016 report for **Liyangan's** early ¹⁴C dates arrive (lab codes, material, context) | T0 can be settled: is there a secure pre-400 occupation date? | 02 |
+| A **dated section with depths** crossing 0–400 CE at 15–30 km from a crater is obtained (JVGR 100 papers, Mulyaningsih 2006, sondage logs under buried temples from BPK Wilayah X) | T4-desk and the D6 falsifier (median depth < 2 m over ≥ 10 sections withdraws the detection horizon) | 02 |
+| A **field or laboratory partner answers** (BRIN, UGM, BPK; geoarchaeology, palynology, microbotany) | T4 field sections, T5 microbotany, AMS on short-lived material from documented floors | 03, 02 |
+| **Toponym lists** (Kusen 1990/91, Resiyani 2010) or an epigrapher's identifications for ≥ 30 villages | E226 (T7, detection calibration) can run — the operational falsifier of the character claim | 05 |
+| The **register** (E225 phase 2, D4 NusaTemu) records a dated pre-400 context in the volcanic interior | A first candidate case for H1b; design a test around it | 05 |
+| The **Dieng paper** (Pudjoarinto & Cushing 2001) is read in full, or a **palaeoecologist** joins, or the open Java Sea counts and the Rawa Danau diagram are read against the model | E216 (parked 2026-11-30 after E234) can be rebuilt from E234's `headline_status.md`; E214's Dieng leg (C106) can be settled | 03 |
+
+Until then: no new computational experiment for the burial thesis (stop list K9).
 
 ---
 

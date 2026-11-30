@@ -29,7 +29,8 @@ a civilization adapted to volcanism, **not** about an erased metropolis. That re
 with the paleo-environmental results and remains falsifiable. Keep it that way.
 
 `docs/research_notes/L1_AMENDMENT_PROPOSAL_2026_06_08.md` proposes writing this into
-`docs/L1_CONSTITUTION.md`. **Still a proposal — PI decision pending.**
+`docs/L1_CONSTITUTION.md`. *(The character framing entered L1 §1 on 2026-06-08. On 2026-11-30 the PI decided K6: the
+program is records taphonomy, and the burial question H1b is parked — see the amendment block at the top of L1.)*
 
 ### The strategic reframe that should govern P0
 
@@ -50,12 +51,12 @@ genuinely finished.** *One flagship finished beats five half-done.*
 | **P0** Invisible civilization | `papers/P0_invisible_civilization/` | Draft v0.2 — §3.3–§3.6 drafted, 24pp clean compile, six-channel architecture from the SLR (Session 20). `SKELETON_v0.1.md`. Awaiting the WS-B reframe. |
 | **MASTERPIECE** | `papers/MASTERPIECE/` | Masterpiece Protocol formalised 2026-04-22: slow-craft one landmark paper alongside the pipeline; **4-AI consensus gate**; **Phase 0 fallow = no drafting**. Phase 0 is complete; Phase 1 not started. |
 | **P18** Invisible civilization (alt) | `papers/P18_invisible_civilization/` | HOLD. |
-| Constitution | `docs/L1_CONSTITUTION.md` | Core hypotheses, philosophy, ethics. Amendment pending. |
-| Manifesto | `docs/drafts/manifesto.md` | v2.0. **A claim, never a citation (F10).** |
+| Constitution | `docs/L1_CONSTITUTION.md` | Core hypotheses, philosophy, ethics. **Amended 2026-11-30** (decision K6: records taphonomy; H1 split; H1b parked) — the block at its top governs. |
+| Manifesto | `docs/drafts/manifesto.md` | v5.1 (§3 replaced 2026-11-30; §1 "decisive test" and §2 priority 1 wait for the PI's rewrite). **A claim, never a citation (F10).** |
 | Evidence map | `docs/master_evidence_map.md` | The channel architecture. Channel 3 = the population-evidence channel (E053/E203 — local again since 2026-10-01). |
 | Narrative | `docs/VOLCARCH_STORY.md` | Public-facing story. |
 | Pre-mortem | `docs/research_notes/PREMORTEM_WHAT_IF_WRONG.md` | Read this before adding any synthesis claim. |
-| Evaluation | `docs/EVAL.md` | How success is measured. |
+| Evaluation | `docs/archive/superseded/EVAL.md` | How success is measured. |
 
 ---
 

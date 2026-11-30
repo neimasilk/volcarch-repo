@@ -1,5 +1,35 @@
 # E216 — The Paleo-Ecological Interferometer
 
+> ## ⚠ CORRECTION 2026-11-30 — checked by E234; the headline below does not stand as written
+> **Status:** REVISIT — 🅿 PARKED 2026-11-30 by the PI, with E234 as the closing record. OUTCOME-3 label unchanged by its own rule; headline claims withdrawn or restated (E234). No manuscript was written from this experiment.
+>
+> **Unpark only when one of these holds:** (1) the open Java Sea counts (PANGAEA) and the open Rawa Danau diagram have
+> been read against the model's prediction in a new, pre-registered experiment; (2) the Dieng paper has been read in
+> full and the conflict over its dates is settled; (3) a palaeoecologist joins. A rebuilt version starts from E234's
+> `results/headline_status.md` ("What E216 would need"), not from the text below.
+>
+> `experiments/E234_e216_source_route/` checked every assumption of this experiment against published sources and
+> re-ran this code (which reproduces exactly). What follows from it — details in E234's `results/headline_status.md`:
+> - **"P(network detect) = 0.000 at every grid point" is withdrawn.** It came from an uncited factor of 1/100 applied to
+>   cores outside a heartland point (`code/e216_detection_function.py` L275), not from source-area geometry. With
+>   clearing spread over the island, this model predicts detection at 30 % (floor) to 59 % (central) of the grid.
+> - **Only two of the seven cores have an established dated section in 0–500 CE:** Rawa Danau (J2) and the Java Sea core
+>   (J6). For Dieng (J1) the sources conflict: the paper's abstract gives a basal date of 1340 BP, a database sheet lists
+>   older dates with inversions. Four do not cover the window: Teluk Banten (J3) covers a few centuries; the published
+>   Bandung record (J4) ends at 5,006 cal BP; Situ Bayongbong's (J5) youngest date is 3265 BP; Song Gupuh (J7) is a
+>   faunal cave record without pollen. Every terrestrial record that covers the window lies in West Java.
+> - **The population-to-land coupling (1.84 ha per person) is about an order of magnitude above published wet-rice
+>   figures.** With those, neither the network nor a core at the heartland detects the central population at mid
+>   parameters.
+> - **Rice pollen is not a usable diagnostic** (it cannot be told from wild grasses with confidence); the local weight,
+>   the 15–20 pp threshold and the ±5–8 pp noise band have no published source; the model is not REVEALS.
+> - **Citations and geography:** the Dieng paper is in *Palaeogeography, Palaeoclimatology, Palaeoecology* 171:329–340;
+>   the Java Sea paper is volume 238; the "Song Gupuh" article number belongs to a paper on Gua Mandung; the "Kedu" point
+>   lies 25 km from Borobudur in uplands; the "Brantas headwaters" point is Kediri city; the Brantas does not drain to
+>   the Solo; J6 lies at 112.475° E.
+>
+> The text below is kept as the record of the run of 2026-06-25 / 2026-07-07. Do not quote its headline numbers.
+
 **A pre-registered, empirically-calibrated detection-power test of the pre-400 CE "volcanic civilization" hypothesis in Java.**
 
 **STATUS: `HARDENED — OUTCOME-3 (instrument-limited loose bound). 4 Opus-review defects fixed. Paper draft outline updated. Still NOT submission-ready (needs co-author + G9).`**

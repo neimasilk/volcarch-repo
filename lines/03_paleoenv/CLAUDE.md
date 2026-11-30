@@ -48,9 +48,23 @@ E216 is that argument made concrete, and is the designated **flagship** (WS-A).
 |---|---|---|
 | `E214_palynology_anthropogenic_signal` | Anthropogenic pollen signal before 400 CE | ⭐ **counter-evidence** — thesis downgraded |
 | `E215_phytolith_starch_gap` | Phytolith/starch record gap | draft email to Castillo exists |
-| `E216_paleoecological_interferometer` | Michelson–Morley-style falsification design: can Java's existing pollen-core network resolve a heartland clearing signal? | **HARDENED** (2026-07-07), *not* submission-ready |
+| `E216_paleoecological_interferometer` | Michelson–Morley-style falsification design: can Java's existing pollen-core network resolve a heartland clearing signal? | 🅿 **PARKED 2026-11-30 (PI)** — headline claims withdrawn or restated by E234; unpark conditions in its README |
+| `E234_e216_source_route` | E216's assumptions checked against published sources; E216's code re-run (SIG G10 route S) | run 2026-11-30 — see its README |
 
-### E216 — the finding, stated honestly
+### ⚠ 2026-11-30 — E234 overturned the section below; read this first
+
+E234 (`experiments/E234_e216_source_route/results/headline_status.md`) found that **"P = 0.000 at all 27 points … structural
+geometry, not a parameter artefact" is wrong**: the zero came from an uncited factor of 1/100 in the code, and with
+clearing spread over the island the same model detects at 30–59 % of the grid. It also found that **only two of the
+seven cores (Rawa Danau, the Java Sea core) have an established dated section in 0–500 CE** (for Dieng the sources
+conflict; every terrestrial record that covers the window lies in West Java), that the land coupling of 1.84 ha per
+person is an order of magnitude above published wet-rice figures, that rice pollen is not a usable diagnostic, and
+that three load-bearing parameters have no source. What the existing records can bear on is an island-wide,
+central-sized clearing population — through one core in Banten — not a population confined to Central and East Java.
+**The "decisive missing core at USD 8–15k" is no longer a finding of this line.** The section below is the record of
+what was believed on 2026-07-07.
+
+### E216 — the finding, stated honestly (as of 2026-07-07; superseded above)
 
 **OUTCOME-3, "The Decisive Missing Core."** Java's existing core network **cannot** resolve the
 signal, for **two independent reasons** (not one):
@@ -81,10 +95,13 @@ the caveat is visual) · `zenodo_upload/` (skeleton only — upload is human-gat
 
 ## Line rules
 
-1. **Follow `SUBMISSION_CHECKLIST.md` order.** Do **not** jump to cross-model review (G9) or the
-   Zenodo upload before the co-author exists. The order is deliberate.
-2. **A palynologist co-author is a hard SIG requirement (G2/G10), not a nicety.** This line makes
-   claims about pollen detection physics that no one here can peer-check.
+1. **E216 is parked** (2026-11-30); its `SUBMISSION_CHECKLIST.md` is not to be executed. For any future manuscript
+   of this line: domain review (rule 2) comes before cross-model review (G9), deposit and submission.
+2. **Domain review (G2/G10) is required, by route H or route S** *(changed 2026-11-30 by the PI, after E234; before:
+   "a palynologist co-author is a hard requirement")*. Route H: a palynologist reads — sought, never waited for.
+   Route S: the claims are checked against published sources and read by blind AI domain readers, as E234 did, and
+   the manuscript says so. This line's claims about pollen detection physics cannot be peer-checked in-house, so one
+   of the two routes must be complete before any submission. E234 is the standard: it found what a reader would.
 3. **Caveats lead.** Any abstract, figure caption, or email out of this line states the conservative
    corner up front. This is the line whose credibility comes from candour.
 4. **Never re-run a defect fix in text only.** All four E216 defects were fixed *and the code

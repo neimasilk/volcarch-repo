@@ -1,3 +1,9 @@
+> ⚠ **CATATAN 2026-11-30 — kisah ini menggambarkan keadaan April 2026 dan belum ditulis ulang.** Sejak itu audit
+> proyek sendiri mencabut beberapa hasil yang diceritakan di bawah (laju penguburan se-Jawa, pemisahan
+> candi–prasasti, "kontrol Jawa Barat", kaskade lima faktor); satu naskah ditarik dan beberapa diparkir. **Jangan
+> diedarkan atau dikutip sebelum membaca** `README.md` (bagian "Withdrawn or corrected") dan
+> `docs/research_notes/OBJECTIVE_ANSWER_20261001.md`. Arah program kini: tafonomi catatan (keputusan K6, 30 Nov 2026).
+
 # Menggali yang Tak Terlihat
 ## Kisah Proyek VOLCARCH — Dari Satu Patung Terkubur hingga Enam Paper di Meja Editor
 

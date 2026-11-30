@@ -1,7 +1,11 @@
 # Manifesto: Menggali yang Tak Terlihat
 # *Unearthing the Invisible*
 
-**Versi:** 5.0 · **Last updated:** 2026-08-11
+**Versi:** 5.1 · **Last updated:** 2026-11-30 (§3 diganti menurut audit 1 Okt; keputusan PI atas ME#20 M1/M2)
+**Arah program (K6, PI 2026-11-30):** program kini **tafonomi catatan**, yaitu mekanisme kedua di §1 (bias
+pencatatan), diukur dengan NLP, evaluasi dan audit data. Mekanisme pertama (penguburan; "apakah permukaan pra-400 yang
+terkubur itu berpenghuni?") **diparkir** dengan pemicu buka di `docs/TRIGGER_MAP.md`. Dua bagian di bawah yang
+bertanda ⚠ sudah disangkal audit proyek sendiri dan **menunggu tulisan ulang PI**; teksnya dibiarkan sebagai jejak.
 **Status:** INTERNAL — bukan publikasi, bukan sumber bukti (F10). Ini adalah **cita-cita + pertanyaan
 yang dapat difalsifikasi + arah**. Angka hidup di §3 (kotak bertanggal) dan di
 `docs/EXPERIMENT_INDEX.md`; regenerasi: `python tools/scan_experiments.py`.
@@ -33,6 +37,11 @@ disalahkan (apa pun bisa menjelaskan ketidakhadirannya); sebuah "masyarakat orga
 tandanya disaring keluar oleh geologi + genre" bisa.
 
 ## Uji yang menentukan (*decisive test*) — argumen yang tidak bergantung pada model
+
+> ⚠ **2026-11-30 — menunggu tulisan ulang PI.** Perbandingan di bawah tidak bisa dipakai dalam bentuk ini: tiga dari
+> empat lengannya keliru dan pesisir-vs-interior mengacaukannya (`docs/research_notes/OBJECTIVE_ANSWER_20261001.md`
+> §4–§5; ledger C030, C104). Uji yang kini bisa memutuskan: penampang bertanggal (T4), lembar lab Liyangan (T0),
+> kalibrasi deteksi (T7).
 
 **Eksperimen alami Jawa Barat.** Pulau yang sama, budaya yang sama, geologi berbeda. Buni (Tangerang,
 ~200 SM–500 M) dan Batujaya (Karawang, abad 2–5 M): masyarakat kompleks pra-Indic, **hadir**, di
@@ -79,6 +88,8 @@ Urutan prioritas:
 1. **Eksperimen alami Jawa Barat → paper mandiri.** Dikeluarkan dari P1, sebagai *natural-experiment
    letter* ke venue zero-APC. Ini menyatakan tesis dalam bentuk terkuat dan paling legibel, dan adalah
    **kemenangan eksposur jangka pendek** yang sedang dibutuhkan.
+   > ⚠ **2026-11-30 — gugur, menunggu tulisan ulang PI** (lihat catatan di §1). Urutan kerja yang berlaku ada di
+   > `docs/WORKSTATE.md`: P23, lalu Naskah B; eksperimen E234, lalu E225 fase 2 (kanal 2a di bawah).
 2. **Predict-then-detect (inti ofensif).** P2 sudah memprediksi di mana situs terkubur (klaim set terkoreksi v0.2 — angka hidup di §3, bukan di sini).
    Fase berikutnya adalah **menemukan satu**. Tiga kanal, termurah dulu:
    - **(a) NLP literatur abu-abu** — tambang laporan ekskavasi Balai Arkeologi / BPCB / PUSLIT
@@ -104,22 +115,22 @@ mereka.
 
 # §3 — State Saat Ini (*Current State*) — bertanggal; bagian ini sengaja kedaluwarsa
 
-**Per 2026-10-20 · 228 eksperimen lokal (E001–E236) · 0 accepted (1 bersyarat: P8, R1 dikirim 15 Okt) · 7 rejected · 1 dalam revisi (P2: revisi diminta JCAA 19 Okt) · 1 ditarik (P17).** Angka di kotak ini
-adalah cuplikan; sumber otoritatif ada di `docs/EXPERIMENT_INDEX.md` + `lines/*/STATE.md`.
-(+E225 pra-registrasi 13 Agt; +E053/E203 kembali dari repo pendamping 1 Okt. Status jurnal belum
-dicek ulang sejak 13 Agt — riset jeda 7 minggu.)
+**Per 2026-11-30 · 228 eksperimen lokal (E001–E236) · 0 accepted (1 bersyarat: P8, R1 di putaran kedua sejak 15 Okt) · 7 rejected · 1 di ronde 2 (P2: berkas pengganti diunggah 30 Nov) · 1 ditarik (P17).** Angka di kotak ini
+adalah cuplikan; sumber otoritatif ada di `docs/WORKSTATE.md`, `docs/EXPERIMENT_INDEX.md` dan `lines/*/STATE.md`.
 
-- **Bertahan dari semua scrutiny (the cathedral):** eksperimen alami Jawa Barat · mekanisme
-  penguburan & horizon deteksi (laju Dwarapala/Sambisari/Kedulan) · segregasi spasial candi↔prasasti
-  (P17, konsentrasi court-zone **menguat ke 2.70×** pada inventaris 30-gunung penuh) · defisit survei
-  sebagai leverage terbesar · "inscription desert" 77% zona kosong.
-- **Diturunkan / dipensiunkan:** cascade multiplikatif (underdetermined — 3 faktor sudah cukup
-  men-Bracket data; hanya pedagogi, **bukan model tervalidasi, tanpa angka headline**) · VCS sebagai
-  mekanisme universal (ditolak global E039; valid hanya sebagai "volcanic informedness" lokal) ·
-  perangkap sirkular aDNA sebagai bukti positif (argumen absence-of-evidence, lemah).
-- **Self-refuted & dikoreksi:** metrik sentral P2 adalah artefak evaluasi (E217–E223); koreksinya
-  dikirim sebagai revisi (11 Agt 2026). Jarak "90–170 km" P7 adalah artefak inventaris (sebenarnya
-  33–53 km); notice koreksi preprint tertunda.
+- **Bertahan (per audit 1 Okt 2026; rincian di `docs/research_notes/OBJECTIVE_ANSWER_20261001.md` §2):** batas
+  ±400 M adalah onset prasasti Sanskerta, regional dan bertahap · masyarakat kompleks pra-400 terdokumentasi
+  (arkeologi pesisir, teks asing) · penguburan nyata di zona tertentu (koridor lahar Merapi: lantai abad ke-9 kini
+  ±2–7 m di bawah tanah) · artefak evaluasi P2 sebagai kontribusi metode · pelajaran negatif (E090 v7, C032, E224).
+- **Gugur sejak v5.0:** eksperimen alami Jawa Barat dalam bentuk skeleton · segregasi candi↔prasasti P17 (artefak
+  geocoding, C032; ditarik 2 Okt) · laju 4,4 mm/thn dan horizon deteksi sebagai klaim umum (C024) · "defisit
+  bertahan setelah kontrol survei" (E069 salah tanda, C023).
+- **Belum teruji:** apakah permukaan pra-400 yang terkubur itu berpenghuni (H1b); tanpa kandidat sejak uji meja
+  T0.
+- **Belum diperiksa ulang:** "inscription desert 77 %".
+- **Sudah diturunkan sebelum v5.0 (tetap berlaku):** cascade multiplikatif (hanya pedagogi, tanpa angka headline) ·
+  VCS sebagai mekanisme universal (ditolak global, E039) · kanal populasi sebagai bukti positif · jarak "90–170 km"
+  P7 (artefak inventaris; sebenarnya 33–53 km).
 
 ---
 

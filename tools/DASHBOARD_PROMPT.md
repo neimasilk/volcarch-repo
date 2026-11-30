@@ -11,7 +11,7 @@ Kamu melanjutkan pekerjaan pada **VOLCARCH Interactive Dashboard** — Streamlit
 ### Konteks Proyek
 - Repo: `volcarch-repo` — research project tentang volcanic taphonomic bias pada rekaman arkeologi Indonesia
 - Baca `CLAUDE.md` di root repo untuk aturan umum
-- Baca `docs/L1_CONSTITUTION.md` → `L2_STRATEGY.md` → `L3_EXECUTION.md` untuk konteks riset
+- Baca `docs/L1_CONSTITUTION.md` → `docs/WORKSTATE.md` untuk konteks riset (L2 dan L3 sudah diarsipkan di `docs/archive/superseded/`)
 
 ### Status Dashboard (2026-03-03)
 Dashboard **SUDAH BERFUNGSI**. Semua 4 tab verified via Playwright headless test.

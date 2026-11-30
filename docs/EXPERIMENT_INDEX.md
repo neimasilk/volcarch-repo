@@ -1,21 +1,20 @@
 # Experiment Index
 
-**Generated:** 2026-10-26 09:12
+**Generated:** 2026-11-30 11:30
 **Total:** 228 experiments
 **Regenerate:** `python tools/scan_experiments.py`
 
 ## Status Summary
 
-- **SUCCESS:** 138
-- **UNKNOWN:** 34
+- **SUCCESS:** 139
+- **UNKNOWN:** 33
 - **INFO NEG:** 16
-- **REVISIT:** 9
+- **REVISIT:** 10
 - **INCONCLUSIVE:** 5
 - **IN PROGRESS:** 4
 - **FAILED:** 4
 - **PARTIAL:** 4
 - **SUPERSEDED:** 2
-- **PRE-REGISTERED (DESI:** 2
 - **QUEUED:** 1
 - **BLOCKED (needs E001 :** 1
 - **READY TO RUN:** 1
@@ -26,6 +25,7 @@
 - **SCOPING — Phase 0 (p:** 1
 - **Phase 0 — corpus sec:** 1
 - **PRE-REGISTERED (deci:** 1
+- **PRE-REGISTERED (DESI:** 1
 
 ## By Line of Inquiry
 
@@ -272,7 +272,7 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 | E213 | Aggradation–Exposure Geomorphic Asymmetry | INCONCLUSIVE | 02_taphonomy | L1 | P7 | p=8e-9 |
 | E214 | Palynological / Charcoal Test of Pre-400 CE Human  | SUCCESS | 03_paleoenv |  |  |  |
 | E215 | Phytolith / Starch-Grain Test of Pre-400 CE Cultiv | SUCCESS | 03_paleoenv |  |  |  |
-| E216 | The Paleo-Ecological Interferometer | ? | 03_paleoenv |  |  |  |
+| E216 | The Paleo-Ecological Interferometer | REVISIT | 03_paleoenv |  |  |  |
 | E217 | MaxEnt Benchmark Across the Pseudo-Absence Ladder | PRE-REGISTERED (deci | 01_spatial |  | P2 |  |
 | E218 | Is the Evaluation Artefact Real, and What Drives I | ? | 01_spatial |  | P2 |  |
 | E219 | Does Background Design Change the Map Rather Than  | ? | 01_spatial |  | P2 |  |
@@ -290,7 +290,7 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 | E231 | what "coded" covers, how the six lists compare, an | SUCCESS | 04_language_text |  | P8 |  |
 | E232 | Affix-aware residue screen — Tolaki pilot (idea I- | PRE-REGISTERED (DESI | 04_language_text |  | P8 |  |
 | E233 | P23 validation against the editors' published tran | SUCCESS | 05_archival_nlp,04_language_text |  | P23 |  |
-| E234 | E216's assumptions checked against published value | PRE-REGISTERED (DESI | 03_paleoenv |  |  |  |
+| E234 | E216's assumptions checked against published value | SUCCESS | 03_paleoenv |  |  |  |
 | E235 | Elevation or volcanic setting? A band-by-band cont | INCONCLUSIVE | 01_spatial |  | P2 |  |
 | E236 | P2's real-data results on a cleaned presence set ( | SUCCESS | 01_spatial |  | P2 |  |
 
@@ -336,6 +336,7 @@ Experiments that failed or were inconclusive but could be revisited with new dat
 | E202 | DEM Depression Detection for Buried Arch | FAILED | *(check README)* |
 | E203 | Indonesian Genome Population Structure — | REVISIT | *(check README)* |
 | E213 | Aggradation–Exposure Geomorphic Asymmetr | INCONCLUSIVE | *(check README)* |
+| E216 | The Paleo-Ecological Interferometer | REVISIT | *(check README)* |
 | E224 | Does target-group background work once t | FAILED | *(check README)* |
 | E226 | T7 detection calibration (villages named | REVISIT | *(check README)* |
 | E235 | Elevation or volcanic setting? A band-by | INCONCLUSIVE | *(check README)* |

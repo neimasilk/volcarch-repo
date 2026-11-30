@@ -1,6 +1,14 @@
 # STATE — Line 02 TAPHONOMY
 
-**Updated:** 2026-10-19 (inbox item on E107 closed, C074) · **Temperature:** ⚠ WARM — public P1 record corrected; C024 audit still owed
+**Updated:** 2026-11-30 · **Temperature:** 🅿 H1b PARKED (decision K6) — C024 audit still owed before any P1 submission
+
+> **2026-11-30 — program direction decided (K6, PI; Mata Elang #20).** The program is records taphonomy. This line's
+> central question splits (L1 amendment): **H1a** — burial is real in specific zones (lahar corridors; 9th-c. floors now
+> ±2–7 m down) — stands. **H1b** — were the buried pre-400 surfaces inhabited? — is **parked**: untested, without a
+> candidate, and not movable from a desk. Unpark triggers: top of `docs/TRIGGER_MAP.md` (Liyangan lab sheets; a dated
+> section with depths; a field partner; toponym lists; a register hit).
+> **What stays owed here regardless:** the C024 audit of the burial-rate anchors (P1 is held until then) and the open
+> fixes of C025–C030. "The one job" below (WS-E) is otherwise complete for the withdrawn papers and moot for them.
 
 > **2026-10-02:** ✅ **P1 Zenodo correction notice live** (10.5281/zenodo.19081502, metadata edit 10:28 WIB; same DOI
 > and PDF). It withdraws the inverted E069 passage and downgrades the 4.4 mm/yr "Java-wide baseline" to a preliminary

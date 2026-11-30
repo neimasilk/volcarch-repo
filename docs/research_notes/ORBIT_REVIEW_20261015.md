@@ -95,7 +95,7 @@ ketujuh line, `papers/P23_sima_village_toponyms/README.md`, ledger kritik (C018,
 | K3 | dicatat di WORKSTATE §4 (P1 tetap ditahan sampai C024) |
 | K4 | definisi di `docs/SUBMISSION_INTEGRITY_GATE.md` G13 |
 | K5 | `papers/P23_sima_village_toponyms/README.md` (G16 dikonfirmasi; tidak ikut pengecualian C067) |
-| K6 | **terbuka — keputusan PI paling lambat 2026-11-15** (WORKSTATE §2) |
+| K6 | ~~terbuka — keputusan PI paling lambat 2026-11-15~~ → **✅ DIPUTUSKAN 2026-11-30: YA** (PI, "setuju semua", atas ME#20 M1). Program = tafonomi catatan; H1b diparkir dengan pemicu buka (`docs/TRIGGER_MAP.md`); amandemen di kepala `docs/L1_CONSTITUTION.md` |
 | K7 | `experiments/E232_affix_aware_residue_screen/` (DESIGN.md + README; status PRE-REGISTERED, belum dijalankan; langkah 0 = memperoleh Mead 1998, hdl:1911/19290, akses belum dicek); I-150 → EXPERIMENT; indeks diperbarui (224) |
 | K8 | tanggal di WORKSTATE §2, README P23, STATE 03/05 |
 | K9 | WORKSTATE §6 |

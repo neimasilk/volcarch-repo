@@ -1,6 +1,19 @@
 # STATE — Line 06 THESIS
 
-**Updated:** 2026-10-01 · **Temperature:** 🛑 FALLOW BY DESIGN — this is not a backlog to clear
+**Updated:** 2026-11-30 · **Temperature:** 🛑 FALLOW BY DESIGN — this is not a backlog to clear
+
+> **2026-11-30 — K6 decided; L1 amended; manifesto v5.1 (PI "setuju semua" on Mata Elang #20).**
+> - **Program = records taphonomy.** H1 is split; **H1b is parked** with unpark triggers (`docs/TRIGGER_MAP.md`, top).
+> - **L1:** an amendment block now heads `docs/L1_CONSTITUTION.md` (eight points; wording by Claude, **to be read by
+>   the PI**). It settles the amendments pending since 8 Jun, 11 Aug (D5) and 1 Oct (a–e).
+> - **Manifesto:** §3 replaced (the "survived" list had carried four withdrawn items, ledger C104); §1 "decisive test"
+>   and §2 priority 1 carry a ⚠ note and **wait for the PI's own rewrite**. His sentences were not changed.
+> - **[BRIDGE ← 03, E234, 2026-11-30]** The pollen leg of "low density before 400–600 CE" (H6) is thinner than recorded:
+>   no terrestrial record with an established 0–500 CE section exists for Central or East Java, and Dieng's record
+>   begins in a cleared state by its abstract (ledger C105, C106). The answer in §0 of the 1 Oct note does not change;
+>   the existing pollen records simply do not test the interior in either direction.
+> - **This line's only open task:** the PI rewrites manifesto §1–§2 when he has time. The synthesis itself becomes
+>   **Naskah B** (Indonesian, after P23), which is where the remaining question is put to archaeologists.
 
 > **2026-10-19 — inbox [BRIDGE ← orbit, C075/C074]:** layer **L4** (cosmological overwrite) loses its two computational
 > props. E130's "438 substrate words" are the 438 ABVD forms without a cognate-set number (the label was among the
@@ -56,7 +69,7 @@ Three independent gates all point the same way:
 
 | # | Item |
 |---|---|
-| 1 | **L1 amendment** — adopt "peradaban vulkanik" (character claim) into `docs/L1_CONSTITUTION.md`? Proposal has been sitting since 2026-06-08. This is cheap to decide and it makes the whole repo's framing honest. |
+| 1 | ~~L1 amendment~~ ✅ decided 2026-11-30 (K6); the PI still reads the amendment block's wording. |
 | 2 | **WS-B GO** — may the P0 reframe start before the three exposure actions are done? The Fable plan says **no**; the PI has not confirmed. |
 | 3 | **Masterpiece Phase 1 GO** + 4-AI consensus gate. |
 

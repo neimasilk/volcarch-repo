@@ -1,0 +1,15 @@
+points,core,name,archive,nearest_point,min_rsap_to_reach_km,rsap_hi_used_km,largest_published_rsap_km,reaches_at_hi,reaches_within_20km_zone_at_hi
+E216 points,J1,Dieng/Telaga Balekambang,crater_lake,Kedu,35.1,12,2.0,False,False
+E216 points,J2,Rawa Danau,lowland_swamp,Kedu,475.2,35,,False,False
+E216 points,J3,Teluk Banten,marine_estuarine,Kedu,461.8,600,,True,True
+E216 points,J4,Bandung Basin,lacustrine,Kedu,273.0,45,,False,False
+E216 points,J5,Situ Bayongbong,highland_lake,Kedu,246.7,10,2.0,False,False
+E216 points,J6,Marine Solo River,marine,Brantas,154.1,1200,,True,True
+E216 points,J7,Song Gupuh (Gunung Sewu karst),cave_alluvial,Kedu,78.3,12,,False,False
+corrected points,J1,Dieng/Telaga Balekambang,crater_lake,Borobudur,56.4,12,2.0,False,False
+corrected points,J2,Rawa Danau,lowland_swamp,Borobudur,500.2,35,,False,False
+corrected points,J3,Teluk Banten,marine_estuarine,Borobudur,487.1,600,,True,True
+corrected points,J4,Bandung Basin,lacustrine,Borobudur,297.8,45,,False,False
+corrected points,J5,Situ Bayongbong,highland_lake,Borobudur,271.1,10,2.0,False,False
+corrected points,J6,Marine Solo River,marine,Kediri,155.1,1200,,True,True
+corrected points,J7,Song Gupuh (Gunung Sewu karst),cave_alluvial,Prambanan,27.6,12,,False,True

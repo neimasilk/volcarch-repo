@@ -1,6 +1,15 @@
 # STATE — Line 07 CAREER & EXPOSURE
 
-**Updated:** 2026-10-05 · **Temperature:** 🟢 FIRST POSITIVE DECISION — P8 conditionally accepted; ledger otherwise clear
+**Updated:** 2026-11-30 · **Temperature:** ✅ NOTHING UNSENT — P2 replacement uploaded 30 Nov; P8 R1 in second review
+
+> **2026-11-30 (Mata Elang #20).** Both live manuscripts are with their journals. What exposure means next:
+> (1) the **DHQ pre-submission inquiry** for P23 — draft owed by Claude in line 05, sent by the PI; (2) **Naskah B**, the
+> Indonesian synthesis for a national zero-APC journal, after P23 — it is also how the open burial question reaches
+> the people who can test it; (3) one **in-person contact** nearby (BPK Wilayah XI, Trowulan; campus historians in
+> Malang) rather than a third cold email. The scarce resource is now the PI's writing hours: no date is promised to
+> anyone outside beyond the measured rate (November: eight sittings in four weeks).
+> Outside this repo: JISEBI accepted the PI's Papua Kokas NMT paper (19 Nov) — a KUM item for the career ledger.
+> PI's call, parked by him: a short courtesy note closing the loop with Verberne and Lamqaddam.
 
 > ## 🟢 2026-10-05 — P8 (*Oceanic Linguistics*) accepted pending revisions
 > Scorecard now: **0 final acceptances · 1 conditional (P8) · 7 rejected · 1 under review (P2) · 1 withdrawn (P17)**.
@@ -64,7 +73,7 @@ Original ME#19 forcing-function deadline: **~2026-06-24 — long passed.**
 |---|---|---|---|---|
 | 1 | ✅ **SENT 2026-08-11** — P17 correction note to the ArchCalc editor (queryId 162, verified landed) | `docs/correspondence/EMAIL_ARCHCALC_P17_CORRECTION_DRAFT_20260803.md` | 2026-08-03 | — |
 | 2 | **Send Verberne reply v4** (Leiden PhD — she asked 2 questions on 2026-06-08 and is waiting) | `docs/correspondence/EMAIL_VERBERNE_REPLY_DRAFT_20260609.md` | 2026-06-09 | **~63 · 🅿 PARKED 2026-08-11** |
-| 3 | ✅ **PUBLISHED 2026-08-11** — D1 (CARJ) `10.5281/zenodo.21882007` · D2 (Mini-NusaRC) `10.5281/zenodo.21882247` | `docs/ZENODO_UPLOAD_GUIDE_20260610.md` | 2026-06-10 | — |
+| 3 | ✅ **PUBLISHED 2026-08-11** — D1 (CARJ) `10.5281/zenodo.21882007` · D2 (Mini-NusaRC) `10.5281/zenodo.21882247` | `docs/archive/superseded/ZENODO_UPLOAD_GUIDE_20260610.md` | 2026-06-10 | — |
 | 4 | **Post the P7 preprint correction notice** — 🅿 **PARKED 2026-08-11** | `docs/correspondence/EMAIL_AUTHOREA_SUPPORT_P7_CORRECTION_DRAFT_20260811.md` | defect known 2026-06-04 | **~68** |
 | 5 | **Send Lamqaddam reply** (UvA — he offered a BPI Dosen support letter and funding scouting) | `docs/correspondence/EMAIL_LAMQADDAM_REPLY_DRAFT_20260423.md` | 2026-04-23 | **~110 · 🅿 PARKED 2026-08-11** |
 

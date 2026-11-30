@@ -35,9 +35,9 @@ LIVE_TARGETS = {
 
 # Historical/dated claims: printed for visibility, never block.
 HISTORICAL_TARGETS = {
-    "docs/L2_STRATEGY.md": r"(\d+)\s+experiments",
-    "docs/L3_EXECUTION.md": r"(\d+)-experiment",
-    "docs/EVAL.md": r"Across\s+(\d+)\s+experiments",
+    "docs/archive/superseded/L2_STRATEGY.md": r"(\d+)\s+experiments",
+    "docs/archive/superseded/L3_EXECUTION.md": r"(\d+)-experiment",
+    "docs/archive/superseded/EVAL.md": r"Across\s+(\d+)\s+experiments",
     "docs/L1_CONSTITUTION.md": r"(\d+)\s+experiments\s+depend",
 }
 

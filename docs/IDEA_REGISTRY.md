@@ -8,7 +8,9 @@
 - Update `docs/TRIGGER_MAP.md` when blockers change
 - Tag serendipitous cross-paper discoveries in JOURNAL: `[BRIDGE → PY, I-NNN]`
 
-**Last updated:** 2026-03-16
+**Last updated:** 2026-10-20 (I-155–I-158). *Header corrected 2026-11-30: it had read 2026-03-16 while entries ran to
+October. Status of the READY/TESTABLE tables has not been re-audited since March (ledger C015); check an idea against
+the ledger before opening it.*
 
 ---
 

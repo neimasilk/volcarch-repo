@@ -1,0 +1,228 @@
+{
+  "inputs_file": "inputs.json",
+  "inputs_version": "v0 - E216's own values (written 2026-11-30 before any agent result was read)",
+  "R0_pass": true,
+  "grid_points_per_cell": 81,
+  "E216_prereg_outcome_unchanged": "OUTCOME-3",
+  "H1_rule": "HOLDS when network P < 0.90 at every grid point under both U and C4 (DESIGN 6.2)",
+  "H1_holds": false,
+  "headline_cells (E216 cores, E216 points, zone 20 km)": {
+    "E216 | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "U | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1852,
+      "p_at_mid": 0.0257,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "C2 | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1852,
+      "p_at_mid": 0.0176,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "C4 | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1481,
+      "p_at_mid": 0.0076,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "H | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1481,
+      "p_at_mid": 0.0155,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "W0 | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1111,
+      "p_at_mid": 0.0104,
+      "p_min": 0.0,
+      "p_max": 0.9997
+    },
+    "W0H | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.037,
+      "p_at_mid": 0.0052,
+      "p_min": 0.0,
+      "p_max": 0.9825
+    },
+    "UJ6 | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1852,
+      "p_at_mid": 0.0308,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "W0J6 | floor | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.1481,
+      "p_at_mid": 0.0155,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "E216 | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "U | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "C2 | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "C4 | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "H | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "W0 | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "W0H | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "UJ6 | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "W0J6 | floor | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "E216 | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "U | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.7407,
+      "p_at_mid": 1.0,
+      "p_min": 0.0001,
+      "p_max": 1.0
+    },
+    "C2 | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.7037,
+      "p_at_mid": 1.0,
+      "p_min": 0.0001,
+      "p_max": 1.0
+    },
+    "C4 | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.7037,
+      "p_at_mid": 1.0,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "H | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.7037,
+      "p_at_mid": 1.0,
+      "p_min": 0.0001,
+      "p_max": 1.0
+    },
+    "W0 | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.6667,
+      "p_at_mid": 0.999,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "W0H | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.5185,
+      "p_at_mid": 0.9687,
+      "p_min": 0.0,
+      "p_max": 1.0
+    },
+    "UJ6 | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.7407,
+      "p_at_mid": 1.0,
+      "p_min": 0.0001,
+      "p_max": 1.0
+    },
+    "W0J6 | central | A (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.7037,
+      "p_at_mid": 1.0,
+      "p_min": 0.0001,
+      "p_max": 1.0
+    },
+    "E216 | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "U | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "C2 | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "C4 | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "H | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "W0 | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "W0H | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "UJ6 | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    },
+    "W0J6 | central | B (E216 coupling)": {
+      "share_grid_p_ge_0.90": 0.0,
+      "p_at_mid": 0.0,
+      "p_min": 0.0,
+      "p_max": 0.0
+    }
+  },
+  "note": "W0 and W0H are post hoc scenarios, reported beside the pre-registered ones and not used for H1."
+}

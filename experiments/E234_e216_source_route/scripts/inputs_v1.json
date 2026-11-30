@@ -1,0 +1,143 @@
+{
+  "version": "v1 - published ranges and corrections from phases 2-3 (2026-11-30, both searchers in); every change names its register row",
+  "note": "Rule (DESIGN 4, R2): the grid spans the union of E216's range and the published range; a parameter with no source takes E216's range x0.5 to x2. Mid values are E216's.",
+  "grid": {
+    "rpp_nap": [
+      2.0,
+      3.0,
+      4.1
+    ],
+    "threshold": [
+      0.075,
+      0.175,
+      0.4
+    ],
+    "alpha": [
+      0.2,
+      0.55,
+      1.0
+    ]
+  },
+  "grid_sources": {
+    "rpp_nap": "M01 PARTLY: E216 2.0-4.0; savanna Poaceae/Cyperaceae 2.03 against arboreal 0.50-0.99, ratio 2.0-4.1 (Duffin & Bunting 2008, abstract, subtropical). Tropical forest studies report tree taxa above and below Poaceae without a usable ratio, so the low end is not widened numerically.",
+    "threshold": "D01 NO SOURCE: no published percentage-point threshold found; E216 0.15-0.20 widened x0.5 to x2.",
+    "alpha": "M02 NO SOURCE: no published local weight; E216 0.4-0.7 widened x0.5 to x2 and capped at 1.0 (a weight)."
+  },
+  "mid": {
+    "rpp_nap": 3.0,
+    "threshold": 0.175,
+    "alpha": 0.55
+  },
+  "rsap_km": {
+    "J1": {
+      "lo": 0.5,
+      "mid": 8,
+      "hi": 12
+    },
+    "J5": {
+      "lo": 0.5,
+      "mid": 7,
+      "hi": 10
+    },
+    "J2": {
+      "lo": 14,
+      "mid": 25,
+      "hi": 35
+    },
+    "J4": {
+      "lo": 14,
+      "mid": 35,
+      "hi": 45
+    },
+    "J7": {
+      "lo": 1.5,
+      "mid": 4,
+      "hi": 12
+    },
+    "J3": {
+      "lo": 50,
+      "mid": 200,
+      "hi": 600
+    },
+    "J6": {
+      "lo": 100,
+      "mid": 400,
+      "hi": 1200
+    }
+  },
+  "rsap_sources": "S01: published source areas for small basins are 0.5-0.9 km (savanna 600-900 m; subtropical China about 500 m; abstracts) and 2 km or less for lakes of 50-250 m radius (Gaillard et al. 2008, temperate simulation); basins over 500 m radius represent an area larger than 25 x 25 km (radius-equivalent about 14 km). No published radius for cave or marine archives: E216's range x0.5 to x2.",
+  "published_rsap_max_km": {
+    "crater_lake": 2.0,
+    "highland_lake": 2.0
+  },
+  "core_overrides": {
+    "J6": {
+      "lat": -6.497,
+      "lon": 112.475
+    },
+    "J2": {
+      "elevation_m": 192
+    }
+  },
+  "core_override_sources": "I04: J6 Java1609-30 at -6.49714, 112.47536 (PANGAEA record; E216 has 112.00); J2 Rawa Danau reserve at 192 m (Yulianto et al. 2005; E216 has 0). Other positions differ between sources and are left as in E216.",
+  "core_sets": {
+    "records with a dated 0-500 CE section (J2, J6, Situ Ciharus)": [
+      "J1",
+      "J3",
+      "J4",
+      "J5",
+      "J7"
+    ],
+    "the same plus J1, whose sources conflict (J1, J2, J6, Situ Ciharus)": [
+      "J3",
+      "J4",
+      "J5",
+      "J7"
+    ]
+  },
+  "core_set_sources": "I03: J2 nine AMS dates (Yulianto et al. 2005) and a date of 1810 BP in the database sheet; J6 last c. 3500 years; J1 basal date 1340 BP by the paper's abstract, while the database sheet lists ten dates with inversions (1450 and 1600 BP among them); J3 dated section = last few centuries; J4 published record ends 5,006 cal BP; J5 youngest date 3265 BP with the section above undated; J7 is a faunal cave record without pollen.",
+  "added_cores": [
+    {
+      "id": "N1",
+      "name": "Situ Ciharus (Stuijts; not in E216)",
+      "archive": "highland_lake",
+      "lat": -7.18,
+      "lon": 107.8,
+      "elevation_m": 1525,
+      "rsap": {
+        "lo": 0.5,
+        "mid": 7,
+        "hi": 10
+      }
+    }
+  ],
+  "corrected_points": {
+    "Borobudur": [
+      -7.608,
+      110.204
+    ],
+    "Prambanan": [
+      -7.752,
+      110.492
+    ],
+    "Kediri": [
+      -7.8111,
+      112.0047
+    ]
+  },
+  "corrected_point_sources": "I06, I07: gazetteer coordinates (Wikipedia entries, accessed 2026-11-30).",
+  "per_person_ha": {
+    "A-sawah (published, indirect)": {
+      "lo": 0.05,
+      "mid": 0.175,
+      "hi": 0.3
+    },
+    "A-swidden incl. fallow (published)": {
+      "lo": 1.8,
+      "mid": 3.3,
+      "hi": 5.0
+    }
+  },
+  "per_person_sources": "E01: sawah per person in 19th-century Java about 0.05-0.3 ha (axis range of a figure in van Zanden 2012; indirect; the mid is the midpoint). Swidden including fallow: at most 56 persons/km2 = at least 1.8 ha/person (FAO review citing Ruthenberg 1980); 20-30 persons/km2 = 3.3-5 ha/person (Reid 1988 via Scott 2009; secondary). Fallow is regrowth, not open land, so the swidden figures are an upper bound on open land.",
+  "added_core_sources": "I01: Situ Ciharus, West Java highlands, six dates 910-8860 BP including 1720 BP at an uncertain depth (Indo-Pacific Pollen Database sheet; level A; position approximate). Added to the reduced core sets only; E216's seven stay as they are."
+}

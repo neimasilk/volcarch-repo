@@ -1,3 +1,10 @@
+> ⚠ **HISTORICAL — written 2026-03-07; not the project's current position. Do not cite.**
+> The "11 independent channels" architecture below is withdrawn as an argument: the channels share corpora and site
+> inventories and are correlated (rule F9, 2026-06-10), and the October 2026 audit withdrew or downgraded key results
+> in several of them (`docs/CRITIQUE_LEDGER.md` C023–C043, C074–C075). Program direction since 2026-11-30: records
+> taphonomy (`docs/L1_CONSTITUTION.md`, amendment block). Current assessment of the original question:
+> `docs/research_notes/OBJECTIVE_ANSWER_20261001.md`. This file is kept as the record of the March design.
+
 # VOLCARCH — MASTER EVIDENCE MAP v1.0
 # Pre-Hindu Nusantaran Civilization:
 # 11 Independent Evidential Channels

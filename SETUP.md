@@ -142,6 +142,6 @@ See `CLAUDE.md` for full repo structure and rules.
 
 Quick orientation:
 - `docs/L1_CONSTITUTION.md` — why this project exists
-- `docs/L2_STRATEGY.md` — current phase and active papers
-- `docs/L3_EXECUTION.md` — what to work on now
+- `docs/WORKSTATE.md` — current state of every line and paper (the dashboard)
+- `lines/README.md` — the lines of inquiry; each `lines/<nn>_*/STATE.md` says what to work on now
 - `docs/JOURNAL.md` — research log (append-only)

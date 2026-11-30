@@ -1,0 +1,61 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "check": "OUTCOME label",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.p_net_floor_A",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.p_net_floor_B",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.p_net_central_A",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.p_net_central_B",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.n_cores_covering_heartland",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.cores_covering_heartland",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.n_cores_resolving_heartland",
+      "ok": true
+    },
+    {
+      "check": "OUTCOME stats.cores_resolving_heartland",
+      "ok": true
+    },
+    {
+      "check": "corner table (4 rows, all columns)",
+      "ok": true
+    },
+    {
+      "check": "sweep: network summary",
+      "ok": true
+    },
+    {
+      "check": "sweep: corner summary",
+      "ok": true
+    },
+    {
+      "check": "detection probability table (28 rows, all columns)",
+      "ok": true
+    },
+    {
+      "check": "mirror of E216 allocation (108 grid points, max |diff| = 0.00e+00)",
+      "ok": true
+    }
+  ]
+}

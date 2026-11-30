@@ -1,7 +1,37 @@
 # L1: CONSTITUTION (UUD)
 
 **Status:** STABLE — This document changes only if core assumptions are proven wrong.
-**Last updated:** 2026-06-08 (§1 core thesis amended → *peradaban vulkanik* character framing, per PI + E214/E215; see `docs/research_notes/L1_AMENDMENT_PROPOSAL_2026_06_08.md`). Prior: 2026-03-20 (falsification criteria).
+
+> ## Amendment 2026-11-30 — program direction (decision K6)
+>
+> **Decided by the PI on 2026-11-30** (Mata Elang #20, M1; proposed 2026-10-15 as K6). **Wording by Claude, to be read
+> by the PI.** Where the body below conflicts with this block, this block governs; the body is kept as the record.
+>
+> 1. **Program.** The program is **records taphonomy**: measuring, with computational methods, how records
+>    (inscriptions, excavation reports, databases, colonial archives, find reports, model evaluations) filter and
+>    distort knowledge of pre-modern Nusantara. Predicting buried sites (§1 item 1) and testing volcanic drivers of
+>    political change (§1 item 3) are no longer program goals.
+> 2. **H1 is split.** **H1a** (geological): in specific zones — lahar and fluvial corridors of the Merapi ring plain,
+>    proximal Sindoro — surfaces older than the 9th century lie metres below ground. Supported by superposition.
+>    **H1b** (archaeological): those buried pre-400 CE surfaces were inhabited. **Untested, without a candidate case,
+>    and PARKED.** Unpark triggers: `docs/TRIGGER_MAP.md` (top).
+> 3. **Scope is Java's volcanic interior, not "Nusantara".** Burial claims are made for Central and East Java only
+>    (ledger C006).
+> 4. **§4 Empirical anchors.** The rates are depth ÷ assumed monument age and vary by about an order of magnitude
+>    between settings. "Java-wide" and the 4.4 mm/yr mean are withdrawn as general claims (ledger C024).
+> 5. **§9 "Within-island control".** Not HOLDS: the West Java comparison is confounded (coast vs interior, trade
+>    nodes) and three of its four arms were factually wrong. It is not a criterion any more.
+> 6. **H2 (Kutai).** Kutai's primacy is epigraphic, not shown to be political, and not an effect of volcanic
+>    preservation: the onset of stone inscriptions is regional and staged across Southeast Asia.
+> 7. **Coastal submersion** is not supported regionally for 0–400 CE (sea level at or above present; deltas
+>    prograding). The opposite mechanism, burial of coastal sites behind advancing shorelines, is unassessed.
+> 8. **The character claim ("peradaban vulkanik")** gets one operational falsifier: detection calibration (T7) —
+>    how often villages named in 8th–10th c. charters are also recorded archaeologically. Designed (E226), parked for
+>    want of toponym lists; until it runs, the character claim is a hypothesis, not a finding.
+>
+> Sources: `docs/research_notes/OBJECTIVE_ANSWER_20261001.md` §1, §4, §7 · `docs/research_notes/MATA_ELANG_20_2026_11_30.md`.
+
+**Last updated:** 2026-11-30 (amendment block above). Prior: 2026-06-08 (§1 core thesis amended → *peradaban vulkanik* character framing, per PI + E214/E215; see `docs/research_notes/L1_AMENDMENT_PROPOSAL_2026_06_08.md`). Prior: 2026-03-20 (falsification criteria).
 
 ---
 

@@ -28,13 +28,16 @@ costs two files, not a migration.
 
 | # | Line | Question | Papers | Exp | State |
 |---|---|---|---|---|---|
-| **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 80 | 🟠 P2 REVISIONS REQUESTED (JCAA round 2, 2026-10-19; due 16 Nov); E235 run; **E236 (26 Oct): on cleaned presences the design gain partly survives — central claim to be reframed**; P17 withdrawn; P11 parked |
-| **02** | [`02_taphonomy`](02_taphonomy/) | Does volcanism actually destroy or hide the record? | P1, D2, ~~P7~~, ~~P3~~ | 47 | ⚠ carrying an unrepaired data defect |
-| **03** | [`03_paleoenv`](03_paleoenv/) | Can a paleo-environmental measurement *falsify* the thesis? | (E216 → VHA) | 4 | 🧊 co-author gate; E234 = route-S design (pre-registered 10-19, not run) |
-| **04** | [`04_language_text`](04_language_text/) | What do language and texts preserve of the substrate? | P8, P9, ~~P5~~, P19, ~~P16~~ | 69 | 🟢 P8 R1 submitted 2026-10-15 (second review round); P5 parked 2026-10-15; E232 designed |
-| **05** | [`05_archival_nlp`](05_archival_nlp/) | What do colonial archives record, and can NLP extract it? | D1, P21, **D4 NusaTemu** (+ HKI product) | 17 | 🔧 tooling done, pipeline unrun |
-| **06** | [`06_thesis`](06_thesis/) | The original question. Synthesis. | P0/MASTERPIECE, P18 | 30 | 🛑 **fallow — subtract-only** |
-| **07** | [`07_career`](07_career/) | PhD, funding, exposure, HKI. *Not a research line.* | — | 0 | ✅ exposure ledger **empty** (2026-08-11) |
+| **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 80 | 🟢 P2 with JCAA (round 2; replacement uploaded 2026-11-30) |
+| **02** | [`02_taphonomy`](02_taphonomy/) | Does volcanism actually destroy or hide the record? | P1, D2, ~~P7~~, ~~P3~~ | 47 | 🅿 H1b parked (K6); C024 audit owed before P1 |
+| **03** | [`03_paleoenv`](03_paleoenv/) | Can a paleo-environmental measurement *falsify* the thesis? | ~~(E216 → VHA)~~ | 4 | 🅿 E216 parked 2026-11-30 after E234 withdrew its headline; E214 re-read owed |
+| **04** | [`04_language_text`](04_language_text/) | What do language and texts preserve of the substrate? | P8, P9, ~~P5~~, P19, ~~P16~~ | 69 | 🟢 P8 R1 in second review; E232 designed |
+| **05** | [`05_archival_nlp`](05_archival_nlp/) | What do archives and inscriptions record, and can NLP extract it? | **P23**, D1, **D4 NusaTemu**, P21 (+ HKI product) | 17 | 📝 P23 drafting; E225 phase 2 next |
+| **06** | [`06_thesis`](06_thesis/) | The original question. Synthesis. | P0/MASTERPIECE, P18, Naskah B | 30 | 🛑 **fallow — subtract-only**; L1 amended, manifesto v5.1 |
+| **07** | [`07_career`](07_career/) | PhD, funding, exposure, HKI. *Not a research line.* | — | 0 | ✅ nothing unsent; waiting on journals |
+
+**Program direction (PI, 2026-11-30, K6): records taphonomy.** Lines 01, 04 and 05 carry it; line 02's burial question
+(H1b) is parked with unpark triggers in `docs/TRIGGER_MAP.md`. Live status of each line: its `STATE.md`.
 
 Strikethrough = discontinued or parked; the folder and its record stay.
 **All 228 local experiments are mapped** (E001–E236; 8 numbers never created: E021, E045–E047,

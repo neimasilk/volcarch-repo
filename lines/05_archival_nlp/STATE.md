@@ -1,5 +1,19 @@
 # STATE — Line 05 ARCHIVAL NLP
 
+> **2026-11-30 — program direction decided (K6, PI; Mata Elang #20): records taphonomy. This line now carries the
+> program.** Order of work:
+> 1. **Claude (no PI needed):** P23 dataset follow-ups of 19 Oct (normalised-name column; the 9 known rows; re-check of
+>    the three error formulas; appendix table). **DHQ pre-submission inquiry:** frame drafted 30 Nov
+>    (`docs/correspondence/EMAIL_DHQ_P23_INQUIRY_DRAFT_20261130.md`); the paragraph describing the article is the
+>    PI's to write (DHQ's AI policy; G16), then he sends.
+> 2. **PI:** P23 prose (G16), budgeted at ≤ 8 sittings. If DHQ answers no, or not at all within 14 days, the venue is
+>    re-opened (survey to include hybrid journals with a free subscription route) and Naskah B moves ahead.
+> 3. **E225 phase 2** — its own pre-registration (schema fixes, de-duplication, OCR, coverage check) — is now
+>    unblocked: it is the program's register instrument and the manifesto's channel 2a. After item 1.
+> 4. **D4 NusaTemu** stays the slow track. E226 (T7) stays parked for want of toponym lists.
+>
+> Decided 9 Nov (PI): P23's G10 goes by route S, no new email to a reader; T5/VEGAN parked.
+
 > **2026-10-22 — Nastiti follow-up SENT 09:16 WIB** (orbit; PI "Kirim sekarang"): reply in the 2 Oct thread, text of
 > `docs/correspondence/FOLLOWUP_DRAFTS_20261023.md` §1 unchanged, the same village list re-attached (`papers/P23_sima_village_toponyms/data/daftar_desa_prasasti_abad8-10_v20261002.xlsx`).
 > No answer before it (mailbox incl. spam checked 09:06). **Clock:** G10 route S for P23 opens **5 Nov** (14 days) if she
@@ -61,41 +75,9 @@
 > **2026-10-15 — orbit agenda 2026-10-15, PI "setuju default, K6 nanti saya putuskan"; `docs/research_notes/ORBIT_REVIEW_20261015.md` §5.** P23 is the only manuscript in drafting (G13; DHQ, deadline 2027-01-15); **G16 applies — the PI
 > writes the prose** (K5). Nastiti follow-up **23 Oct** if silent; **6 Nov** fallback → Griffiths/DHARMA or a UGM epigrapher (K8).
 >
-> **2026-10-02 (afternoon) — P23 opened** (`papers/P23_sima_village_toponyms/`): resource/method paper on the
-> 266-village frame, target **DHQ**. Core missing piece: an epigrapher validates a random sample (the two coders
-> were LLM agents). Reader asked: Dr Titi Surti Nastiti (BRIN), 13:55, with the list attached; also asked for the
-> Kusen/Resiyani toponym lists (= E226 unpark). Follow up ≈ 23 Oct. Submission blocked by SIG G13 for now.
-
-> **2026-10-02 (late morning) — E226 PARKED (REVISIT).** Frame done (266 villages, 170 Kedu/Prambanan, κ 0.90).
-> Register frozen: 1 qualifying settlement (Liyangan) + 9 unclear within web reach. **I2 = 0, I1 = 11/170** → |G| far
-> below the pre-registered 30; step 4 not run (would manufacture an "uninformative" verdict from small n). Unpark:
-> Kusen 1990/91 or Resiyani 2010 toponym lists (Nastiti / Griffiths / UGM), or a domain expert coding I1 for ≥30
-> villages. Reusable now: `results/t7_village_frame.csv`.
-
-> **2026-10-02 — E226 (T7) opened** (`experiments/E226_t7_detection_calibration/`). Pre-registration
-> `DESIGN.md` frozen and pushed before any register or matching. Step 1a done: 595 village-noun occurrences in
-> 73 of 111 inscriptions (the desk scan's 440 missed the *banuA/banva* spellings). Two blind coders + a blind
-> settlement-register agent running. Desa gazetteer (Kepmendagri 2025, 3,802 desa) in
-> `data/processed/gazetteer/`. **PI: fill N_ref and m in DESIGN §5 before step 4.**
-
-> **2026-10-01 (16:57, not evening) — downstream audit (`docs/research_notes/DOWNSTREAM_AUDIT_C023_C032_20261001.md`; ledger C039–C043):** this line's E098 carry correction notes; headline statuses changed in the index. Do not cite their old headline numbers.
-
-> **2026-10-01 afternoon:** **T7** (detection calibration from DHARMA village names) is now proposed as this
-> line's next experiment, ahead of T2.
-> - Design draft: `docs/drafts/T7_DETECTION_CALIBRATION_DESIGN_DRAFT_20261001.md`.
-> - Denominator in hand: 111 dated 8th–10th c. inscriptions, about 150–200 village names, mostly Kedu and
->   Prambanan.
-> - Numerator: no dated settlement register exists. E129 is not one (C036).
-> - It gets an E-number (E226) after PI approval. Desk scan: `docs/research_notes/DESK_TESTS_T0_T4_T7_20261001.md`.
-
-> **2026-10-01 inbox (orbit re-entry):** (a) E225 added to `LINE_MAP` (it was unmapped). (b) The re-entry
-> synthesis recommends **T2 — a register of chance archaeological finds at depth** (sand mining, wells,
-> foundations; Liangan, Kedulan, Kimpulan and Wonoboyo were all found this way) as the next experiment:
-> a natural extension of E225's gray-literature corpus plus Indonesian news archives, and the PI's NLP
-> strength. It needs a pre-registered design with a written kill criterion before any mining (`docs/research_notes/OBJECTIVE_ANSWER_20261001.md` §5).
-> (c) `.env` now holds a `DEEPSEEK_API` key, so E225's ≤$10 extraction budget is unblocked. (d) E211 smoke
-> test still pending (not run this session). (e) ✅ Reconciled 2026-10-01: the Phase-1 keyword outputs exist
-> (`results/E211_voc_mentions/`, 33,930 mentions); "Current position" below now says so.
+> Older blocks (1–2 Oct 2026: P23 opened, E226 opened and parked, the T7 and T2 proposals) are in
+> `docs/archive/line_states/05_archival_nlp_STATE_20261130.md`. E226's unpark conditions: Kusen 1990/91 or Resiyani
+> 2010 toponym lists, or identifications for ≥ 30 villages (`experiments/E226_t7_detection_calibration/README.md`).
 
 ---
 

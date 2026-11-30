@@ -1,5 +1,10 @@
 # E216 — Submission Checklist
 
+> **🅿 2026-11-30 — E216 is PARKED (PI), with E234 as its closing record; nothing below is to be executed.** The gate
+> "co-author secured ← BLOCKS everything" is also superseded: line 03 rule 2 now reads "domain review by route H (a
+> palynologist reads — sought, never waited for) or route S (claims checked against published sources, as in E234)".
+> Unpark conditions: `README.md`, correction block.
+
 **Purpose:** separate what Sonnet/Claude can execute autonomously from what requires
 Pak Amien's action or judgment, so nothing gets silently skipped or silently attempted
 without authorization. Per `docs/research_notes/FABLE_STRATEGIC_PLAN_20260707.md` WS-A.
