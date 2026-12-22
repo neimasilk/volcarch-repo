@@ -1,6 +1,7 @@
 """E237 step 4: quote guard, the fixed rules of DESIGN §3, de-duplication; writes the candidate lists for the hand check.
 
-usage: python -X utf8 04_verify_classify.py
+usage: python -X utf8 04_verify_classify.py [--passes 1|2|12] [--out DIR]
+       A4: pass 1 = DeepSeek (results/llm_raw), pass 2 = GLM (results/llm_raw_glm); the register uses 12 (the default)
 in:    results/llm_raw/*.json (not *.truncated), data/raw/e225_corpus/text_e237/*.json, results/text_log.csv
 out:   results/e237_records.csv        every extracted record with its flags and the reason for its class
        results/candidates_pre400.csv   distinct radiometric dates, Indonesian (or country unclear), young end before
@@ -27,7 +28,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 TXT_DIR = REPO / "data/raw/e225_corpus/text_e237"
-RAW = HERE / "results" / "llm_raw"
+PASSES = sys.argv[sys.argv.index("--passes") + 1] if "--passes" in sys.argv else "12"
+RAWS = [(p, HERE / "results" / d) for p, d in (("1", "llm_raw"), ("2", "llm_raw_glm")) if p in PASSES]
 RADIOMETRIC = re.compile(r"c\s*-?\s*14|14\s*c|radio|karbon|carbon|\bams\b|\btl\b|thermo|termo|osl|lumin|u-?series|uranium|u-th|th/u", re.I)
 OTHER_LAB = re.compile(r"\besr\b|ar\s*-?\s*/?\s*ar|k\s*-?\s*/?\s*ar|fission|paleomag|amino", re.I)
 INDONESIA = re.compile(r"indonesia", re.I)
@@ -140,7 +142,7 @@ def main():
     readable = {Path(r["file"]).stem for r in csv.DictReader((HERE / "results" / "text_log.csv").open(encoding="utf-8")) if r["readable"] == "1"}
     texts, texts_an = {}, {}
     rows, unparsed = [], []
-    for raw in sorted(RAW.glob("*.json")):
+    for llm_pass, raw in [(p, x) for p, d in RAWS for x in sorted(d.glob("*.json"))]:
         stem, chunk = raw.stem.split("__")
         try:
             data = json.loads(raw.read_text(encoding="utf-8"))
@@ -179,7 +181,7 @@ def main():
             arch = rec.get("context_is_archaeological") in (True, "true", "True")
             window = "" if interval is None else ("yes" if interval[1] >= -800 and interval[0] <= 600 else "no")
             rows.append({
-                "doc": stem, "chunk": chunk, "site": rec.get("site"), "country": country, "indonesia": indo,
+                "doc": stem, "chunk": chunk, "llm_pass": llm_pass, "site": rec.get("site"), "country": country, "indonesia": indo,
                 "admin_location": rec.get("admin_location"), "coordinates_as_stated": rec.get("coordinates_as_stated"),
                 "method": rec.get("method"), "lab_code": rec.get("lab_code"), "lab_code_norm": norm_code(rec.get("lab_code")),
                 "age_value": rec.get("age_value"), "age_error": rec.get("age_error"), "age_unit": rec.get("age_unit"),
@@ -213,7 +215,7 @@ def main():
         own = [r for r in rs if str(r["own_or_cited"]).lower() == "own"]
         first = (own or rs)[0]
         cand.append({**first, "dedup_key": "|".join(k), "n_mentions": len(rs), "docs": " ".join(sorted({r["doc"] for r in rs})),
-                     "any_own": int(bool(own))})
+                     "any_own": int(bool(own)), "passes": "".join(sorted({r["llm_pass"] for r in rs}))})
     cand.sort(key=lambda r: (str(r["site"]).lower(), str(r["lab_code_norm"])))
 
     def lev1(a, b):  # edit distance exactly 1 (one substitution, insertion or deletion)
@@ -244,7 +246,8 @@ def main():
             for i, a in enumerate(codes) for b in codes[i + 1:] if lev1(a, b)]
     near.sort(key=lambda x: (-x["same_age"], -x["inserted_digit"], x["code_a"]))
 
-    out = HERE / "results"
+    out = Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else HERE / "results"
+    out.mkdir(parents=True, exist_ok=True)
     unmatched = [r for r in rows if not r["verified"] and r["radiometric"] == "yes" and r["pre400"] == "yes"
                  and r["archaeological"] and r["indonesia"] != "no"]
     for name, data in (("e237_records.csv", rows), ("candidates_pre400.csv", cand), ("near_duplicate_codes.csv", near),
@@ -255,7 +258,7 @@ def main():
             w.writerows(data)
     radio = [r for r in rows if r["verified"] and r["radiometric"] == "yes"]
     summary = {
-        "documents_readable": len(readable), "documents_with_output": len(texts), "llm_files_unparsed": unparsed,
+        "passes": PASSES, "documents_readable": len(readable), "documents_with_output": len(texts), "llm_files_unparsed": unparsed,
         "records_extracted": len(rows), "records_failing_guard": sum(1 for r in rows if not r["verified"]),
         "verified_radiometric": len(radio),
         "verified_radiometric_indonesia_or_unclear": sum(1 for r in radio if r["indonesia"] != "no"),

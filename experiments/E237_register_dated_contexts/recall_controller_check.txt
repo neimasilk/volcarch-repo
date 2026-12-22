@@ -1,0 +1,10 @@
+# E237 recall: the controller's check of the readers' class A rows (Claude, 2026-12-22), made before any comparison with pipeline output.
+# 156 class A rows; 8 outside Indonesia (R008 R010 R011 Thailand; R178 R179 Vietnam; R288 R292 R294 Philippines) leave the denominator: 148.
+# Of the 148, 134 quotes were found in the page text. The other 14 are table or figure rows: 9 have their number in the text of the stated
+# page (R015 R018 R020 R116 R117 R118 R119 R216 R218); 5 exist only in a figure and were read on the page image by the controller:
+# R046 R047 (amerta_3166 p15) and R109 R110 R111 (berkalaarkeologi_4175 p6; labels small, legible as listed).
+# None was removed. Class A was kept literally: the article names a method, or prints an error, a code or cal BP.
+#
+# "soft": the age rests on several methods together, or is a summary age of a culture or area, not one result. They stay in the
+# denominator; recall is also reported without them.
+soft: R001 R006 R130 R138 R152 R153 R154 R155 R274 R365
