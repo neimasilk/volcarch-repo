@@ -2,13 +2,13 @@
 
 > **2026-12-22 — roadmap of Mata Elang #21; E237 is this line's work, one step at a time.**
 > (`docs/research_notes/MATA_ELANG_21_2026_12_22.md` §4; the 30 Nov narrative is in `docs/JOURNAL.md`.)
-> - **Step 1, preparation — in progress.** 1,546 of 1,676 records have a PDF. Text for all but the last scans; OCR is
->   running in the background. When it ends: `python -X utf8 02_text_ocr.py` (no `--shard`) writes the full `text_log.csv`.
+> - **Step 1, preparation — ✅ done 22 Dec.** 1,546 of 1,676 records have a PDF; 1,366 readable (386 by OCR), 0 errors. The
+>   180 unreadable ones are covers and front matter; every article with a PDF is readable. `results/text_log.csv` is final.
 > - **Written before any extraction (E237 README, 22 Dec):** amendment **A1** (60 more recall documents from a text-only
 >   stratum; C108) · corpus facts (393 records are not articles; 105 of 125 *Kalpataru* articles have no galley, login page
 >   on all 17 checked; C109) · model name now `deepseek-flash` · smoke outputs moved to `results/smoke_20261130/`.
-> - **Step 2, extraction — ▶ DeepSeek (PI, 22 Dec); blocked until the account is topped up (balance USD 0).** `03_llm_extract.py --go`, outside peak hours (weekdays 08–11 and 13–17
->   WIB). Re-runnable: finished chunks are skipped.
+> - **Step 2, extraction — ▶ DeepSeek (PI, 22 Dec); blocked until the account is topped up (balance USD 0).** 1,284 chunks, 715
+>   documents. `03_llm_extract.py --go`, outside peak hours (weekdays 08–11 and 13–17 WIB). Re-runnable.
 > - **Step 3, checks:** `04`, `05`; 100 % hand check of the pre-400 candidates; precision 100; recall by a separate reader that
 >   never sees pipeline output (random 60 + strong 60); R2 against C1–C4; R3 with the Gunung Sewu control.
 > - **Related work to cite:** "Tegiszhol" (LLM mining of Russian/Kazakh journals for ¹⁴C dates; no recall measured).

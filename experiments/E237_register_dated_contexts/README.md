@@ -106,7 +106,14 @@ Prefilter dikalibrasi pada korpus uji coba: mengirim 37 % teks, kehilangan 3 dar
   langkah terpisah sesudah hasil.
 - Tanpa PDF di portal juga: *Situs Liangan: ragam data, kronologi, dan aspek keruangan* (Berkala Arkeologi, DOI
   10.30883/jba.v35i1.37) dan artikel Gua Lawa, Ponorogo (*Amerta*). Keduanya relevan untuk R3; dicari terpisah.
-- "Tak terbaca" pada lintasan OCR pertama (122 dokumen) semuanya 1–3 halaman; contoh yang diperiksa adalah sampul.
+- **Teks penuh selesai 22 Des, 12.02 WIB (`results/text_log.csv`):** 1.546 dokumen, 0 galat; 1.160 dari lapisan teks, 386
+  lewat OCR; **1.366 terbaca**. Ke-180 yang tak terbaca hanya 1–3 halaman. Menurut judulnya 172 sampul, prakata atau
+  sejenisnya; delapan sisanya dilihat teksnya satu per satu dan juga sampul atau halaman judul. Jadi 1.167 di tabel atas
+  masih memuat delapan sampul, dan **semua 1.159 artikel ber-PDF yang tersisa terbaca**.
+- Dalam artikel OCR, 27 halaman (22 artikel) nyaris tanpa teks; tidak diperiksa apakah itu foto atau gagal baca. Urutan
+  baca OCR per kolom dapat memecah tabel selebar halaman; kerugiannya terukur di uji recall.
+- Log disusun dari enam pecahan paralel (`--shard i/6`) yang digabung menurut urutan `download_log.csv`; isinya sama dengan
+  satu run tanpa `--shard`. Log lintasan OCR disimpan: `text_log_firstpass_20261130.csv`, `text_log_secondpass_20261222.csv`.
 - **XRONOS** dicek ulang dengan kotak koordinat lebih lebar: dua baris yang jatuh di dalamnya adalah Port Essington,
   Australia. Tidak ada baris berkode ID; 41 baris tanpa negara maupun koordinat, 15 yang dilihat bukan Indonesia.
 
@@ -136,7 +143,9 @@ masukan dan ±1–1,5 juta token keluaran. DeepSeek V4.1-Flash dengan tarif Okto
 Tarif Haiku belum dicek; dicek dari dokumentasi resmi saat keputusan diambil, bukan dari ingatan.
 
 **Diperbarui 2026-12-22 (beban diukur dari teks, tarif dari halaman resmi):** 1.231 potongan, ±3,9 juta token masukan, dari
-1.280 dokumen terbaca; sisa OCR menambah sedikit. Keluaran diperkirakan 0,5–0,9 juta token.
+1.280 dokumen terbaca. Keluaran diperkirakan 0,5–0,9 juta token. **Akhir, sesudah OCR selesai:** 1.284 potongan dari 715
+dokumen yang memuat pola tanggal, ±4,1 juta token masukan; perkiraan biaya di bawah tetap. Strata A1: 176 dari 1.366
+dokumen terbaca bertanda kuat.
 
 | Pilihan | Tarif per juta token (masuk / keluar) | Perkiraan seluruhnya |
 |---|---|---|
@@ -153,8 +162,8 @@ kedua untuk sampel recall juga harus berbeda dari pengekstraksi: bila ekstraksi 
 
 ## Berikutnya
 
-1. Unduhan dan OCR selesai → `02_text_ocr.py` tanpa `--shard` untuk `text_log.csv` penuh.
-2. Keputusan PI: DeepSeek atau Haiku → dicatat di atas → `03_llm_extract.py --go`.
+1. ✅ Unduhan, OCR dan `text_log.csv` penuh (22 Des).
+2. ✅ Keputusan PI: DeepSeek. ⏸ `03_llm_extract.py --go` menunggu isi ulang saldo.
 3. `04`, `05`, lalu cek tangan, sampel presisi, pembacaan recall, R2 dan R3.
 
 **Result:** — (belum dijalankan)

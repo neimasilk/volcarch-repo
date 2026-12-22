@@ -12486,3 +12486,5 @@ tidak ada dari Go Frendi.
   git. ME#21 menulis "saldonya sudah ada" tanpa mengecek ulang; itu keliru. Menunggu isi ulang PI.
 - **Langkah 4 didahulukan sebagian:** pembacaan kritis independen (G9) atas P2 v0.5 oleh agen baru; butir teratas dicek
   Claude ke naskah dan berkas hasil. Catatannya lokal sampai jurnal memutuskan (`papers/P2_settlement_model/private/`).
+- **Langkah 1 selesai (12.02 WIB):** OCR 386 pindaian tuntas, 0 galat; 1.366 dari 1.546 dokumen terbaca. Yang tak terbaca
+  (180) sampul dan sejenisnya; semua artikel ber-PDF terbaca. Beban ekstraksi akhir 1.284 potongan dari 715 dokumen.
