@@ -13,7 +13,9 @@
 > - **Step 3, checks — ✅ done 22 Dec: SUCCESS by the rule, narrowly (C112).** Recall of the union 0.81 [0.66, 0.95] (133 of 148; pass 1 alone 0.74);
 >   precision 95 of 100 (date and site); **169 distinct pre-400 dates**, 153 from a human context, 81 site names (`results/register_pre400.csv`);
 >   R2: 0 of 34 own dates in C1–C4; R3: nine dates from four landlocked sites. Never call it "complete"; read "Hasil akhir" in the README first.
-> - **Next:** the PI's word on a Zenodo deposit; roadmap step 5; then the register paper (venue first, G15; prose by the PI, G16).
+> - **Release ready, not published** (`release/`, built by `15_release.py`; the PI approved the preparation 22 Dec). The check before release corrected one
+>   date (Gua Selabe 4520±290).
+> - **Next:** the PI publishes on Zenodo; offer to XRONOS (roadmap step 5); then the register paper (venue first, G15; prose by the PI, G16).
 > - **Related work to cite:** "Tegiszhol" (LLM mining of Russian/Kazakh journals for ¹⁴C dates; no recall measured).
 > - **E238** done 30 Nov, **NEGATIVE** (4 % of charter names match in their own region vs 7 % in far controls); E226 parked.
 > - **P23** parked (PI, 30 Nov); data v2026-11-30 in its folder; ME#21 proposes it as a second case in the register paper.

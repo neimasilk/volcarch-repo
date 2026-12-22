@@ -12513,3 +12513,7 @@ tidak ada dari Go Frendi.
   **Catatan kejujuran:** skrip pencocokan semula memberi 0,793, di bawah ambang. Karena koreksi di sekitar ambang rawan bias, ke-148 baris
   dicocokkan ulang ke dua arah oleh agen yang tidak tahu angka dan ambangnya; hasilnya tiga pasangan tambahan dan nol pembatalan. Register tidak
   boleh disebut lengkap (C112). H1b tetap parkir.
+- **Rilis E237 disiapkan (± 15.40 WIB)**, setelah PI melihat register dan menyetujui penyiapannya. `release/`: 169 tanggal, 1.403 rekaman, 1.676
+  artikel, 148 baris uji kelengkapan, README, isian formulir. **Belum diterbitkan.** Pencocokan ulang semua baris dengan bacaan halaman menemukan satu
+  salah pilih (Gua Selabe 4620 → 4520±290). Kelengkapan untuk tanggal pra-400 saja (0,75) disebut di samping 0,81. Kutipan dan koordinat tidak
+  dirilis (hak cipta; L1 §8). Tertulis di README rilis: pemeriksaan halaman dilakukan model bahasa, belum oleh ahli.

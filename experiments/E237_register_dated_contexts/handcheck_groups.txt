@@ -160,7 +160,7 @@ Sukajadi ; Sumatera Utara ; Langkat ; 12885±131 BP ; 82 ; ok
 Sukajadi ; Sumatera Utara ; Langkat ; 5055±65 BP ; 188 ; ok
 Gua Pandan ; Sumatera Selatan ; Ogan Komering Ulu ; 9270±380 BP ; 195 ; ok
 Gua Pandan ; Sumatera Selatan ; Ogan Komering Ulu ; 6950±260 BP ; 197 ; ok
-Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 4620±290 BP ; 189 79 87 ; ok
+Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 4520±290 BP ; 79 87 189 ; ok
 Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 2730±290 BP ; 36 183 ; ok
 Togi Ndrawa ; Sumatera Utara ; Gunungsitoli ; 12170±400 BP ; 83 ; ok
 # Second pass (A4, GLM), checked against the page 2026-12-22; ids K... are in results/handcheck2_judged.csv. New dates:

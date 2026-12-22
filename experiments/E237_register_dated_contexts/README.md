@@ -322,7 +322,13 @@ seluruh perkiraan bertumpu pada satu dokumen dengan dua tanggal di gambar (`amer
 **Pembaca independen** tidak melewatkan satu pun dari 146 tanggal pipeline di dokumen sampel (dicocokkan menurut angka).
 
 **Batas R2.** "Tidak ada di empat kompilasi" bukan "baru bagi ilmu". C1 hanya memuat situs tembikar awal, C2 hanya sebagian tanggal per gua, C3 terbit
-1984, C4 milik proyek ini dan tanpa kode lab. Dari semua 153 tanggal, 26 ada di sana. Tanggal tanpa kode dicocokkan menurut umur, galat dan situs.
+1984, C4 milik proyek ini dan tanpa kode lab. Dari semua 153 tanggal, 27 ada di sana. Tanggal tanpa kode dicocokkan menurut umur, galat dan situs.
+**Rilis (2026-12-22, disetujui PI; belum terbit).** Folder `release/`: empat tabel dan README berbahasa Inggris, dibangun oleh `15_release.py`;
+isian formulir di `release/ZENODO_METADATA.md`. Pemeriksaan sebelum rilis menemukan **satu tanggal salah**: Gua Selabe tertulis 4620±290, bacaan
+satu artikel; dua artikel lain dan C2 mencetak 4520±290. Sudah diperbaiki (jumlah tetap 169; yang ada di kompilasi menjadi 27, semula 26). Variasi cetak
+antarartikel kini tampil di kolom `readings_as_printed`. Diketahui belum masuk: 2770±120 BP, Telling. Panningnge ditemukan pipeline tetapi
+kutipannya gagal di penjaga, jadi tetap dihitung "terlewat" dalam recall. Kutipan dan koordinat sengaja tidak dirilis.
+
 **Jendela 800 SM–600 M** (deskriptif): ± 180 tanggal menurut hitungan otomatis, belum digabung tangan.
 
 **Result:** SUCCESS yang tipis: recall 0,81 (0,66–0,95), presisi 95 %, 169 tanggal pra-400 M.
