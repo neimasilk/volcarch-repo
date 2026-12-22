@@ -1,6 +1,6 @@
 """E237 step 7: merge the readers' judgements with the key; report decoy detection first, then the verdicts.
 
-usage: python -X utf8 07_handcheck_merge.py DIR      (DIR holds judged_<k>.csv; packs not yet judged are listed)
+usage: python -X utf8 07_handcheck_merge.py DIR [2]      (DIR holds judged_<k>.csv; packs not yet judged are listed)
 out:   results/handcheck_judged.csv   (only when all packs are in)
 """
 import collections, csv, sys
@@ -8,8 +8,9 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 HERE, D = Path(__file__).resolve().parent, Path(sys.argv[1])
+N = "2" if len(sys.argv) > 2 else ""  # 2 = the second check (A4)
 rd = lambda p: list(csv.DictReader(p.open(encoding="utf-8-sig")))
-key = {r["id"]: r for r in rd(HERE / "results/handcheck_key.csv")}
+key = {r["id"]: r for r in rd(HERE / f"results/handcheck{N}_key.csv")}
 packs = {p.stem[-1]: [r["id"] for r in rd(p)] for p in sorted(D.glob("pack_*.csv"))}
 got, missing = {}, []
 for k, ids in packs.items():
@@ -37,8 +38,8 @@ for i in real:
 print("in Indonesia:", dict(collections.Counter(got[i]["in_indonesia"] for i in real)), "| human activity:", dict(collections.Counter(got[i]["dates_human_activity"] for i in real)))
 if not missing:
     out = [{**{k: key[i][k] for k in key[i]}, **{f"j_{k}": v for k, v in got[i].items() if k != "id"}} for i in sorted(got)]
-    with (HERE / "results/handcheck_judged.csv").open("w", newline="", encoding="utf-8") as f:
+    with (HERE / f"results/handcheck{N}_judged.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]))
         w.writeheader()
         w.writerows(out)
-    print("written: results/handcheck_judged.csv", len(out))
+    print(f"written: results/handcheck{N}_judged.csv", len(out))

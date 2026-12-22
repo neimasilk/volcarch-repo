@@ -8,13 +8,12 @@
 >   stratum; C108) · corpus facts (393 records are not articles; 105 of 125 *Kalpataru* articles have no galley, login page
 >   on all 17 checked; C109) · model name now `deepseek-flash` · smoke outputs moved to `results/smoke_20261130/`.
 > - **Step 2, extraction — ✅ done 22 Dec** (DeepSeek without reasoning, as pre-registered: A2). 1,284 chunks, 1,009 raw records.
->   **Second pass (A4):** the same chunks read by GLM (PI's subscription, through Claude Code), running since 12:54, 22 Dec. Rules fixed before
+>   **Second pass (A4):** the same chunks read by GLM (PI's subscription, through Claude Code), done 22 Dec, 14:21. Rules fixed before
 >   the run: register = union; recall reported for pass 1 alone and for the union; the verdict uses the union.
-> - **Step 3, checks — ▶ in progress 22 Dec.** `04` done with the corrected quote guard (A3): hand check of all 229 candidates
->   done (12/12 decoys caught): **162 distinct pre-400 dates, interim** (147 from a human context, 78 site names;
->   `results/register_pre400.csv`). **Recall reading done:** 116 documents read by ten separate agents, 156 class A dates (148 Indonesian), locked before
->   any comparison (`RECALL_READING.md`, `results/recall_listed.csv`). Pass 1 alone: 0.72 [0.57, 0.87], interim. **Next, after the GLM pass:**
->   `04` on the union → hand check of new candidates with decoys → `05_samples.py precision` → `11_recall.py` → R2 against C1–C4 → verdict.
+> - **Step 3, checks — ✅ done 22 Dec: SUCCESS by the rule, narrowly (C112).** Recall of the union 0.81 [0.66, 0.95] (133 of 148; pass 1 alone 0.74);
+>   precision 95 of 100 (date and site); **169 distinct pre-400 dates**, 153 from a human context, 81 site names (`results/register_pre400.csv`);
+>   R2: 0 of 34 own dates in C1–C4; R3: nine dates from four landlocked sites. Never call it "complete"; read "Hasil akhir" in the README first.
+> - **Next:** the PI's word on a Zenodo deposit; roadmap step 5; then the register paper (venue first, G15; prose by the PI, G16).
 > - **Related work to cite:** "Tegiszhol" (LLM mining of Russian/Kazakh journals for ¹⁴C dates; no recall measured).
 > - **E238** done 30 Nov, **NEGATIVE** (4 % of charter names match in their own region vs 7 % in far controls); E226 parked.
 > - **P23** parked (PI, 30 Nov); data v2026-11-30 in its folder; ME#21 proposes it as a second case in the register paper.

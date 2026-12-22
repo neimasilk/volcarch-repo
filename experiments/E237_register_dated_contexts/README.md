@@ -1,7 +1,7 @@
 # E237: Register pertanggalan radiometrik dari lima jurnal arkeologi Indonesia (fase 2 dari E225)
 
-**Status:** PRE-REGISTERED (DESIGN.md, 2026-11-30) — langkah 0 selesai 2026-11-30; **amandemen A1 dan catatan korpus
-2026-12-22**; ekstraksi belum dijalankan.
+**Status:** SUCCESS (tipis; 2026-12-22): recall 0,81 [0,66; 0,95], presisi 95 %, 169 tanggal pra-400 M. Baca "Hasil akhir" sebelum mengutip.
+Pra-registrasi 2026-11-30 (DESIGN.md), amandemen A1–A4 2026-12-22.
 **Line:** 05_archival_nlp (jembatan ke 02_taphonomy, 06_thesis) · **Meneruskan:** E225 (uji coba, LANJUT)
 
 **Hypothesis:** lima jurnal arkeologi BRIN memuat register pertanggalan radiometrik awal yang bisa diekstraksi dengan
@@ -288,9 +288,47 @@ pipeline (`recall_controller_check.txt`), lalu daftar itu di-push (572060c) sebe
 **Sementara:** vonis memakai gabungan dengan lintasan GLM (A4). Yang terlewat terutama tanggal tanpa ±, rentang abad, dan lima tanggal yang hanya ada
 di gambar (tidak mungkin terbaca dari teks).
 
-**Result:** — (menunggu lintasan GLM, presisi, recall gabungan dan R2)
+## Hasil akhir (2026-12-22): vonis
 
-**Conclusion:** —
+**Lintasan kedua (GLM, A4).** 1.284 dari 1.284 potongan terbaca, tanpa biaya tambahan di luar langganan (setara ± USD 1,75 menurut harga daftar). Tiga
+potongan ditolak karena batas permintaan dan terbaca oleh proses kedua, yang membaca dari ujung lain daftar dengan model dan perintah yang sama.
+Dari gabungan muncul 49 rekaman yang belum pernah diperiksa. Dua pembaca memeriksanya terhadap gambar halaman: 8 dari 8 pengecoh tertangkap, tidak
+ada tanggal karangan. Hasil penggabungan tangan: **7 tanggal baru**; sisanya duplikat, rentang hunian, abad yang terbaca sebagai tahun, atau 12 sampel tanah alami.
 
-**AI use:** ekstraksi oleh DeepSeek; pemeriksaan dan penulisan oleh Claude; tanpa pemeriksa manusia (DESIGN §8).
+| Yang diukur | Hasil |
+|---|---|
+| **Recall gabungan** (menentukan vonis) | **0,81** tertimbang, selang 90 % **0,66–0,95**; 133 dari 148 tanggal |
+| … tanpa sepuluh baris yang umurnya bertumpu pada beberapa metode | 0,83 (0,67–0,97); 127 dari 138 |
+| … hanya 60 dokumen acak, tanpa bobot | 31 dari 34 |
+| … hanya umur BP pra-400 | 0,75 (0,51–1,00); 65 dari 71 |
+| Recall DeepSeek saja, penjaga lama / A3 | 0,69 / 0,74 |
+| Recall GLM saja | 0,75 |
+| **Presisi** (100 rekaman di luar daftar pra-400) | tanggal dan situs benar **95 dari 100** (selang 95 %: 89–98); semua kolom benar 86 (78–92); pengecoh 6 dari 6 |
+| **R1** | **169** tanggal pra-400 M berbeda, semuanya dicek ke halaman; **153** dari konteks manusia, 81 nama situs; 9 ragu, 4 tanah, 3 fosil |
+| **R2** | dari 34 tanggal konteks manusia yang diukur tim artikelnya sendiri, **0** ditemukan di empat kompilasi pembanding |
+| **R3** | sembilan tanggal di kabupaten tak berpantai, dari empat situs: Gua Kidang (5), Gua Lawa (2), Ponjen, Liangan; kontrol Gunung Sewu 23 |
+
+**Vonis menurut aturan DESIGN §5: SUCCESS, tetapi tipis.** Tiga hal harus selalu disebut bersamanya:
+1. Selangnya memuat 0,80. A1 sudah mencatat sebelumnya bahwa di sekitar ambang vonisnya untung-untungan.
+2. Ambang terlampaui hanya berkat amandemen: lintasan 1 saja 0,69–0,74 (PARTIAL).
+3. Skrip pencocokan semula memberi 0,793 (PARTIAL). Skrip itu tidak bisa membaca angka satu atau dua digit ("abad 1 SM – 3 M"). Karena itu
+   ke-148 baris dicocokkan ulang dengan membaca, oleh agen yang tidak tahu hasil skrip, jumlah, maupun ambang (`recall_audit.csv`). Selisihnya tiga
+   pasangan yang sama persis (Segaran II, Batujaya, Punjulharjo), dan tidak ada pasangan yang dibatalkan.
+
+**Akibatnya untuk kata-kata:** register ini **tidak disebut lengkap**. Rumusannya: "perkiraan kelengkapan 0,81 (selang 90 % 0,66–0,95)".
+
+**Yang terlewat** (15): lima tanggal yang hanya ada di gambar; tanggal tanpa ± atau hanya berupa abad; dan kutipan yang gagal di penjaga. Pada strata lemah
+seluruh perkiraan bertumpu pada satu dokumen dengan dua tanggal di gambar (`amerta_3166`), yang keduanya terlewat.
+**Pembaca independen** tidak melewatkan satu pun dari 146 tanggal pipeline di dokumen sampel (dicocokkan menurut angka).
+
+**Batas R2.** "Tidak ada di empat kompilasi" bukan "baru bagi ilmu". C1 hanya memuat situs tembikar awal, C2 hanya sebagian tanggal per gua, C3 terbit
+1984, C4 milik proyek ini dan tanpa kode lab. Dari semua 153 tanggal, 26 ada di sana. Tanggal tanpa kode dicocokkan menurut umur, galat dan situs.
+**Jendela 800 SM–600 M** (deskriptif): ± 180 tanggal menurut hitungan otomatis, belum digabung tangan.
+
+**Result:** SUCCESS yang tipis: recall 0,81 (0,66–0,95), presisi 95 %, 169 tanggal pra-400 M.
+
+**Conclusion:** dua model bahasa yang murah, dengan penjaga kutipan dan cek halaman, bisa membuat register pertanggalan yang dapat ditelusuri dari jurnal
+Indonesia. Kelengkapannya tidak cukup pasti untuk menyimpulkan apa pun dari ketiadaan tanggal. **H1b tetap parkir:** register ini tidak menguji penimbunan.
+
+**AI use:** ekstraksi oleh DeepSeek dan GLM; pemeriksaan, pembacaan recall dan penulisan oleh Claude (pembaca: Sonnet); tanpa pemeriksa manusia (DESIGN §8).
 Langkah 0 seluruhnya oleh Claude (pencarian sumber, skrip, keputusan yang tercatat di atas).

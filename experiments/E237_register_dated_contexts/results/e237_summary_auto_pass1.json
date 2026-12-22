@@ -1,0 +1,27 @@
+{
+  "documents_readable": 1366,
+  "documents_with_output": 715,
+  "llm_files_unparsed": [],
+  "records_extracted": 1009,
+  "records_failing_guard": 53,
+  "verified_radiometric": 762,
+  "verified_radiometric_indonesia_or_unclear": 718,
+  "pre400_class_counts": {
+    "yes": 307,
+    "near": 21,
+    "no": 206,
+    "no_error": 228
+  },
+  "quote_match": {
+    "verbatim": 889,
+    "letters_digits": 87,
+    "no": 33
+  },
+  "candidates_unmatched_for_hand_check": 14,
+  "candidate_records": 279,
+  "candidate_distinct": 215,
+  "candidate_distinct_with_own": 59,
+  "candidate_distinct_country_unclear": 0,
+  "near_duplicate_code_pairs": 104,
+  "note": "Automatic counts before the hand check; R1-R3 are reported only after it (DESIGN §3-§4)."
+}

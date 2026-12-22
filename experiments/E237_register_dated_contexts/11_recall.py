@@ -3,6 +3,9 @@
 usage: python -X utf8 11_recall.py NAME=RECORDS_CSV[:strict] ...      e.g. union=results/e237_records.csv p1=.../e237_records.csv
        ":strict" = the old quote guard (verbatim only)
 out:   results/recall_matches.csv, results/recall_summary.json
+Matching: found() below misses pairs that share only one- or two-digit numbers ("abad 1 SM - 3 M"). All 148 rows were therefore matched again by
+reading (results/recall_audit.csv; the auditor saw neither the script's result nor any total or threshold). For the union the audit decides
+("union*" = audited); for the single passes a pair counts when the script or the audited record of that pass has it.
 """
 import csv, importlib.util, json, random, re, sys
 from collections import defaultdict
@@ -84,6 +87,15 @@ for arg in sys.argv[1:]:
             recs[m["doc"]].append(m)
     hit = {r["id"]: found(r, recs[r["doc"]]) for r in A}
     hit = {k: v for k, v in hit.items() if v}
+    S[name + "_script_only"] = estimate(A, hit)
+    AU = {u["id"]: u for u in rd(HERE / "results/recall_audit.csv")}
+    if name.startswith("union"):
+        hit = {i: hit.get(i) or {"site": u["record"], "age_value": "", "age_error": "", "age_unit": "", "calibrated_range_as_stated": "audit"} for i, u in AU.items() if u["found"] == "yes"}
+    else:
+        p = "2" if name.startswith("glm") else "1"
+        for i, u in AU.items():
+            if i not in hit and u["found"] == "yes" and p in u["record_pass"] and (not strict or "verbatim" in u["record_quote_match"]):
+                hit[i] = {"site": u["record"], "age_value": "", "age_error": "", "age_unit": "", "calibrated_range_as_stated": "audit"}
     S[name] = {"primary": estimate(A, hit), "without_soft": estimate([r for r in A if r["id"] not in soft], hit),
                "random_60_only_unweighted": [sum(r["id"] in hit for r in A if r["doc"] in rand60), sum(r["doc"] in rand60 for r in A)],
                "pre400_bp_rows": estimate([r for r in A if pre400(r)], hit)}

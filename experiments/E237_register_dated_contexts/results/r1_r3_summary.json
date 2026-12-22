@@ -1,34 +1,34 @@
 {
-  "records_page_checked": 229,
-  "excluded": 12,
-  "distinct_dates": 162,
+  "records_page_checked": 278,
+  "excluded": 36,
+  "distinct_dates": 169,
   "by_flag": {
-    "ok": 147,
-    "doubt": 8,
+    "ok": 153,
+    "doubt": 9,
     "fossil": 3,
     "soil": 4
   },
-  "distinct_sites_ok": 78,
-  "strict_guard_only": 146,
-  "own": 34,
-  "with_lab_code": 46,
+  "distinct_sites_ok": 81,
+  "strict_guard_only": 150,
+  "own": 35,
+  "with_lab_code": 47,
   "by_island": {
     "Sumatra": 27,
     "Bali-Nusa Tenggara": 12,
-    "Jawa": 51,
-    "Kalimantan": 32,
+    "Jawa": 53,
+    "Kalimantan": 36,
     "Maluku": 6,
     "Papua": 7,
-    "Sulawesi": 27
+    "Sulawesi": 28
   },
   "by_island_ok": {
     "Sumatra": 27,
     "Bali-Nusa Tenggara": 10,
-    "Jawa": 44,
-    "Kalimantan": 29,
+    "Jawa": 45,
+    "Kalimantan": 33,
     "Maluku": 6,
     "Papua": 7,
-    "Sulawesi": 24
+    "Sulawesi": 25
   },
   "r3_landlocked": [
     "Gua Kidang (Blora): 7770±220 BP [ok]",
@@ -45,7 +45,8 @@
     "Liangan (Temanggung): 2231±25 BP [soil]",
     "Ponjen (Purbalingga): 3570±210 BP [ok]",
     "Gua Lawa (Ponorogo): 3920±100 BP [ok]",
-    "Gua Lawa (Ponorogo): 9640±140 BP [ok]"
+    "Gua Lawa (Ponorogo): 9640±140 BP [ok]",
+    "Gua Kidang (Blora): 8600±310 BP [ok]"
   ],
-  "gunung_sewu_control": 22
+  "gunung_sewu_control": 23
 }

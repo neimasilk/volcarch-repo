@@ -1,12 +1,12 @@
 # Experiment Index
 
-**Generated:** 2026-12-22 13:08
+**Generated:** 2026-12-22 14:28
 **Total:** 231 experiments
 **Regenerate:** `python tools/scan_experiments.py`
 
 ## Status Summary
 
-- **SUCCESS:** 140
+- **SUCCESS:** 141
 - **UNKNOWN:** 33
 - **INFO NEG:** 16
 - **REVISIT:** 10
@@ -15,7 +15,6 @@
 - **IN PROGRESS:** 4
 - **PARTIAL:** 4
 - **SUPERSEDED:** 2
-- **PRE-REGISTERED (DESI:** 2
 - **QUEUED:** 1
 - **BLOCKED (needs E001 :** 1
 - **READY TO RUN:** 1
@@ -26,10 +25,11 @@
 - **SCOPING — Phase 0 (p:** 1
 - **Phase 0 — corpus sec:** 1
 - **PRE-REGISTERED (deci:** 1
+- **PRE-REGISTERED (DESI:** 1
 
 > **How to read SUCCESS.** The label was given by the project itself when the experiment was run: the
 > script finished and the criterion set at that time was met. It is **not** an independent check, and it does
-> not mean that the claim still stands. 124 of the 140 date from the first ten weeks (E001–E211) and were
+> not mean that the claim still stands. 124 of the 141 date from the first ten weeks (E001–E211) and were
 > not audited one by one. Before using a result, read the correction notes in its README and
 > `docs/CRITIQUE_LEDGER.md`. The number of experiments is a cost figure, not evidence.
 
@@ -299,7 +299,7 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 | E234 | E216's assumptions checked against published value | SUCCESS | 03_paleoenv |  |  |  |
 | E235 | Elevation or volcanic setting? A band-by-band cont | INCONCLUSIVE | 01_spatial |  | P2 |  |
 | E236 | P2's real-data results on a cleaned presence set ( | SUCCESS | 01_spatial |  | P2 |  |
-| E237 | Register pertanggalan radiometrik dari lima jurnal | PRE-REGISTERED (DESI | 05_archival_nlp |  |  |  |
+| E237 | Register pertanggalan radiometrik dari lima jurnal | SUCCESS | 05_archival_nlp |  |  |  |
 | E238 | Mencocokkan nama desa prasasti dengan nama desa se | FAILED | 05_archival_nlp,04_language_text |  | P23 |  |
 | E239 | Is P2's gain on the cleaned sites (+0.051) a prope | SUCCESS | 01_spatial |  | P2 |  |
 

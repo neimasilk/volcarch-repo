@@ -52,13 +52,15 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 | 02 | [taphonomy](../lines/02_taphonomy/STATE.md) | 🅿 H1b parked | C024 audit of the burial-rate anchors is owed before any P1 submission; P1 stays held | Claude, when warm |
 | 03 | [paleoenv](../lines/03_paleoenv/STATE.md) | 🅿 E216 parked | E234 (30 Nov) withdrew E216's headline: the "0.000" came from an uncited 1/100 factor; only two of seven cores have an established 0–500 CE section, and every terrestrial record that covers the window is in West Java (`experiments/E234_e216_source_route/results/headline_status.md`). E216 parked by the PI. Owed: re-read E214's Dieng leg (C106) | Claude, when warm |
 | 04 | [language_text](../lines/04_language_text/STATE.md) | 🟢 waiting | P8 R1 in second review. E232 designed, runs only after round 2 and the PI's read of the design | journal |
-| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237 (roadmap steps 1–3):** step 1 ✅ 22 Dec (1,546 PDFs, 1,366 readable); amendment A1 (recall sample + 60 documents) written before extraction; step 2 ✅; step 3: hand check ✅, **162 distinct pre-400 dates (interim)**; independent recall reading ✅ (116 documents); second pass with GLM running (A4), verdict after it. E238 NEGATIVE; P23 parked | Claude |
+| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237 (roadmap steps 1–3):** step 1 ✅ 22 Dec (1,546 PDFs, 1,366 readable); amendment A1 (recall sample + 60 documents) written before extraction; step 2 ✅; step 3 ✅ **22 Dec: SUCCESS by the rule, narrowly** (recall 0.81, 90 % interval 0.66–0.95; precision 95/100; **169 distinct pre-400 dates**; 0 of 34 own dates in four compilations; C112). Next: the PI's word on the deposit, then roadmap step 5. E238 NEGATIVE; P23 parked | Claude |
 | 06 | [thesis](../lines/06_thesis/STATE.md) | 🛑 fallow | Manifesto §1–§2 in the PI's words, whenever he has time. Nothing else | PI |
 | 07 | [career](../lines/07_career/STATE.md) | ✅ clear | Waiting on journals. After P23: **Naskah B** (Indonesian synthesis, national zero-APC journal) | — |
 
 ## 4. Decisions waiting on the PI (at most three per sitting)
 
 1. Ledger item 2 above (a reading).
+2. **E237 register:** prepare a Zenodo deposit, worded "estimated completeness 0.81", not "complete"? (Claude recommends yes, after the PI has
+   looked through `register_pre400.csv`.)
 
 **Decided 2026-12-22, later the same day ("ya semua"):** second extraction pass for E237 · site-level test of P2 (E239, an exception to
 the queue rule) · P2's "every analysis" sentence waits for the next round, no letter to the editor · **LLM work runs on the PI's GLM
@@ -99,7 +101,7 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
   This file stays ≤ 120 lines: replace lines, do not stack dated blocks.
 - **Gates:** `docs/SUBMISSION_INTEGRITY_GATE.md` (G1–G16). G13: at most 2 in review, 1 in drafting. G16: the PI writes
   manuscript prose; Claude never drafts or disguises it. **F9** do not count channels · **F10** do not cite the manifesto.
-- **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C112**). No new letter families for codes (C012).
+- **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C113**). No new letter families for codes (C012).
 - **Mata Elang:** only on a journal decision, a new submission, or 14 days. Records in `docs/research_notes/`.
 - **Stop list (K9, as amended 30 Nov):** no new computational experiment for the burial thesis without partner data ·
   P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234, E238, E239 done; nothing new before its step 3 verdict); E232

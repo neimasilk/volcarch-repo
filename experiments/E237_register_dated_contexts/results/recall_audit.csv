@@ -1,0 +1,149 @@
+id,found,rec,reason,record,record_pass,record_quote_match
+R001,yes,M003,same stated range 2nd c. BC-2nd c. AD; B writes 2 SM-2 M,Kawasan Batujaya | ±  | abad ke-2 SM hingga abad ke-2 Masehi,2,verbatim
+R003,yes,M001,same range 90 BC-AD 80 (also M002),Situs Segaran II | 90± SM | 90 tahun Sebelum Masehi sampai 80 tahun Masehi,1,verbatim
+R006,no,,B has no record for this article (12th-14th c.),,,
+R007,no,,"B has no record for this article (1080 M, Kota Cina)",,,
+R012,yes,M007,,Bukit Kerang Hinai | 7.340±360 BP | ,12,verbatim
+R015,yes,M004,,Kep. Talaud | 5.500± BP | ,12,verbatim
+R016,yes,M005,,Ulu Leang | 5.800± BP | ,12,verbatim
+R017,yes,M006,,Song Perahu | 6.971± BP | ,1,verbatim
+R018,yes,M008,,Bukit Kerang Danau Tondano | 8.000± BP | ,1,verbatim
+R019,yes,M009,,Toala | 9.000± BP | ,12,verbatim
+R020,yes,M010,,Tianko Panjang | 10.250±140 BP | ,12,verbatim
+R024,yes,M025,,Song Keplek | 5900±180 BP | ,2,verbatim
+R025,yes,M026,,Song Braholo | 9780±320 BP | ,2,letters_digits
+R026,yes,M027,,Bongal | 680± AD | 680–750 A.D.,1,verbatim
+R027,yes,M028,,Bongal | 770± AD | 770–890 A.D,1,verbatim
+R028,yes,M029,,Bongal | 880± AD | 880–990 A.D.,1,verbatim
+R046,no,,B has no record for this article,,,
+R047,no,,B has no record for this article,,,
+R049,yes,M034,"same range 5,600-9,500 BP, Gua Pawon (M033/M035/M036 too)","Gua Pawon | 5,600± BP | ",1,verbatim
+R051,no,,no Batujaya record in this article; B has only Leran and Plawangan,,,
+R052,yes,M038,,Plawangan | 400± Masehi | ,12,verbatim
+R053,yes,M037,,Situs Leran | 2.640±150 BP | ,12,verbatim
+R057,yes,M042,,Gunung Srobu | 3870±240 BP | ,1,verbatim
+R058,yes,M043,same lab code and range 320-640 AD,Gunung Srobu | 320± AD | 320 – 640 AD,1,verbatim
+R059,yes,M047,"lab code Beta:533650, shared range 320-640 AD",Gunung Srobu | ±  | 320 – 640 AD,2,verbatim
+R060,yes,M041,,Area I Megalitik Srobu | 323± AD | 323 -- 424 AD,1,letters_digits
+R071,yes,M051,,Pain Haka | 2700-2500± BP | 2700-2500 BP,1,verbatim
+R072,yes,M048,,Lewoleba | 2990±160 BP | ,1,verbatim
+R074,yes,M054,,"Desa Renah Kemumu, Kecamatan Jangkat, Kabupaten Merangin | 810±120 BP | tahun 1020-1260 M",12,verbatim
+R075,yes,M055,,Situs Bukit Batu Larung | 970±140 BP | tahun 840-1120M,1,verbatim
+R093,yes,M061,B unit cal BP; same lab code and age,Doro Mpana | 673±21 BP | 671-562,1,verbatim
+R094,yes,M060,,Doro Mpana | 599±21 BP | 646-547,12,verbatim
+R095,yes,M062,,Doro Mpana | 620±21 BP | 650-553,1,verbatim
+R096,yes,M063,,Doro Mpana | 614±20 BP | 650-551,12,verbatim
+R097,yes,M064,,Doro Mpana | 609±21 BP | 649-550,12,verbatim
+R098,yes,M065,,Doro Mpana | 685±21 BP | 674-566,12,verbatim
+R099,yes,M066,,Doro Mpana | 447±21 BP | 525-486,12,verbatim
+R103,yes,M077,,Gua Arca | 5850±44 BP | ,1,verbatim
+R106,no,,"no B record of 7,200-7,100 calBP / Panningnge",,,
+R107,yes,M079,,"Leang Jarie | 6,985±20 BP | 7,870-7,750 calBP",12,verbatim
+R108,yes,M080,,"Leang Jarie | 6,973±21 BP | 78,870-7,730 calBP",1,verbatim
+R109,no,,figure date 8060-7960 calBP absent from B,,,
+R110,no,,figure date 5830-5750 calBP absent from B,,,
+R111,no,,figure date 550-510 calBP absent from B,,,
+R112,yes,M084,,"Cappalombo 1 | 5,569±20 BP | 6,396-6,305 calBP",2,verbatim
+R113,yes,M081,,"Cappalombo 1 | 6,640±19 BP | 7,580-7,460 calBP",1,verbatim
+R114,yes,M096,,Gua Payung | ± cal BP | 3007-3013 calBP,2,verbatim
+R115,yes,M085,,"Gua Babi, Gua Tengkorak, Gua Cupu (Bukit Batubuli) | 5050±100 BP | 5688-5898 calBP",12,verbatim
+R116,yes,M086,,Batu Cave | 5471±30 BP | 6065-5650,1,verbatim
+R117,yes,M087,,Batu Cave | 5148±34 BP | 5683-5311,1,verbatim
+R118,yes,M088,,Batu Cave | 4954±33 BP | 5520-5040,1,verbatim
+R119,yes,M089,,Batu Cave | 4828±28 BP | 5316-4868,1,verbatim
+R122,yes,M092,,Liang Bangkai 10 | 10286-10506± cal BP | 10286-10506 cal BP,1,verbatim
+R123,yes,M093,,Liang Bangkai 10 | 6424-6573± cal BP | 6424-6573 calBP,1,verbatim
+R124,yes,M094,,Gua Payung | 3070±130 BP | 3082-3408 calBP,12,verbatim
+R125,yes,M095,,Gua Payung | 2970±130 BP | 2973-3308 calBP,12,verbatim
+R126,yes,M102,,Liang Bangkai 1 | ± cal BP | 5920-6045 calBP,2,verbatim
+R130,yes,M108,"M108 range 8000-7000 calBP (Maros point, Leang Jarie) shares older end 8000; A site is Maros-Pangkep karst",Leang Jarie | ± cal BP | 8000-7000 calBP,2,verbatim
+R132,yes,M108,"same range 8000-7000 calBP, Leang Jarie",Leang Jarie | ± cal BP | 8000-7000 calBP,2,verbatim
+R133,no,,"no B record of 18-17 ka, Leang Lompoa",,,
+R135,yes,M104,,"Leang Batti | 7991±20 BP | 9000-8770 calBP (95.4%, 7991 ± 20 BP)",12,letters_digits
+R136,yes,M105,,"Leang Batti | 6260±19 BP | 7260-7160 cal BP (95.4%, 6260 ±19BP)",12,verbatim
+R137,yes,M106,,"Leang Batti | 1767±20 BP | 1740-1610 calBP (95.4%, 1767 ± 20 BP)",1,verbatim
+R138,no,,"no B record of 3500 calBP, Mallawa",,,
+R139,yes,M107,"same age 50,000 calBP",Leang Burung 2 Cave | 50000± cal BP | ,2,verbatim
+R140,yes,M109,,Cappalombo 1 | 6500± cal BP | ,12,verbatim
+R145,yes,M114,"same range 660-780 CE (also M112, M115, M116)",Punjulharjo | 660± AD | 660–780 C.E.,1,verbatim
+R151,yes,M117,,Tondowongso Temple | 1025±10 AD | ,12,verbatim
+R152,no,,no B record of early AD (awal Masehi) layer 1; M119 is 6th-10th c.,,,
+R153,yes,M119,"same range abad 6-10, layer 2",Gunungwingko | 6± M | antara abad ke-6 hingga abad ke-10 Masehi,2,verbatim
+R154,yes,M120,M120 age 10 M = abad ke-10 layer 3; century unit lost,Gunungwingko | 10± M | ,2,verbatim
+R155,yes,M121,M121 age 17 M = abad ke-17 layer 4; century unit lost,Gunungwingko | 17± M | ,2,verbatim
+R157,yes,M122,,Plawangan | 400± AD | ,12,verbatim
+R158,yes,M123,same stated range 1 BC-AD 3 (centuries),Batujaya | ±  | abad 1 SM - 3 M,12,verbatim
+R159,yes,M124,,Leran | 2.640±150 BP | ,1,verbatim
+R166,yes,M128,,Sati Site | 1.370±170 BP | ,1,verbatim
+R167,yes,M129,,Sati Site | 1.730±140 BP | ,1,verbatim
+R168,yes,M130,,Bawah Parit Site | 3500±100 BP | ,1,verbatim
+R169,yes,M131,,Bawah Parit Site | 3000±1500 BP | ,1,verbatim
+R170,yes,M132,,Bawah Parit Site | 2070±2130 BP | ,1,verbatim
+R171,yes,M133,,Guguk Nunang Site | 980±120 BP | ,1,verbatim
+R173,yes,M140,,Leran | 2640±150 BP | ,12,verbatim
+R180,yes,M142,,Pasir Angin | 4370±1190 BP | ,1,verbatim
+R181,yes,M143,,Pasir Angin | 1050±160 BP | ,1,verbatim
+R183,yes,M149,,Liangan | 2231±25 BP | ,1,verbatim
+R187,yes,M151,,Bukit Batu Larung | 970±140 BP | ,1,verbatim
+R188,yes,M152,,Bukit Batu Larung | 1200± AD | ,1,letters_digits
+R189,yes,M153,,Renah Kemumu | 810±120 BP | ,1,verbatim
+R190,yes,M154,,Renah Kemumu | 850±110 BP | ,1,verbatim
+R201,yes,M159,,Loyang Ujung Karang | 4400±120 BP | ,1,verbatim
+R202,yes,M160,,Loyang Ujung Karang | 2590±120 BP | ,1,verbatim
+R203,yes,M162,,Loyang Ujung Karang | 1900±100 BP | ,1,verbatim
+R204,yes,M204,,Loyang Ujung Karang | 4400±120 BP | ,2,verbatim
+R205,yes,M205,,Loyang Ujung Karang | 2590±120 BP | ,2,verbatim
+R206,yes,M206,,Loyang Ujung Karang | 1900±100 BP | ,2,verbatim
+R207,yes,M207,,Gua Braholo | 9150±390 BP | ,2,verbatim
+R208,yes,M208,,Gua Braholo | 3050±100 BP | ,2,verbatim
+R209,yes,M209,,Song Keplek | 7020±180 BP | ,2,verbatim
+R214,yes,M196,,Loyang Mendale | 7400±140 BP | ,1,verbatim
+R215,yes,M197,,Loyang Mendale | 5040±130 BP | ,1,verbatim
+R216,yes,M198,,Loyang Mendale | 3580±100 BP | ,1,verbatim
+R217,yes,M199,,Loyang Mendale | 1900±110 BP | ,1,verbatim
+R218,yes,M200,,Loyang Mendale | 1870±170 BP | ,1,verbatim
+R219,yes,M201,,Loyang Mendale | 1740±100 BP | ,1,verbatim
+R243,yes,M229,,Situs Gua Balangingi | 950±130 BP | ,1,verbatim
+R248,yes,M234,same range 7.000-8.000 BP,Gua Kidang | 7.000± BP | 7.000-8.000 BP,1,verbatim
+R250,no,,no B record of Ngandong 500±12 ka,,,
+R255,yes,M237,same range abad 7-8; B writes 7 AD-8 AD,Situs Punjulharjo | ±  | abad 7 - 8 Masehi,2,verbatim
+R268,yes,M241,,Gua Mbia Hudale | 11.000± BP | ,1,verbatim
+R271,yes,M243,,Situs Krajan | 1250±240 BP | sekitar 1000 - 1500 tahun lalu (abad VI-X M),1,verbatim
+R272,yes,M244,,Situs Doplang | 580±100 BP | ,12,verbatim
+R274,yes,M248,same range 1000 BC-AD 500 (also M247),Buni | ±  | 1000 s.M.-500 M,2,letters_digits
+R281,yes,M249,,Gua Braholo | 9780±230 BP | ,12,verbatim
+R282,yes,M250,,Gua Braholo | 8.760±170 BP | ,12,verbatim
+R283,yes,M253,,Gua Babi | 5.050±100 BP | ,1,verbatim
+R289,yes,M255,,Plawangan | 302±73 BP | ,1,verbatim
+R291,yes,M258,,Melolo | 2870±60 BP | ,12,verbatim
+R316,yes,M263,,Candi Bojongmenje | 1300± BP | ,12,verbatim
+R317,no,,no Kolam Pinisi V-VII c. record in this article,,,
+R318,yes,M265,,Situs Bukit Bongal | 1260±30 BP | 668 – 779 cal AD,1,verbatim
+R319,yes,M266,,Situs Bukit Bongal | 1270±30 BP | 663 – 778 cal AD,1,verbatim
+R324,yes,M270,"same range 3613-2779 cal BP, lab code S-ANU 8570",Diang Kaung | 3613-2779± cal BP | 3613-2779 years cal.BP,1,verbatim
+R326,yes,M275,,Kuta Baginda | 1300± cal AD | 1300–1400 cal-AD,1,verbatim
+R329,yes,M278,same conventional age 1576±15 and lab code,Gua Jauharlin 1 | 1576±15 BP | ,2,verbatim
+R335,yes,M280,,Jambu Hilir | 33.730±315 BP | ,1,verbatim
+R336,yes,M281,,Jambu Hilir | 17.953±81 BP | ,1,verbatim
+R337,yes,M282,,Jambu Hilir | 2.922±45 BP | 1040-1210 SM,12,verbatim
+R338,yes,M283,,Jambu Hilir | 19.427±97 BP | ,1,verbatim
+R339,yes,M284,,Jambu Hulu | 940±110 BP | 900-1120 M,1,letters_digits
+R340,yes,M285,same range 1240-1426 M,Candi Laras | ±  | 1240-1426 M,12,letters_digits
+R341,yes,M286,same range 1014-1267 M,Pematang Bata | ±  | 1014-1267 M,12,letters_digits
+R360,yes,M287,,Gua Tengkorak | 5050±100 BP | ,1,verbatim
+R362,yes,M288,same range 3007-3013 cal BP,Gua Payung | 3007-3013± cal BP | 3007-3013 cal BP,1,verbatim
+R365,no,,B has no record for this article,,,
+R371,yes,M296,,"Situs Candi Agung | 110,63±50,05 BC | 242-226 sebelum masehi",1,verbatim
+R372,yes,M297,,"Situs Candi Agung | 762,55±51,21 AD | 708-742 masehi",1,verbatim
+R373,yes,M298,,Situs Candi Laras | 648±78 BP | 1240-1426 masehi,1,verbatim
+R379,yes,M302,,Gua Batu Baras | 3930±30 BP | 4420-4230 calBP,12,verbatim
+R380,yes,M303,,Gua Batu Baras | 10050±40 BP | 11639-11277 calBP,1,verbatim
+R381,yes,M304,,Gua Batu Baras | 10480±40 BP | 12402-12151 calBP,1,verbatim
+R382,yes,M305,same lab code WK-48647 and range,Gua Batu | 5571±30 BP | 6065-5650 calBP,12,verbatim
+R383,yes,M306,,Gua Cililin 1 | 1724±15 BP | 1560+/-1700 calBP,1,verbatim
+R384,yes,M307,,Gua Jauharlin 1 | 1576±15 BP | 1530+/-1410 calBP,1,verbatim
+R389,yes,M316,same range 323-424 cal AD (also M319),Mulyosari | 323-424± cal AD | 323-424 cal AD (1627-1526 cal BP),1,verbatim
+R390,yes,M317,same range 1697-1530 cal BC (also M320),Mulyosari | 1697-1530± cal BC | 1697-1530 cal BC (3646-3479 cal BP),1,verbatim
+R391,yes,M318,same range 322-417 cal AD (also M321),Mulyosari | 322-417± cal AD | 322-417 cal AD (1628-1533 cal BP),1,verbatim
+R395,yes,M322,,Situs Doro Bente | 206±16 BP | 300-140 cal. BP,1,letters_digits
+R396,yes,M323,,Situs Doro Bente | 883±16 BP | 660-310 BP,1,verbatim

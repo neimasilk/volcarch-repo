@@ -1,7 +1,7 @@
 """E237 second pass (amendment A4): the same chunks, the same prompt, read by GLM through Claude Code.
 
 usage: python -X utf8 03b_glm_extract.py --smoke MODEL OUTDIR   13 chunks of the four smoke documents
-       python -X utf8 03b_glm_extract.py --go [--workers N] [--effort low]    every chunk of the corpus
+       python -X utf8 03b_glm_extract.py --go [--workers N] [--effort low] [--reverse]    every chunk of the corpus
 out:   results/llm_raw_glm/<stem>__<sha1>.json, results/llm_usage_glm.csv   (smoke: results/smoke_20261222/OUTDIR/)
 GLM is the PI's z.ai subscription. Its terms allow use inside supported tools only, so each call is a Claude Code print
 session started with the PI's own launcher (claude-glm.bat), with no tools: the model can only return text. The key stays in
@@ -64,6 +64,8 @@ def main():
         raw, log = HERE / "results/llm_raw_glm", HERE / "results/llm_usage_glm.csv"
         workers = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 4
         tasks = tasks_for([Path(r["file"]).stem for r in csv.DictReader((HERE / "results/text_log.csv").open(encoding="utf-8")) if r["readable"] == "1"])
+        if "--reverse" in sys.argv:  # a second process from the other end of the list, with its own log
+            tasks, log = tasks[::-1], HERE / "results/llm_usage_glm_b.csv"
     else:
         sys.exit(__doc__)
     raw.mkdir(parents=True, exist_ok=True)

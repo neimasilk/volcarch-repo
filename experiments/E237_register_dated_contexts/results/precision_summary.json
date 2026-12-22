@@ -1,0 +1,39 @@
+{
+ "records": 100,
+ "verdicts": {
+  "correct": 86,
+  "wrong_field": 14
+ },
+ "wrong_fields": {
+  "site": 2,
+  "calibrated_range_as_stated": 2,
+  "method": 1,
+  "lab_code": 10,
+  "age_error": 1,
+  "age_value": 1,
+  "age_unit": 1
+ },
+ "date_and_site_correct": [
+  95,
+  [
+   0.888,
+   0.978
+  ]
+ ],
+ "all_fields_correct": [
+  86,
+  [
+   0.779,
+   0.915
+  ]
+ ],
+ "radiometric_on_page": {
+  "yes": 83,
+  "unclear": 17
+ },
+ "in_indonesia": {
+  "yes": 85,
+  "no": 9,
+  "?": 6
+ }
+}

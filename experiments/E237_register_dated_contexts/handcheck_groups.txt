@@ -7,7 +7,7 @@ Loyang Mendale ; Aceh ; Aceh Tengah ; 5040±130 BP ; 131 ; ok
 Loyang Mendale ; Aceh ; Aceh Tengah ; 3580±100 BP ; 23 184 ; ok
 Loyang Mendale ; Aceh ; Aceh Tengah ; 3115±30 BP ; 24 ; ok
 Loyang Mendale / Ujung Karang ; Aceh ; Aceh Tengah ; 2590±120 BP ; 25 123 ; ok
-Loyang Ujung Karang ; Aceh ; Aceh Tengah ; 4400±120 BP ; 124 ; ok
+Loyang Ujung Karang ; Aceh ; Aceh Tengah ; 4400±120 BP ; 124 K008 ; ok
 Bukit Kerang Pangkalan ; Aceh ; Aceh Tamiang ; 3870±140 BP ; 191 ; ok
 Bukit Kerang Pangkalan ; Aceh ; Aceh Tamiang ; 12550±290 BP ; 198 ; ok
 ? (sekam padi, Bali) ; Bali ; ? ; 2660±100 tahun ; 202 ; ok
@@ -42,22 +42,22 @@ Gua Kidang ; Jawa Tengah ; Blora ; 9440±220 BP ; 207 233 ; ok
 Gua Kidang ; Jawa Tengah ; Blora ; 9600±160 BP ; 227 ; ok
 Gua Kidang ; Jawa Tengah ; Blora ; 5719-5578 cal BP ; 232 ; ok
 Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 82±7 ka ; 179 181 ; fossil
-Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 31 +3/-2 ka ; 180 ; fossil
+Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 31 +3/-2 ka ; 180 K035 ; fossil
 Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 101 +12/-10 ka ; 182 ; fossil
-Leran ; Jawa Tengah ; Rembang ; 2640±150 BP ; 113 133 134 ; ok
+Leran ; Jawa Tengah ; Rembang ; 2640±150 BP ; 113 133 134 K006 ; ok
 Liangan ; Jawa Tengah ; Temanggung ; 234±50 AD ; 116 ; ok
 Liangan ; Jawa Tengah ; Temanggung ; 181±34 AD ; 117 ; soil
 Liangan ; Jawa Tengah ; Temanggung ; 23±28 BC ; 114 ; soil
 Liangan ; Jawa Tengah ; Temanggung ; 1113±60 BC ; 118 ; soil
 Liangan ; Jawa Tengah ; Temanggung ; 2231±25 BP ; 109 120 ; soil
 Ponjen ; Jawa Tengah ; Purbalingga ; 3570±210 BP ; 32 ; ok
-Gua Arca ; Jawa Timur ; Sumenep ; 5850±44 BP ; 88 ; ok
+Gua Arca ; Jawa Timur ; Sumenep ; 5850±44 BP ; 88 K012 ; ok
 Gua karst Campurdarat ; Jawa Timur ; Tulungagung ; 6560±140 BP ; 81 ; ok
 Gua Lawa ; Jawa Timur ; Ponorogo ; 3920±100 BP ; 13 ; ok
 Gua Lawa ; Jawa Timur ; Ponorogo ; 9640±140 BP ; 14 ; ok
-Mulyosari ; Jawa Timur ; Banyuwangi ; 3390±30 BP ; 106 ; ok
+Mulyosari ; Jawa Timur ; Banyuwangi ; 3390±30 BP ; 106 K044 ; ok
 Song Gentong ; Jawa Timur ; Tulungagung ; 7090±70 BP ; 125 ; ok
-Song Gentong ; Jawa Timur ; Tulungagung ; 8760±70 BP ; 126 158 ; ok
+Song Gentong ; Jawa Timur ; Tulungagung ; 8760±70 BP ; 126 158 K002 ; ok
 Song Keplek ; Jawa Timur ; Pacitan ; 24420±1000 BP ; 200 ; ok
 Song Keplek ; Jawa Timur ; Pacitan ; 15880±540 BP ; 163 ; ok
 Song Keplek ; Jawa Timur ; Pacitan ; 8870±210 BP ; 162 ; ok
@@ -73,10 +73,10 @@ Song Perahu ; Jawa Timur ; Tuban ; 7041±79 BP ; 151 ; ok
 Song Perahu ; Jawa Timur ; Tuban ; 6971±80 BP ; 152 ; ok
 Song Terus ; Jawa Timur ; Pacitan ; 9330±90 BP ; 228 ; ok
 Banua Asam ; Kalimantan Selatan ; Hulu Sungai Tengah ; 539-695 BC ; 218 ; ok
-Gua Batu ; Kalimantan Selatan ; ? ; 4828±28 BP ; 95 ; ok
-Gua Batu ; Kalimantan Selatan ; ? ; 5571±30 BP ; 98 ; ok
-Gua Batu ; Kalimantan Selatan ; ? ; 5148±34 BP ; 100 ; ok
-Gua Batu ; Kalimantan Selatan ; ? ; 4954±33 BP ; 101 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 4828±28 BP ; 95 K051 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 5571±30 BP ; 98 K042 K054 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 5148±34 BP ; 100 K050 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 4954±33 BP ; 101 K053 ; ok
 Candi Agung ; Kalimantan Selatan ; Hulu Sungai Utara ; 242-226 BC ; 215 223 ; ok
 Diang Kaung ; Kalimantan Barat ; Kapuas Hulu ; 3613-2779 cal BP ; 204 ; ok
 Gua Babi / Gua Tengkorak ; Kalimantan Selatan ; Tabalong ; 5050±100 BP ; 77 220 93 212 ; ok
@@ -84,10 +84,10 @@ Gua Batu Aji ; Kalimantan Timur ; Kutai Timur ; 8680±50 BP ; 144 ; ok
 Gua Batu Baras ; Kalimantan Selatan ; ? ; 10050±40 BP ; 236 ; ok
 Gua Batu Baras ; Kalimantan Selatan ; ? ; 10480±40 BP ; 237 ; ok
 Gua Batu Baras ; Kalimantan Selatan ; ? ; 3930±30 BP ; 238 ; ok
-Gua Cililin 1 ; Kalimantan Selatan ; Kotabaru ; 1720-1560 cal BP ; 241 ; ok
+Gua Cililin 1 ; Kalimantan Selatan ; Kotabaru ; 1720-1560 cal BP ; 241 K043 ; ok
 Gua Ilas Kenceng ; Kalimantan Timur ; Kutai Timur ; 10310±50 BP ; 145 ; ok
-Gua Payung ; Kalimantan Selatan ; Tanah Bumbu ; 3070±130 BP ; 96 222 213 ; ok
-Gua Payung ; Kalimantan Selatan ; Tanah Bumbu ; 2970±130 BP ; 97 221 ; ok
+Gua Payung ; Kalimantan Selatan ; Tanah Bumbu ; 3070±130 BP ; 96 222 213 K013 K056 ; ok
+Gua Payung ; Kalimantan Selatan ; Tanah Bumbu ; 2970±130 BP ; 97 221 K045 ; ok
 Gua Tengkorak ; Kalimantan Timur ; Kutai Timur ; 11750±50 BP ; 147 ; ok
 Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 2922±45 BP ; 209 217 ; ok
 Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 17953±81 BP ; 210 ; doubt
@@ -95,8 +95,8 @@ Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 19427±97 BP ; 208 ; do
 Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 33730±315 BP ; 211 ; doubt
 Kuta Bataguh ; Kalimantan Tengah ; Kapuas ; 2740±30 BP ; 104 ; ok
 Kuta Bataguh ; Kalimantan Tengah ; Kapuas ; 1840±30 BP ; 105 ; ok
-Liang Bangkai 10 ; Kalimantan Selatan ; Tanah Bumbu ; 6573-6424 cal BP ; 94 ; ok
-Liang Bangkai 10 ; Kalimantan Selatan ; Tanah Bumbu ; 10506-10286 cal BP ; 99 ; ok
+Liang Bangkai 10 ; Kalimantan Selatan ; Tanah Bumbu ; 6573-6424 cal BP ; 94 K057 ; ok
+Liang Bangkai 10 ; Kalimantan Selatan ; Tanah Bumbu ; 10506-10286 cal BP ; 99 K047 ; ok
 Liang Jon ; Kalimantan Timur ; Kutai Timur ; 10240±50 BP ; 146 ; ok
 Liang Kawung ; Kalimantan Barat ; ? ; 3030±180 BP ; 35 ; ok
 Nanga Balang ; Kalimantan Barat ; Kapuas Hulu ; 2550±100 BP ; 31 ; ok
@@ -163,3 +163,11 @@ Gua Pandan ; Sumatera Selatan ; Ogan Komering Ulu ; 6950±260 BP ; 197 ; ok
 Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 4620±290 BP ; 189 79 87 ; ok
 Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 2730±290 BP ; 36 183 ; ok
 Togi Ndrawa ; Sumatera Utara ; Gunungsitoli ; 12170±400 BP ; 83 ; ok
+# Second pass (A4, GLM), checked against the page 2026-12-22; ids K... are in results/handcheck2_judged.csv. New dates:
+Kuta Mapot ; Kalimantan Tengah ; Gunung Mas ; 1740±35 BP ; K038 ; ok
+Panningnge ; Sulawesi Selatan ; Maros ; 7200-7100 cal BP ; K009 ; ok
+Liang Bangkai 1 ; Kalimantan Selatan ; Tanah Bumbu ; 15514-14568 cal BP ; K046 ; ok
+Liang Bangkai 1 ; Kalimantan Selatan ; Tanah Bumbu ; 6045-5920 cal BP ; K014 K055 ; ok
+Liang Bangkai 1 ; Kalimantan Selatan ; Tanah Bumbu ; 3867-3810 cal BP ; K048 ; ok
+Gua Kidang ; Jawa Tengah ; Blora ; 8600±310 BP ; K041 ; ok
+Song Terus ; Jawa Timur ; Pacitan ; 79000±3 BP (U/Th; error as printed, probably 3 ka; the authors ask for further testing) ; K033 ; doubt

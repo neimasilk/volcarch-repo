@@ -12508,3 +12508,8 @@ tidak ada dari Go Frendi.
 - **Pembacaan recall E237 selesai:** 116 dokumen, 1.747 halaman, sepuluh pembaca terpisah; 156 tanggal kelas A, 148 di Indonesia. Dikunci
   dan di-push sebelum dibandingkan. Lintasan 1 saja: 0,72 [0,57; 0,87] tertimbang (penjaga lama 0,67). Yang terlewat terutama tanggal tanpa ±
   dan tanggal yang hanya ada di gambar. Sementara: vonis memakai gabungan dengan GLM, yang masih berjalan.
+- **E237 langkah 3 selesai (± 14.40 WIB): SUCCESS menurut aturan, tetapi tipis.** GLM selesai 14.21 (1.284 dari 1.284). Tujuh tanggal baru → 169 tanggal
+  pra-400 M berbeda. Recall gabungan 0,81 [0,66; 0,95]; presisi 95 dari 100; 0 dari 34 tanggal milik sendiri ada di empat kompilasi.
+  **Catatan kejujuran:** skrip pencocokan semula memberi 0,793, di bawah ambang. Karena koreksi di sekitar ambang rawan bias, ke-148 baris
+  dicocokkan ulang ke dua arah oleh agen yang tidak tahu angka dan ambangnya; hasilnya tiga pasangan tambahan dan nol pembatalan. Register tidak
+  boleh disebut lengkap (C112). H1b tetap parkir.
