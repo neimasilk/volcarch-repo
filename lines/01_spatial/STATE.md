@@ -13,7 +13,7 @@
   no next round, so the C110 corrections must be agreed with the editor before typesetting.
 - **Working file: `submission_jcaa_v0.6.tex`** (v0.5 = accepted file, unchanged; no PDF yet). Done on the PI's word, 22 Dec: "depends
   on the quality of the presence data" removed (§3.3, conclusions), "So the design gain depends on the presence data" removed in
-  §4.1, Kruntelan group thanked. **Open:** the same sentence in the Introduction; the "+0.0510" and "Every analysis" sentences (PI writes);
+  §1 and §4.1, Kruntelan group thanked. **Open:** the "+0.0510" and "Every analysis" sentences (PI writes);
   C111 before the letter to the editor; Go Frendi's agreement.
 - **Waiver:** reply to the editor drafted in the PI's Gmail 22 Dec, not sent.
 
