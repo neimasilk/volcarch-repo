@@ -1,6 +1,6 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-12-22 · **Temperature:** 🟢 WAITING — P2 replacement with reviewers since 30 Nov; nothing due from us
+**Updated:** 2026-12-22 · **Temperature:** 🟢 P2 ACCEPTED by JCAA 22 Dec, in copyediting; corrections (C110) and waiver open
 
 > The session-by-session record of the P2 revisions (Aug–Nov 2026, 529 lines) is in
 > `docs/archive/line_states/01_spatial_STATE_20261130.md`. This file holds only what the next session needs.
@@ -8,6 +8,14 @@
 ---
 
 ## P2 / JCAA #280 — where it stands
+
+- **ACCEPTED 2026-12-22** (editor's mail, 17:45 WIB); copyediting next, with a last chance to edit before typesetting. There is
+  no next round, so the C110 corrections must be agreed with the editor before typesetting.
+- **Working file: `submission_jcaa_v0.6.tex`** (v0.5 = accepted file, unchanged; no PDF yet). Done on the PI's word, 22 Dec: "depends
+  on the quality of the presence data" removed (§3.3, conclusions), "So the design gain depends on the presence data" removed in
+  §4.1, Kruntelan group thanked. **Open:** the same sentence in the Introduction; the "+0.0510" and "Every analysis" sentences (PI writes);
+  C111 before the letter to the editor; Go Frendi's agreement.
+- **Waiver:** reply to the editor drafted in the PI's Gmail 22 Dec, not sent.
 
 - **Round 2, author-rewritten replacement uploaded 2026-11-30 ~10:00 WIB**, as revisions of the 2 Nov files:
   **10667** manuscript (`submission_jcaa_v0.5.tex`, 33 pp., 10,267 words, 22 references) · **10668** supplement v0.4

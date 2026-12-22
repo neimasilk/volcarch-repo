@@ -10,8 +10,8 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 ## 0. Where things stand
 
-- **Both live manuscripts are with reviewers; nothing is due from us.** P2 (JCAA #280): the replacement went out for a new
-  review round on 30 Nov, 22:36 WIB. P8 (*Oceanic Linguistics*): R1 in its second round since 15 Oct, no mail since.
+- **P2 (JCAA #280) was accepted on 22 Dec** and is in copyediting; due from us: waiver request, C110 corrections before
+  typesetting (`lines/01_spatial/STATE.md`). P8 (*Oceanic Linguistics*): R1 in its second round since 15 Oct, no mail since.
 - **Full review and roadmap, 22 Dec (Mata Elang #21):** `docs/research_notes/MATA_ELANG_21_2026_12_22.md`. **Decided
   the same day:** the register of dates (E237) is the program's main work. Seven steps, one at a time.
 - **Program direction decided (K6, PI 2026-11-30, Mata Elang #20):** the program is **records taphonomy** — measuring how
@@ -31,7 +31,7 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 🅿 Parked by the PI (unchanged): PhD correspondence (Verberne, Lamqaddam, Cohen, Vossen) · P7 preprint notice.
 
-**Scorecard: 0 final acceptances · 1 conditional (P8) · 1 in round 2 (P2) · 7 rejections · 1 withdrawn (P17) · 231 experiments**
+**Scorecard: 1 final acceptance (P2, JCAA, 22 Dec) · 1 conditional (P8) · 7 rejections · 1 withdrawn (P17) · 231 experiments**
 (E001–E239; next free **E240**). Data DOIs: D1 `10.5281/zenodo.21882007`, D2 `10.5281/zenodo.21882247`, P8 release
 `10.5281/zenodo.23202245`. The experiment count is a cost figure, not an achievement: 201 of them date from Feb–Apr.
 

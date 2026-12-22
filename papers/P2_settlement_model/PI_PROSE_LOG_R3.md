@@ -2261,3 +2261,16 @@ from Claude's message? Item 1 re-asked in plain form. Item 3 not taken as approv
   until the new version arrives).
 - **State:** nothing is due from us at JCAA. Open on our side: none for this upload. Known weak points of the uploaded
   text are listed in the entries above and in the ledger (C102).
+
+## After acceptance — v0.6, 2026-12-22
+
+- **PI's instruction (chat, 22 Dec):** delete the two claims that E239 does not support; keep the inflation part; add the thanks to the
+  Kruntelan group.
+- **Deleted:** §4.1 "So the design gain depends on the presence data."; §3.3 and conclusions, first half of "The hybrid advantage
+  therefore depends on the quality of the presence data, while its inflation does not."
+- **Change beyond deletion (Claude, to be told to the PI):** the remaining half was made a sentence: "The inflation of the hybrid score does not
+  depend on the quality of the presence data."
+- **Acknowledgements:** sentence drafted by Claude, approved by the PI (covered by the AI declaration: statements after the conclusions).
+- **Not changed, waiting for the PI:** the same §4.1 sentence in the Introduction; "Two differences remain" (§3.3), which now
+  introduces only one sentence.
+- **Checks:** `verify_k1_numbers.py submission_jcaa_v0.6.tex` 39/39. Not compiled (no LaTeX at hand).
