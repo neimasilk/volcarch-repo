@@ -43,7 +43,7 @@
 |---|---|---|
 | each session | Mailbox and the portal's Review Discussion: the editor's answer or a decision | Claude |
 | while waiting (roadmap step 4, ME#21) | ✅ Independent critical read of v0.5 done 22 Dec (the G9 that was skipped); notes kept local until the journal decides: `papers/P2_settlement_model/private/G9_READ_20261222.md` (git-ignored). Next: the PI writes a new abstract and conclusion (± 350 words, Indonesian), kept for the next round; internal codes E0xx/E2xx get descriptive names (C107) | Claude, then PI |
-| while waiting, next | **C111:** recompute P2's other contrasts with site weights (TGB, beta sweep E220, synthetic worlds E222, E224, Table S9) and the sites per fold | Claude |
+| 23 Dec, office PC | (needs `data/processed/dem/`, which is not in git and exists only on the office PC; also copy it to the Mac for the holiday, and compile the v0.6 PDF) **C111:** recompute P2's other contrasts with site weights (TGB, beta sweep E220, synthetic worlds E222, E224, Table S9) and the sites per fold | Claude |
 | if another round | The PI writes the full Introduction himself first (facts: `rewrite_r3/LEMBAR_TULIS_S9_20261130.docx`, part D) → independent read (G9) → rest period (G14) → G1 → upload → G12 | PI, then Claude |
 | if accepted | Waiver application the same day; final-file checks against the JCAA template | PI + Claude |
 | if rejected | Record the decision the same day (WORKSTATE, here, JOURNAL, ledger); choose the next venue first (G15) before touching the text | PI |
