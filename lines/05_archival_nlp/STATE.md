@@ -7,7 +7,7 @@
 > - **Written before any extraction (E237 README, 22 Dec):** amendment **A1** (60 more recall documents from a text-only
 >   stratum; C108) · corpus facts (393 records are not articles; 105 of 125 *Kalpataru* articles have no galley, login page
 >   on all 17 checked; C109) · model name now `deepseek-flash` · smoke outputs moved to `results/smoke_20261130/`.
-> - **Step 2, extraction — ▶ DeepSeek (PI, 22 Dec).** `03_llm_extract.py --go`, outside peak hours (weekdays 08–11 and 13–17
+> - **Step 2, extraction — ▶ DeepSeek (PI, 22 Dec); blocked until the account is topped up (balance USD 0).** `03_llm_extract.py --go`, outside peak hours (weekdays 08–11 and 13–17
 >   WIB). Re-runnable: finished chunks are skipped.
 > - **Step 3, checks:** `04`, `05`; 100 % hand check of the pre-400 candidates; precision 100; recall by a separate reader that
 >   never sees pipeline output (random 60 + strong 60); R2 against C1–C4; R3 with the Gunung Sewu control.

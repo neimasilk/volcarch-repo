@@ -178,7 +178,7 @@ def main():
         content, usage, served, finish_reason = call(key, ch)
         if finish_reason == "402":
             with lock:
-                state["stopped"] = True
+                state["stopped"] = state["no_balance"] = True
             return []
         c = cost(usage)
         with lock:
@@ -212,7 +212,8 @@ def main():
                     pending.add(ex.submit(work, *t))
     uf.close()
     if state["stopped"]:
-        print(f"budget stop at ~USD {state['spent']:.2f}")
+        print("DeepSeek answered 402: the account balance is exhausted" if state.get("no_balance")
+              else f"budget stop at ~USD {state['spent']:.2f}")
     finish(pre_rows, state["calls"], stopped=state["stopped"])
 
 

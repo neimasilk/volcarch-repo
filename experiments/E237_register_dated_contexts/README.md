@@ -123,6 +123,9 @@ data global "not yet tested". Rujukan wajib untuk naskah apa pun dari E237; meto
 PI: "silahkan, ya deepseek". Ekstraksi memakai `deepseek-flash`, sesuai DESIGN §3; tidak ada penyimpangan model. Dijalankan
 sesudah amandemen A1 di-push. Bagian di bawah ini adalah catatan penahanan sampai keputusan itu.
 
+**Percobaan pertama, 22 Des 11.45 WIB: 0 panggilan.** Akun DeepSeek menjawab 402, saldo USD 0,00 (30 Nov: USD 5,79; E237
+sendiri memakai USD 0,023). Menunggu isi ulang oleh PI.
+
 ## Ekstraksi ditahan 30 Nov – 22 Des (riwayat)
 
 PI: "jangan jalankan deepseek sekarang, untuk pembacaan ntar kita pikirkan mana yg murah, pakai haiku atau pakai
