@@ -1,5 +1,5 @@
 """Fix Zenodo draft 19081857 — fill Description (TinyMCE iframe) + Author."""
-import asyncio
+import asyncio, os
 from playwright.async_api import async_playwright
 
 DRAFT_URL = "https://zenodo.org/uploads/19081857"
@@ -31,7 +31,7 @@ async def main():
         ck = page.locator("button:has-text('Reject Unnecessary')")
         if await ck.count(): await ck.first.click(); await page.wait_for_timeout(800)
         await page.fill("input[placeholder*='ORCID iD'], input#username", "0000-0002-1848-167X")
-        await page.fill("input[type='password']", "Ayas_arema_2023")
+        await page.fill("input[type='password']", os.environ["ORCID_PASSWORD"])
         await page.click("button:has-text('Sign in to ORCID')")
         await page.wait_for_timeout(7000)
         auth = page.locator("button#authorize-button")

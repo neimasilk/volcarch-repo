@@ -1,5 +1,5 @@
 """Zenodo upload — v5. Fixed: DOI click, description, author."""
-import asyncio
+import asyncio, os
 from playwright.async_api import async_playwright
 
 PDF = r"C:\Users\neima\Documents\volcarch-repo\papers\P1_taphonomic_framework\submission_v1.0.pdf"
@@ -41,7 +41,7 @@ async def main():
         if await ck.count(): await ck.first.click(); await page.wait_for_timeout(800)
 
         await page.fill("input[placeholder*='ORCID iD'], input#username", "0000-0002-1848-167X")
-        await page.fill("input[type='password']", "Ayas_arema_2023")
+        await page.fill("input[type='password']", os.environ["ORCID_PASSWORD"])
         await page.click("button:has-text('Sign in to ORCID')")
         print("   Waiting for redirect...")
         await page.wait_for_timeout(7000)
