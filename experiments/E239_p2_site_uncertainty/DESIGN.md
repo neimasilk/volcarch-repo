@@ -39,3 +39,9 @@ Part 3: if ≥ 5 % of the random subsets reach the cleaned set's D3, "depends on
 statement about quality. Part 4: a sign change when one block is left out is reported in the text.
 
 **Not tested:** own-background inflation (its +0.04 does not rest on this contrast); Table S9's other rows.
+
+## Notes before the full run
+
+1. A smoke run (3 replicates or seeds of Parts 1 and 2, 22 Dec) showed that the fold partition differed between designs, because
+   E217b derives it from each design's own background. All designs of a seed now share one partition (presences, evaluation points
+   and R0). Whether D3 still reproduces E236's +0.051 is reported. The smoke numbers were seen; no rule was changed.

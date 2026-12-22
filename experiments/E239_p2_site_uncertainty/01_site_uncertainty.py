@@ -116,11 +116,11 @@ def cv(P, seed, designs, tag):
     ev = base.draw_random(W["frame"], len(P) * W["ratio"], rng)
     blk = lambda d: base.assign_blocks(d.x.to_numpy(), d.y.to_numpy())
     pb, eb = blk(P), blk(ev)
+    r0 = background("R0", P, n, rng)
+    uniq = np.unique(np.concatenate([pb, eb, blk(r0)]))  # one fold partition for every design of a seed (DESIGN, note 1)
     out = []
     for name in designs:
-        fixed = background("R0" if name == "R0" else "H", P, n, rng) if name in ("R0", "Hl") else None
-        parts = [pb, eb] + ([blk(fixed)] if fixed is not None else [])
-        uniq = np.unique(np.concatenate(parts))
+        fixed = r0 if name == "R0" else background("H", P, n, rng) if name == "Hl" else None
         got = []
         for test in np.array_split(uniq, base.N_FOLDS):
             tr, te, e = P[~np.isin(pb, test)], P[np.isin(pb, test)], ev[np.isin(eb, test)]
