@@ -12488,3 +12488,6 @@ tidak ada dari Go Frendi.
   Claude ke naskah dan berkas hasil. Catatannya lokal sampai jurnal memutuskan (`papers/P2_settlement_model/private/`).
 - **Langkah 1 selesai (12.02 WIB):** OCR 386 pindaian tuntas, 0 galat; 1.366 dari 1.546 dokumen terbaca. Yang tak terbaca
   (180) sampul dan sejenisnya; semua artikel ber-PDF terbaca. Beban ekstraksi akhir 1.284 potongan dari 715 dokumen.
+- **Saldo DeepSeek diisi PI (USD 9,99).** Uji empat dokumen menemukan kelalaian Claude: pergantian nama model pagi harinya
+  menyalakan mode berpikir (suhu 0 diabaikan, biaya ± 4 kali). Setelan pra-registrasi dipulihkan sebelum ekstraksi korpus;
+  perbandingannya di README E237, "Setelan model" (A2). Ekstraksi korpus dimulai sesudah commit ini.

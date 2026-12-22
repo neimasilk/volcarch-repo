@@ -133,6 +133,32 @@ sesudah amandemen A1 di-push. Bagian di bawah ini adalah catatan penahanan sampa
 **Percobaan pertama, 22 Des 11.45 WIB: 0 panggilan.** Akun DeepSeek menjawab 402, saldo USD 0,00 (30 Nov: USD 5,79; E237
 sendiri memakai USD 0,023). Menunggu isi ulang oleh PI.
 
+**Saldo diisi PI 22 Des siang (USD 9,99).** Uji empat dokumen lalu dijalankan; temuannya di bawah.
+
+## Setelan model: tanpa mode berpikir (A2, 2026-12-22, sebelum ekstraksi korpus)
+
+**Masalah.** Pergantian nama `deepseek-chat` → `deepseek-flash` pagi harinya mengubah setelan tanpa disadari:
+`deepseek-flash` berpikir secara bawaan, dan dalam mode itu `temperature` diabaikan (dokumentasi DeepSeek, dibaca 22 Des).
+Uji asap 30 Nov tidak memuat token berpikir. DESIGN §3 menetapkan "DeepSeek seperti E225, suhu 0".
+
+**Uji** (`a2_effort_test.py`, `a2_compare.py`; 13 potongan dari empat dokumen uji asap; gabungan semua run: 60 tanggal berbeda):
+
+| Setelan | Tanggal berbeda | Kutipan ada di teks | Halaman benar | Biaya 13 potongan, tarif sibuk |
+|---|---|---|---|---|
+| tanpa berpikir, run 1 / run 2 | 46 / 47 | 47/47 · 48/48 | 47/47 · 48/48 | USD 0,024 / 0,026 |
+| berpikir "low" | 52 | 53/53 | 46/53 | USD 0,090 |
+| berpikir "high" (bawaan) | 56 | 57/57 | 45/57 | USD 0,090 |
+
+- Ke-25 tanggal ber-galat (±) di tabel laboratorium ditemukan oleh semua setelan.
+- Selisihnya terutama satu potongan (pendahuluan `purbawidya_78`): enam tanggal kutipan tanpa nama metode, yang dijawab
+  kosong oleh kedua run tanpa berpikir. Sebagian tambahan mode berpikir di luar lingkup ("abad 2 M").
+- Mode berpikir menukar nomor halaman cetak dengan penanda halaman PDF pada sebagian rekaman.
+
+**Keputusan:** setelan pra-registrasi dipakai (`reasoning_effort: none`, suhu 0). **Akibat yang dinyatakan:** tanggal yang
+dikutip di pendahuluan tanpa nama metode bisa terlewat; uji recall mengukurnya. Lintasan kedua dengan mode berpikir (perkiraan
+± USD 4,4 di jam murah) hanya boleh ditambahkan sebagai amandemen **sebelum** pembacaan recall, bukan sesudah melihat hasilnya.
+Empat dokumen uji ini ditandai bila terpilih dalam sampel recall. Keluaran uji: `results/smoke_20261222/`.
+
 ## Ekstraksi ditahan 30 Nov – 22 Des (riwayat)
 
 PI: "jangan jalankan deepseek sekarang, untuk pembacaan ntar kita pikirkan mana yg murah, pakai haiku atau pakai

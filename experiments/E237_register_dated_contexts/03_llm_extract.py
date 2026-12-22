@@ -26,7 +26,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 # "deepseek-chat" (used on 30 Nov) is no longer on DeepSeek's model page; "deepseek-flash" is (checked 2026-12-22, served
 # by V4.1-Flash-1214). The served model is logged per call either way.
 MODEL, CHUNK, MAX_OUT, STOP_USD = "deepseek-flash", 12000, 32000, 5.00
-WORKERS = 8  # parallel calls; at most this many calls can still finish after the budget stop (≈ USD 0.05)
+WORKERS = 16  # parallel calls; at most this many calls can still finish after the budget stop (≈ USD 0.05)
 # Published V4.1-Flash peak rates (E225 README): input cache miss / hit, output, USD per million tokens.
 RATE_MISS, RATE_HIT, RATE_OUT = 0.30, 0.006, 1.20
 
@@ -74,7 +74,9 @@ def load_key():
 
 
 def call(key, text):
-    payload = {"model": MODEL, "temperature": 0, "max_tokens": MAX_OUT, "response_format": {"type": "json_object"},
+    # reasoning_effort "none": deepseek-flash reasons by default, which ignores temperature 0 (README, A2)
+    payload = {"model": MODEL, "temperature": 0, "max_tokens": MAX_OUT, "reasoning_effort": "none",
+               "response_format": {"type": "json_object"},
                "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": text}]}
     for attempt in range(4):
         try:

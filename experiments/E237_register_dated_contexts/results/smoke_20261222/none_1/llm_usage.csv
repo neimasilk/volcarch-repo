@@ -1,0 +1,14 @@
+file,chunk,finish_reason,prompt_tokens,completion_tokens,reasoning_tokens,cost_peak
+purbawidya_78,8441573fce61,stop,3515,5,0,0.001061
+purbawidya_78,7c5563be2925,stop,3223,232,0,0.001245
+purbawidya_78,f9398c1d9353,stop,3625,1212,0,0.002542
+purbawidya_78,1fe02bde18c6,stop,3452,1441,0,0.002765
+purbawidya_78,7c5bab117f25,stop,3349,932,0,0.001182
+purbawidya_78,7a2aa8738b77,stop,2708,5,0,0.000818
+berkalaarkeologi_4201,6c806f407674,stop,3466,887,0,0.002104
+berkalaarkeologi_4201,619d71266d04,stop,4253,3582,0,0.005461
+amerta_3428,95ed0bdfa6bb,stop,3161,1188,0,0.002261
+amerta_3428,6e7c4ebf2332,stop,3937,1633,0,0.003028
+amerta_3428,456056383df6,stop,2900,240,0,0.001045
+amerta_3428,e298901eae6a,stop,3695,5,0,9.8e-05
+amerta_3428,475a6450e953,stop,1518,5,0,0.000349
