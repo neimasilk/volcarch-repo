@@ -131,3 +131,7 @@ articles.
 
 **Line:** 05_archival_nlp (records channel); bridge to 01_spatial (dated points with locations) and 06_thesis (the ~400 CE
 boundary question).
+
+> **Catatan 2026-12-22 (ledger C109).** Kerangka 1.676 rekaman memuat 393 sampul, prakata dan lampiran (pola judul). Di lengan acak,
+> 39 dari 150 rekaman dan 23 dari 120 dokumen terbaca bukan artikel. Laju per artikel terbaca karena itu 12 per 97, bukan 12 per
+> 120; vonis LANJUT tidak berubah.

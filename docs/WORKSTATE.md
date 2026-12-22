@@ -1,6 +1,6 @@
 # WORKSTATE — Orbit Dashboard
 
-**Updated:** 2026-11-30 · **Short by design: ≤ 120 lines.** Dated narrative belongs in `docs/JOURNAL.md`. The long
+**Updated:** 2026-12-22 · **Short by design: ≤ 120 lines.** Dated narrative belongs in `docs/JOURNAL.md`. The long
 version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_snapshot_20261130.md`.
 
 > **In FOCUS MODE (cwd inside `lines/<nn>_*/`) you should not be reading this.** Read that line's `CLAUDE.md` +
@@ -10,8 +10,10 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 ## 0. Where things stand
 
-- **Both live manuscripts are with their journals; nothing is due from us.** P2 (JCAA #280): replacement files uploaded
-  30 Nov. P8 (*Oceanic Linguistics*): R1 in its second review round since 15 Oct.
+- **Both live manuscripts are with reviewers; nothing is due from us.** P2 (JCAA #280): the replacement went out for a new
+  review round on 30 Nov, 22:36 WIB. P8 (*Oceanic Linguistics*): R1 in its second round since 15 Oct, no mail since.
+- **Full review and roadmap, 22 Dec (Mata Elang #21):** `docs/research_notes/MATA_ELANG_21_2026_12_22.md`. **Decided
+  the same day:** the register of dates (E237) is the program's main work. Seven steps, one at a time.
 - **Program direction decided (K6, PI 2026-11-30, Mata Elang #20):** the program is **records taphonomy** — measuring how
   records (inscriptions, excavation reports, databases, colonial archives, find reports) filter the past. This is the
   manifesto's second mechanism. The burial question (H1b: was the buried pre-400 surface inhabited?) is **parked** with
@@ -46,20 +48,21 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 | # | Line | State | Next action | Owner |
 |---|---|---|---|---|
-| 01 | [spatial](../lines/01_spatial/STATE.md) | 🟢 waiting | P2 with the editor. If another round: PI writes the full Introduction first, then an independent read and the rest period (C102) | journal |
+| 01 | [spatial](../lines/01_spatial/STATE.md) | 🟢 waiting | P2 with reviewers since 30 Nov. Roadmap step 4, while waiting: independent read of v0.5 (Claude), then a new abstract and conclusion written by the PI and kept for the next round (C102, C107) | Claude, PI |
 | 02 | [taphonomy](../lines/02_taphonomy/STATE.md) | 🅿 H1b parked | C024 audit of the burial-rate anchors is owed before any P1 submission; P1 stays held | Claude, when warm |
 | 03 | [paleoenv](../lines/03_paleoenv/STATE.md) | 🅿 E216 parked | E234 (30 Nov) withdrew E216's headline: the "0.000" came from an uncited 1/100 factor; only two of seven cores have an established 0–500 CE section, and every terrestrial record that covers the window is in West Java (`experiments/E234_e216_source_route/results/headline_status.md`). E216 parked by the PI. Owed: re-read E214's Dieng leg (C106) | Claude, when warm |
 | 04 | [language_text](../lines/04_language_text/STATE.md) | 🟢 waiting | P8 R1 in second review. E232 designed, runs only after round 2 and the PI's read of the design | journal |
-| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E238 done 30 Nov: NEGATIVE** (charter names match modern desa in their own region no more often than in far controls, 4 % vs 7 %; E226 stays parked). **E237** step 0 done (XRONOS has no Indonesian date; 3 lab-coded comparators frozen); download + OCR running; **extraction on hold** until the PI picks DeepSeek or Haiku (§4) · P23 data v2 done; venue and prose on hold (PI, 30 Nov) | Claude |
+| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237 (roadmap steps 1–3):** 1,546 PDFs on disk, last OCR running 22 Dec; amendment A1 (recall sample + 60 documents) written before extraction; extraction by DeepSeek (PI, 22 Dec). E238 NEGATIVE; P23 parked | Claude |
 | 06 | [thesis](../lines/06_thesis/STATE.md) | 🛑 fallow | Manifesto §1–§2 in the PI's words, whenever he has time. Nothing else | PI |
 | 07 | [career](../lines/07_career/STATE.md) | ✅ clear | Waiting on journals. After P23: **Naskah B** (Indonesian synthesis, national zero-APC journal) | — |
 
 ## 4. Decisions waiting on the PI (at most three per sitting)
 
 1. Ledger item 2 above (a reading).
-2. **E237 extraction model: DeepSeek (as pre-registered) or Haiku — the cheaper one** (PI 30 Nov: "jangan jalankan
-   deepseek sekarang … ntar kita pikirkan"). Extraction is on hold until then; download and OCR run. Cost figures for
-   the choice: E237 README §"Ekstraksi DITAHAN".
+
+**Decided 2026-12-22 (ME#21 §6):** N1 DeepSeek extracts E237 · N2 the register (E237) is the program's main work · N3
+**default rule:** a decision that costs ≤ USD 5, is reversible and is pre-registered runs on its default after three days
+without an answer (the run is logged; the PI can stop it at any time).
 
 Carried over, not urgent: DJKI HKI filing (4 documents in `docs/HKI/`) · ratify SIG G1-bis · dashboard model on the
 30-volcano inventory · courtesy closing notes to Verberne and Lamqaddam (PI's call).
@@ -73,7 +76,7 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
 
 | Paper | Line | Status |
 |---|---|---|
-| **P2** Settlement model | 01 | JCAA #280, round 2. Author-rewritten replacement uploaded 2026-11-30 (10667/10668/10669). Open risk C102. Fee: apply for a waiver on acceptance (PI, 21 Oct) |
+| **P2** Settlement model | 01 | JCAA #280, round 2. Author-rewritten replacement uploaded 2026-11-30, sent to reviewers the same evening. Open risks C102, C107. Fee: apply for a waiver on acceptance (PI, 21 Oct) |
 | **P8** Linguistic fossils | 04 | *Oceanic Linguistics* OL-03-2026-11R1. Conditionally accepted 5 Oct; R1 submitted 15 Oct; second round |
 | **P23** sīma village toponyms | 05 | Drafting slot (G13). Validation PASS (E233). Target DHQ "Case Study"; prose by the PI |
 | **Naskah B** Indonesian synthesis | 07/06 | Next after P23. Outline `docs/drafts/SINTESIS_400M_OUTLINE_DRAFT_20261001.md` |
@@ -92,10 +95,10 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
   This file stays ≤ 120 lines: replace lines, do not stack dated blocks.
 - **Gates:** `docs/SUBMISSION_INTEGRITY_GATE.md` (G1–G16). G13: at most 2 in review, 1 in drafting. G16: the PI writes
   manuscript prose; Claude never drafts or disguises it. **F9** do not count channels · **F10** do not cite the manifesto.
-- **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C107**). No new letter families for codes (C012).
+- **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C110**). No new letter families for codes (C012).
 - **Mata Elang:** only on a journal decision, a new submission, or 14 days. Records in `docs/research_notes/`.
 - **Stop list (K9, as amended 30 Nov):** no new computational experiment for the burial thesis without partner data ·
-  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234 and E238 done); E232
+  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234 and E238 done; nothing new before its step 3 verdict); E232
   waits for P8's second round · no date is promised to anyone outside that needs more than the measured writing rate
   (November: eight sittings in four weeks).
 - **Ideas are kept, not chased:** `docs/IDEA_REGISTRY.md` · `docs/TRIGGER_MAP.md` · `papers/*/PARKED.md` · `docs/drafts/`.

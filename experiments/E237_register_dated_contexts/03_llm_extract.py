@@ -23,7 +23,9 @@ REPO = HERE.parents[1]
 TXT_DIR = REPO / "data/raw/e225_corpus/text_e237"
 RAW = HERE / "results" / "llm_raw"
 RAW.mkdir(parents=True, exist_ok=True)
-MODEL, CHUNK, MAX_OUT, STOP_USD = "deepseek-chat", 12000, 32000, 5.00
+# "deepseek-chat" (used on 30 Nov) is no longer on DeepSeek's model page; "deepseek-flash" is (checked 2026-12-22, served
+# by V4.1-Flash-1214). The served model is logged per call either way.
+MODEL, CHUNK, MAX_OUT, STOP_USD = "deepseek-flash", 12000, 32000, 5.00
 WORKERS = 8  # parallel calls; at most this many calls can still finish after the budget stop (≈ USD 0.05)
 # Published V4.1-Flash peak rates (E225 README): input cache miss / hit, output, USD per million tokens.
 RATE_MISS, RATE_HIT, RATE_OUT = 0.30, 0.006, 1.20

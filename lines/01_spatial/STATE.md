@@ -1,6 +1,6 @@
 # STATE — Line 01 SPATIAL
 
-**Updated:** 2026-11-30 · **Temperature:** 🟢 WAITING — P2 replacement uploaded 30 Nov; nothing due from us
+**Updated:** 2026-12-22 · **Temperature:** 🟢 WAITING — P2 replacement with reviewers since 30 Nov; nothing due from us
 
 > The session-by-session record of the P2 revisions (Aug–Nov 2026, 529 lines) is in
 > `docs/archive/line_states/01_spatial_STATE_20261130.md`. This file holds only what the next session needs.
@@ -13,6 +13,7 @@
   **10667** manuscript (`submission_jcaa_v0.5.tex`, 33 pp., 10,267 words, 22 references) · **10668** supplement v0.4
   (Tables S1–S9) · **10669** response r3. Frozen copies and checksums: `papers/P2_settlement_model/upload_r3_20261130/`.
   G12 passed (files fetched back, identical text). Plain abstract posted to the editor 10:02 WIB.
+- **Sent out for a new round of review 2026-11-30, 22:36 WIB** (editor's notice by mail; read 22 Dec).
 - **Why a replacement:** on 2 Nov the editor ruled that authors must write the text themselves (ledger C093). The PI
   rewrote Methods, Results and Discussion in Indonesian over sessions 1–8 (3–20 Nov); Claude translated and checked.
   The Introduction is the PI's passages of 22 Oct, three pieces received 30 Nov, and sentences copied from his Results
@@ -30,6 +31,7 @@
 | When | What | Who |
 |---|---|---|
 | each session | Mailbox and the portal's Review Discussion: the editor's answer or a decision | Claude |
+| while waiting (roadmap step 4, ME#21) | Independent critical read of v0.5 by a fresh agent (the G9 that was skipped) → list of objections. Then the PI writes a new abstract and conclusion (± 350 words, Indonesian), kept for the next round; internal codes E0xx/E2xx get descriptive names (C107) | Claude, then PI |
 | if another round | The PI writes the full Introduction himself first (facts: `rewrite_r3/LEMBAR_TULIS_S9_20261130.docx`, part D) → independent read (G9) → rest period (G14) → G1 → upload → G12 | PI, then Claude |
 | if accepted | Waiver application the same day; final-file checks against the JCAA template | PI + Claude |
 | if rejected | Record the decision the same day (WORKSTATE, here, JOURNAL, ledger); choose the next venue first (G15) before touching the text | PI |

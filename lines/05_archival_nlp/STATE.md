@@ -1,29 +1,20 @@
 # STATE — Line 05 ARCHIVAL NLP
 
-> **2026-11-30 (evening session) — E238 done (NEGATIVE); E237 step 0 done, run in progress; P23 data follow-ups done.**
-> PI: "baca handoff dan lanjutkan riset sesuai rekomendasi". This line carries the program (K6, records taphonomy).
-> - **E238** `experiments/E238_toponym_matching_null/` — **FAILED / NEGATIVE.** 4 % of the 170 charter names match a
->   modern desa in their own region vs 7 % in each of two far control regions (sign test p = 0.97); |G| = 1 (*rasuk* →
->   Rasukan). Deviation Dev-1: the DESIGN's control lists were too short (2,112 / 1,851 < 2,276) and were extended with
->   far neighbours before any matching. Hamlet sources (OSM, GeoNames) not comparable → desa level only. E226 stays parked.
-> - **E237** `experiments/E237_register_dated_contexts/` — step 0 pushed `765d7df`: three lab-coded comparators frozen
->   (Cochrane 2021 S1; Kaharudin et al. 2020 *JIPA*; Bronson & Glover 1984 *SPAFA Digest*) + D2; **XRONOS holds no
->   Indonesian date**, p3k14c excludes SE Asia; 36 landlocked kabupaten; OCR = rapidocr (installed, free). Scripts
->   01–05 written and smoke-tested (4 docs, 42 records, 0 guard failures). **In progress:** download of all 1,676 PDFs
->   and OCR in 7 shards (no language model). **⏸ Extraction ON HOLD (PI 30 Nov: "jangan jalankan deepseek sekarang …
->   pakai haiku atau pakai deepseek"):** the model is chosen later on cost; `03` refuses to run without `--go`. Haiku
->   would be a logged deviation from DESIGN §3 (see E237 README).
->   **Then (next session):** 100 % hand check of `candidates_pre400.csv`; precision sample 100; recall reading of 60
->   docs by a separate reader that never sees pipeline output; R2 matching against C1–C4; R3 with Gunung Sewu control.
-> - **P23 data** (no venue, no prose asked; PI 30 Nov): v2026-11-30 in `papers/P23_sima_village_toponyms/data/`
->   (12 rows corrected incl. one new case of the *kinon sumusuka* formula; normalised-name column; 266 → 265 names);
->   appendix table `validation/APPENDIX_TABLE_E233.md`. DHQ inquiry stays on hold.
-> - D4 NusaTemu stays the slow track. Decided 9 Nov (PI): P23's G10 by route S; T5/VEGAN parked.
-
-> **2026-10-22 — Nastiti follow-up SENT 09:16 WIB** (orbit; PI "Kirim sekarang"): reply in the 2 Oct thread, text of
-> `docs/correspondence/FOLLOWUP_DRAFTS_20261023.md` §1 unchanged, the same village list re-attached (`papers/P23_sima_village_toponyms/data/daftar_desa_prasasti_abad8-10_v20261002.xlsx`).
-> No answer before it (mailbox incl. spam checked 09:06). **Clock:** G10 route S for P23 opens **5 Nov** (14 days) if she
-> stays silent; 6 Nov fallback → Griffiths/DHARMA or a UGM epigrapher (K8).
+> **2026-12-22 — roadmap of Mata Elang #21; E237 is this line's work, one step at a time.**
+> (`docs/research_notes/MATA_ELANG_21_2026_12_22.md` §4; the 30 Nov narrative is in `docs/JOURNAL.md`.)
+> - **Step 1, preparation — in progress.** 1,546 of 1,676 records have a PDF. Text for all but the last scans; OCR is
+>   running in the background. When it ends: `python -X utf8 02_text_ocr.py` (no `--shard`) writes the full `text_log.csv`.
+> - **Written before any extraction (E237 README, 22 Dec):** amendment **A1** (60 more recall documents from a text-only
+>   stratum; C108) · corpus facts (393 records are not articles; 105 of 125 *Kalpataru* articles have no galley, login page
+>   on all 17 checked; C109) · model name now `deepseek-flash` · smoke outputs moved to `results/smoke_20261130/`.
+> - **Step 2, extraction — ▶ DeepSeek (PI, 22 Dec).** `03_llm_extract.py --go`, outside peak hours (weekdays 08–11 and 13–17
+>   WIB). Re-runnable: finished chunks are skipped.
+> - **Step 3, checks:** `04`, `05`; 100 % hand check of the pre-400 candidates; precision 100; recall by a separate reader that
+>   never sees pipeline output (random 60 + strong 60); R2 against C1–C4; R3 with the Gunung Sewu control.
+> - **Related work to cite:** "Tegiszhol" (LLM mining of Russian/Kazakh journals for ¹⁴C dates; no recall measured).
+> - **E238** done 30 Nov, **NEGATIVE** (4 % of charter names match in their own region vs 7 % in far controls); E226 parked.
+> - **P23** parked (PI, 30 Nov); data v2026-11-30 in its folder; ME#21 proposes it as a second case in the register paper.
+>   Nastiti: silent since 22 Oct → G10 by route S (PI, 9 Nov).
 
 > **2026-10-20 — NEW: D4 NusaTemu (register of chance finds), I-155. Workflow written, not started.** PI: "ide nomer satu silahkan di bikinkan workflow, kasih nama, dll.. untuk pelan2 kita eksekusi".
 > - Start at `papers/D4_nusatemu/README.md` → `WORKFLOW.md`. Also `CODEBOOK.md`, `ETHICS.md`, `SOURCES.md`.
@@ -31,7 +22,7 @@
 > - Pace: no PI time before P2 is uploaded (≤ 16 Nov). Drafting slot stays with P23 (G13).
 > - Sister ideas I-156 (coin hoards), I-157 (VOC hazards) and I-158 (babad stemmatology) are PARKED, with unpark conditions in the registry.
 
-**Updated:** 2026-10-22 · **Temperature:** 📝 P23 drafting — validation ✅ PASS (E233) · E226 T7 parked REVISIT · E225 pilot LANJUT
+**Updated:** 2026-12-22 · **Temperature:** ▶ E237 (register of dates) · P23 parked, validation ✅ PASS (E233) · E226 parked
 
 > **2026-10-19 — P23 validated without an epigrapher (E233, PASS).** PI 19 Oct: "kalau perlu ahli, pivot atau lakukan
 > yg bisa dilakukan tanpa ahli" → the reference is the DHARMA editors' published translations of the same editions.

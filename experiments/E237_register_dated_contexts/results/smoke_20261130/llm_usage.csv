@@ -1,0 +1,14 @@
+file,chunk,chars,model_served,finish_reason,prompt_tokens,completion_tokens,reasoning_tokens,prompt_cache_hit_tokens,prompt_cache_miss_tokens,cost_usd_est,cum_usd_est
+purbawidya_78.pdf,8441573fce61,9788,deepseek-flash,stop,3515,5,,0,3515,0.001061,0.0011
+purbawidya_78.pdf,7c5563be2925,9197,deepseek-flash,stop,3223,227,,384,2839,0.001126,0.0022
+purbawidya_78.pdf,f9398c1d9353,9504,deepseek-flash,stop,3625,1223,,384,3241,0.002442,0.0046
+purbawidya_78.pdf,1fe02bde18c6,9276,deepseek-flash,stop,3452,1537,,384,3068,0.002767,0.0074
+purbawidya_78.pdf,7c5bab117f25,9259,deepseek-flash,stop,3349,920,,384,2965,0.001996,0.0094
+purbawidya_78.pdf,7a2aa8738b77,5968,deepseek-flash,stop,2708,5,,384,2324,0.000706,0.0101
+berkalaarkeologi_4201.pdf,6c806f407674,11711,deepseek-flash,stop,3466,5,,384,3082,0.000933,0.011
+berkalaarkeologi_4201.pdf,619d71266d04,11814,deepseek-flash,stop,4253,3216,,384,3869,0.005022,0.0161
+amerta_3428.pdf,95ed0bdfa6bb,10171,deepseek-flash,stop,3161,827,,384,2777,0.001828,0.0179
+amerta_3428.pdf,6e7c4ebf2332,11725,deepseek-flash,stop,3937,1419,,384,3553,0.002771,0.0207
+amerta_3428.pdf,456056383df6,9161,deepseek-flash,stop,2900,235,,384,2516,0.001039,0.0217
+amerta_3428.pdf,e298901eae6a,11564,deepseek-flash,stop,3695,5,,384,3311,0.001002,0.0227
+amerta_3428.pdf,475a6450e953,2915,deepseek-flash,stop,1518,5,,384,1134,0.000349,0.023

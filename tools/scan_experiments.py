@@ -310,6 +310,16 @@ def generate_index(experiments):
         lines.append(f"- **{s}:** {c}")
     lines.append("")
 
+    # What the label means (ledger C001, 2026-12-22): SUCCESS is self-assigned at run time and is not an audit result.
+    success = [e["id"] for e in experiments if e.get("status") == "SUCCESS"]
+    early = [i for i in success if int(i[1:]) <= 211]
+    lines.append("> **How to read SUCCESS.** The label was given by the project itself when the experiment was run: the")
+    lines.append("> script finished and the criterion set at that time was met. It is **not** an independent check, and it does")
+    lines.append(f"> not mean that the claim still stands. {len(early)} of the {len(success)} date from the first ten weeks (E001–E211) and were")
+    lines.append("> not audited one by one. Before using a result, read the correction notes in its README and")
+    lines.append("> `docs/CRITIQUE_LEDGER.md`. The number of experiments is a cost figure, not evidence.")
+    lines.append("")
+
     # Per-line breakdown (lines/ navigation layer)
     lines.append("## By Line of Inquiry")
     lines.append("")

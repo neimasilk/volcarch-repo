@@ -28,11 +28,11 @@ costs two files, not a migration.
 
 | # | Line | Question | Papers | Exp | State |
 |---|---|---|---|---|---|
-| **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 80 | 🟢 P2 with JCAA (round 2; replacement uploaded 2026-11-30) |
+| **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 80 | 🟢 P2 with JCAA reviewers (new round since 2026-11-30) |
 | **02** | [`02_taphonomy`](02_taphonomy/) | Does volcanism actually destroy or hide the record? | P1, D2, ~~P7~~, ~~P3~~ | 47 | 🅿 H1b parked (K6); C024 audit owed before P1 |
 | **03** | [`03_paleoenv`](03_paleoenv/) | Can a paleo-environmental measurement *falsify* the thesis? | ~~(E216 → VHA)~~ | 4 | 🅿 E216 parked 2026-11-30 after E234 withdrew its headline; E214 re-read owed |
 | **04** | [`04_language_text`](04_language_text/) | What do language and texts preserve of the substrate? | P8, P9, ~~P5~~, P19, ~~P16~~ | 70 | 🟢 P8 R1 in second review; E232 designed |
-| **05** | [`05_archival_nlp`](05_archival_nlp/) | What do archives and inscriptions record, and can NLP extract it? | **P23**, D1, **D4 NusaTemu**, P21 (+ HKI product) | 19 | ▶ E237 (register of dates) and E238 (village-name matching) pre-registered 2026-11-30, not run; P23 venue and prose on hold |
+| **05** | [`05_archival_nlp`](05_archival_nlp/) | What do archives and inscriptions record, and can NLP extract it? | **P23**, D1, **D4 NusaTemu**, P21 (+ HKI product) | 19 | ▶ E237 (register of dates), the program's main work since 2026-12-22; E238 NEGATIVE; P23 parked |
 | **06** | [`06_thesis`](06_thesis/) | The original question. Synthesis. | P0/MASTERPIECE, P18, Naskah B | 30 | 🛑 **fallow — subtract-only**; L1 amended, manifesto v5.1 |
 | **07** | [`07_career`](07_career/) | PhD, funding, exposure, HKI. *Not a research line.* | — | 0 | ✅ nothing unsent; waiting on journals |
 

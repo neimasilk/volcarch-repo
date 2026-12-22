@@ -1,6 +1,6 @@
 # Experiment Index
 
-**Generated:** 2026-11-30 15:49
+**Generated:** 2026-12-22 11:26
 **Total:** 230 experiments
 **Regenerate:** `python tools/scan_experiments.py`
 
@@ -26,6 +26,12 @@
 - **SCOPING — Phase 0 (p:** 1
 - **Phase 0 — corpus sec:** 1
 - **PRE-REGISTERED (deci:** 1
+
+> **How to read SUCCESS.** The label was given by the project itself when the experiment was run: the
+> script finished and the criterion set at that time was met. It is **not** an independent check, and it does
+> not mean that the claim still stands. 124 of the 139 date from the first ten weeks (E001–E211) and were
+> not audited one by one. Before using a result, read the correction notes in its README and
+> `docs/CRITIQUE_LEDGER.md`. The number of experiments is a cost figure, not evidence.
 
 ## By Line of Inquiry
 

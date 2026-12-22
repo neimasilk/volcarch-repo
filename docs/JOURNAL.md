@@ -12456,3 +12456,28 @@ tidak ada dari Go Frendi.
   E237 (perkiraan token; tarif Haiku belum dicek, akan dicek dari dokumentasi resmi). Bila Haiku dipilih: penyimpangan
   dari DESIGN §3, dan keterpisahan pengekstraksi–pemeriksa melemah (keduanya keluarga Claude); pembaca recall harus
   berbeda dari pengekstraksi. Tercatat di WORKSTATE §4 butir 2 dan STATE line 05.
+
+## 2026-12-22 (Selasa) — Mata Elang #21: tinjauan menyeluruh, peta jalan tujuh langkah; E237 amandemen A1  [orbit]
+
+- **PI:** "baca handoff, kemudian saatnya melakukan review menyeluruh, ini adalah proyek ambisius saya, entah berhasil
+  atau tidak, review, kritik, dan kasih saran, kemudian buat peta jalan kemudian mari kita jalankan satu2".
+- **Kotak surat (sejak 28 Nov):** satu surat jurnal, JCAA 30 Nov 22.36 WIB: berkas pengganti P2 dikirim untuk ronde review
+  baru. Pencarian pertama menurut nama jurnal tidak menemukannya; pencarian menurut pengirim menemukannya. OL: tidak ada.
+  Portal tidak dicek.
+- **Tinjauan:** `docs/research_notes/MATA_ELANG_21_2026_12_22.md`. Usul utama: E237 menjadi karya utama program; peta
+  jalan tujuh langkah; ukuran berhasil diperiksa 30 Juni 2027. Menunggu PI: N1 (model), N2, N3.
+- **E237, sebelum ekstraksi apa pun:** (a) sampel recall 60 dokumen acak terlalu lemah untuk aturan keputusannya
+  (simulasi dari uji coba: SUCCESS palsu ±21 % bila recall sebenarnya 0,65) → amandemen A1, 60 dokumen dari strata tanda
+  kuat berbasis regex teks, ambang tidak berubah; (b) 393 dari 1.676 rekaman bukan artikel; (c) 105 artikel *Kalpataru*
+  tanpa galley; 17 dari 17 yang diperiksa dialihkan ke laman login, tidak ditembus; (d) 41 baris XRONOS tanpa negara maupun
+  koordinat, tidak ada yang berkode Indonesia; (e) keluaran uji asap 30 Nov dipindah ke `smoke_20261130/`; (f) teks: 237
+  dokumen berlapis teks selesai, OCR sisa pindaian berjalan di latar belakang.
+- **Karya sejenis ditemukan:** proyek "Tegiszhol" (jurnal Rusia/Kazakh, LLM, tanggal radiokarbon). Batas kebaruan
+  E237 dicatat di README-nya.
+- **Koreksi diri saat menulis:** draf tinjauan menyebut "belasan" eksperimen SUCCESS sudah dikoreksi; hitungan ulang
+  README menemukan sedikitnya delapan dari kelompok E001–E211, dan teksnya dibetulkan.
+- **Ledger:** C107 (keterbacaan P2 v0.5), C108 (recall E237, diperbaiki), C109 (kerangka dan *Kalpataru*); C001 ditutup
+  dengan catatan "How to read SUCCESS" di kepala indeks eksperimen.
+- **Belum:** ekstraksi E237; G9 atas P2; C106; C024.
+- **Keputusan PI (hari yang sama):** "silahkan, ya deepseek" → N1 DeepSeek; N2 register = karya utama; N3 aturan bawaan;
+  commit dan push. Amandemen A1 di-push sebelum ekstraksi dimulai.

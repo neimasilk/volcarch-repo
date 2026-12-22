@@ -1,6 +1,7 @@
 # E237: Register pertanggalan radiometrik dari lima jurnal arkeologi Indonesia (fase 2 dari E225)
 
-**Status:** PRE-REGISTERED (DESIGN.md, 2026-11-30) — **langkah 0 selesai 2026-11-30**; ekstraksi belum dijalankan.
+**Status:** PRE-REGISTERED (DESIGN.md, 2026-11-30) — langkah 0 selesai 2026-11-30; **amandemen A1 dan catatan korpus
+2026-12-22**; ekstraksi belum dijalankan.
 **Line:** 05_archival_nlp (jembatan ke 02_taphonomy, 06_thesis) · **Meneruskan:** E225 (uji coba, LANJUT)
 
 **Hypothesis:** lima jurnal arkeologi BRIN memuat register pertanggalan radiometrik awal yang bisa diekstraksi dengan
@@ -68,7 +69,61 @@ Skrip `01_download.py` → `02_text_ocr.py` → `03_llm_extract.py` → `04_veri
 pada 4 dokumen uji coba: 42 catatan, 0 gagal penjaga kutipan, model yang melayani `deepseek-flash`, USD 0,023.
 Prefilter dikalibrasi pada korpus uji coba: mengirim 37 % teks, kehilangan 3 dari 296 halaman tanggal radiometrik.
 
-## ⏸ Ekstraksi DITAHAN (PI, 2026-11-30)
+## Amandemen dan catatan korpus, 2026-12-22 — ditulis sebelum ekstraksi apa pun
+
+**A1. Sampel recall ditambah 60 dokumen dari strata "tanda kuat".** Ditemukan saat tinjauan ME#21.
+- **Masalah.** Pada lengan acak uji coba E225, 40 catatan radiometrik ada di 11 dari 120 dokumen. Jadi 60 dokumen acak
+  (DESIGN §3) hanya memuat ±19 tanggal (90 %: 5–37). Simulasi (gagal-temu mengelompok per dokumen): bila recall
+  sebenarnya 0,65, peluang hasil ≥ 0,80, yaitu SUCCESS palsu, ±21 %; bila sebenarnya 0,90, peluang gagal ±14 %.
+- **Perbaikan.** Dokumen terbaca dibagi dua strata dengan regex pada teks, tanpa keluaran model (`05_samples.py`,
+  `STRONG`: angka ± galat dengan satuan umur, kode lab, atau nama metode). Diambil **60 lagi** dari strata kuat (seed
+  20261222). Simulasi: SUCCESS palsu turun ke ±1 %, gagal pada recall 0,90 ke ±1 %. Di sekitar 0,80 vonisnya tetap
+  untung-untungan (±50 %), berapa pun ukuran sampelnya; karena itu selang 90 % selalu dilaporkan.
+- **Penduga.** Recall = (D_k·r_k + D_l·r_l)/(D_k + D_l). r_k dari 60 dokumen strata kuat; r_l dari dokumen strata lemah di
+  dalam 60 dokumen acak yang asli; D = perkiraan jumlah tanggal tiap strata (rata-rata per dokumen sampel × jumlah
+  dokumen strata). Selang 90 % dari bootstrap per dokumen. Bila strata lemah dalam sampel tak memuat tanggal, recall =
+  r_k, dan itu dinyatakan.
+- **Yang tidak berubah:** ambang DESIGN §5 (0,80 dan 0,50), sampel acak 60 yang asli (angkanya tetap dilaporkan
+  sendiri), pembaca kedua yang terpisah dari pipeline, dan pembacaan dokumen utuh tanpa prefilter.
+- **Batas:** jumlah tanggal per dokumen dalam simulasi berasal dari keluaran pipeline E225, bukan dari pembacaan manusia.
+
+**Korpus.** Hitungan memakai pola judul (cover, preface, appendix dan sejenisnya), jadi perkiraan.
+
+| Jurnal | Rekaman | Artikel | Artikel dengan PDF |
+|---|---|---|---|
+| *Berkala Arkeologi* | 828 | 645 | 641 |
+| *Amerta* | 467 | 307 | 301 |
+| *Naditira Widya* | 153 | 105 | 104 |
+| *Kalpataru* | 125 | 125 | **20** |
+| *Purbawidya* | 103 | 101 | 101 |
+| **Jumlah** | **1.676** | **1.283** | **1.167** |
+
+- "1.676 artikel" di DESIGN berarti 1.676 **rekaman**; 393 di antaranya bukan artikel. Kerangkanya tidak diubah.
+- **Lubang *Kalpataru*.** 105 artikelnya tidak punya galley; 17 halaman yang diperiksa (15 di antaranya acak)
+  semuanya dialihkan ke laman login. Statusnya di
+  `download_log.csv` ("no galley") menyesatkan. Login tidak ditembus. Register berlaku untuk empat jurnal plus sebagian
+  kecil *Kalpataru*, dan recall hanya berlaku untuk dokumen yang terbaca. Pengisian dari salinan terbuka yang sah =
+  langkah terpisah sesudah hasil.
+- Tanpa PDF di portal juga: *Situs Liangan: ragam data, kronologi, dan aspek keruangan* (Berkala Arkeologi, DOI
+  10.30883/jba.v35i1.37) dan artikel Gua Lawa, Ponorogo (*Amerta*). Keduanya relevan untuk R3; dicari terpisah.
+- "Tak terbaca" pada lintasan OCR pertama (122 dokumen) semuanya 1–3 halaman; contoh yang diperiksa adalah sampul.
+- **XRONOS** dicek ulang dengan kotak koordinat lebih lebar: dua baris yang jatuh di dalamnya adalah Port Essington,
+  Australia. Tidak ada baris berkode ID; 41 baris tanpa negara maupun koordinat, 15 yang dilihat bukan Indonesia.
+
+**Model.** Nama `deepseek-chat` tidak ada lagi di halaman model DeepSeek; skrip kini memakai `deepseek-flash` (dilayani
+V4.1-Flash-1214). Keluaran uji asap 30 Nov dipindah ke `results/smoke_20261130/` supaya tidak bercampur versi: keempat
+dokumennya diekstraksi ulang.
+
+**Karya sejenis.** Proyek "Tegiszhol" (calgacus.srht.site/tegiszhol, dibaca 22 Des) menambang tanggal radiokarbon dari
+jurnal berbahasa Rusia dan Kazakh dengan LLM. Menurut halamannya ia belum mengukur recall, dan tumpang tindih dengan basis
+data global "not yet tested". Rujukan wajib untuk naskah apa pun dari E237; metodenya sendiri bukan kebaruan kita.
+
+## ▶ Keputusan model: DeepSeek (PI, 2026-12-22)
+
+PI: "silahkan, ya deepseek". Ekstraksi memakai `deepseek-flash`, sesuai DESIGN §3; tidak ada penyimpangan model. Dijalankan
+sesudah amandemen A1 di-push. Bagian di bawah ini adalah catatan penahanan sampai keputusan itu.
+
+## Ekstraksi ditahan 30 Nov – 22 Des (riwayat)
 
 PI: "jangan jalankan deepseek sekarang, untuk pembacaan ntar kita pikirkan mana yg murah, pakai haiku atau pakai
 deepseek". Unduhan dan OCR (tanpa model bahasa) tetap jalan. `03_llm_extract.py` menolak berjalan tanpa `--go`.
@@ -76,6 +131,17 @@ deepseek". Unduhan dan OCR (tanpa model bahasa) tetap jalan. `03_llm_extract.py`
 Bahan untuk keputusan (perkiraan dari korpus uji coba, belum dari korpus penuh): ±1.800 potongan teks, ±7–8 juta token
 masukan dan ±1–1,5 juta token keluaran. DeepSeek V4.1-Flash dengan tarif Oktober: ±USD 3–4; saldo 30 Nov USD 5,79.
 Tarif Haiku belum dicek; dicek dari dokumentasi resmi saat keputusan diambil, bukan dari ingatan.
+
+**Diperbarui 2026-12-22 (beban diukur dari teks, tarif dari halaman resmi):** 1.231 potongan, ±3,9 juta token masukan, dari
+1.280 dokumen terbaca; sisa OCR menambah sedikit. Keluaran diperkirakan 0,5–0,9 juta token.
+
+| Pilihan | Tarif per juta token (masuk / keluar) | Perkiraan seluruhnya |
+|---|---|---|
+| DeepSeek Flash, di luar jam sibuk | USD 0,15 / 0,60 | ± USD 1 |
+| DeepSeek Flash, jam sibuk (Senin–Jumat 08–11 dan 13–17 WIB) | USD 0,30 / 1,20 | ± USD 2,5 |
+| Claude Haiku 5.5 (prompt ≤ 100 ribu token; Batch −50 %) | USD 0,10 / 0,50 | ± USD 1–2 (token berpikir ikut dihitung) |
+
+Haiku memerlukan kunci API Anthropic, yang tidak ada di `.env`. **Saran Claude: DeepSeek**, di luar jam sibuk.
 
 **Bila Haiku yang dipilih**, itu penyimpangan dari DESIGN §3 ("Model: DeepSeek seperti E225") dan dicatat di sini
 sebelum run. Akibat yang harus dinyatakan: (1) model pengekstraksi dan pemeriksa (Claude) berasal dari keluarga yang
