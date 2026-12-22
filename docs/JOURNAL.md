@@ -12494,3 +12494,7 @@ tidak ada dari Go Frendi.
 - **Langkah 2 selesai (± 12.33 WIB):** 1.284 potongan, 1.009 rekaman mentah, di bawah USD 1. Penjaga kutipan ternyata menggugurkan
   kutipan yang benar (87 dari 120) karena spasi dan ± yang hilang di teks PDF → A3, dicatat sebelum cek tangan. Hitungan
   otomatis: 215 kandidat pra-400 M berbeda. **Belum hasil:** cek tangan, presisi dan recall belum ada.
+- **Cek tangan E237 selesai:** 229 kandidat dibaca terhadap gambar halaman oleh lima agen; 12/12 pengecoh tertangkap; 0 tanggal
+  karangan. Digabung tangan menjadi **162 tanggal pra-400 M berbeda (sementara)**, 147 dari konteks manusia. Pedalaman Jawa: delapan
+  tanggal dari empat situs; yang dari Liangan (234 ± 50 M, arang) sudah dikenal (C037) dan tetap tanpa konteks. H1b tetap parkir.
+  Presisi, recall dan R2 belum ada; recall ditahan sampai PI memutuskan lintasan kedua.

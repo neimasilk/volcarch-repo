@@ -218,7 +218,42 @@ kedua untuk sampel recall juga harus berbeda dari pengekstraksi: bila ekstraksi 
 2. ✅ Keputusan PI: DeepSeek. ⏸ `03_llm_extract.py --go` menunggu isi ulang saldo.
 3. `04`, `05`, lalu cek tangan, sampel presisi, pembacaan recall, R2 dan R3.
 
-**Result:** — (belum dijalankan)
+## Hasil sementara cek tangan (2026-12-22) — recall dan presisi BELUM ada, jadi belum ada vonis
+
+**Ketelitian pembaca.** Lima agen (Claude Sonnet) membaca 241 rekaman terhadap gambar halaman: **12 dari 12 pengecoh tertangkap**,
+semuanya dengan angka aslinya. Pengendali memeriksa ulang 24 rekaman acak yang dinyatakan benar: umur dan galat 24/24 cocok. (24 itu
+diambil dari halaman yang teksnya bisa dicari; lima pindaian yang terundi dilewati, jadi pindaian belum terwakili.)
+
+**229 kandidat sungguhan:** 207 cocok di semua kolom, 22 salah di salah satu kolom (nama situs, ujung rentang, rentang hunian
+dibaca sebagai rentang kalibrasi), 0 tidak ada di halamannya.
+
+**R1 sementara: 162 tanggal berbeda** (`results/register_pre400.csv`; pengelompokan tangan di `handcheck_groups.txt`, 12
+rekaman dikeluarkan dengan alasan di `handcheck_excluded.txt`):
+
+| Tanda | Jumlah | Arti |
+|---|---|---|
+| ok | 147 | tanggal laboratorium dari konteks manusia atau arkeologi |
+| doubt | 8 | halamannya tidak menjelaskan apa yang ditanggali |
+| soil | 4 | sampel tanah Liangan; tidak menanggali hunian |
+| fossil | 3 | teras fosil Ngandong |
+
+- Ke-147 tanggal "ok" berasal dari 78 nama situs. 146 dari 162 juga lolos penjaga kutipan lama.
+- Hanya 46 dari 162 tercetak dengan kode laboratorium **di halaman yang dibaca** (bagian lain artikelnya tidak dicari).
+- 34 tanggal berasal dari penelitian artikel itu sendiri menurut pembaca; sisanya dikutip atau tidak jelas.
+
+**R3 sementara (pedalaman Jawa Tengah, DIY, Jawa Timur).** Kontrol positif lulus: 22 tanggal dari Gunung Sewu (syarat ≥ 5).
+Di kabupaten tak berpantai ada delapan tanggal "ok" dari empat situs: Gua Kidang, Blora (4) · Gua Lawa, Ponorogo (2) · Ponjen,
+Purbalingga (3570 ± 210 BP) · Liangan, Temanggung (234 ± 50 M).
+- **Liangan bukan temuan baru dan belum membuktikan hunian** (ledger C037). Arang kayu, kotak U15T35, tanpa kode lab dan tanpa
+  uraian konteks; sumbernya laporan 2016 yang tak terbit, dikutip Riyanto 2017 (hlm. 145). Empat tanggal pra-400 lainnya dari situs itu
+  sampel tanah. Untuk 2231 ± 25 BP, Noerwidi 2016 (hlm. 94–95) sendiri menduga rangka abad ke-9–10 dikubur ulang di tanah yang
+  lebih tua; gambar di halaman yang sama mencetak 2251 ± 25.
+- Gua Kidang dan Gua Lawa adalah gua, bukan permukaan yang tertimbun endapan gunung api.
+
+**Batas.** Provinsi dan kabupaten sebagian berasal dari pengetahuan pembaca, bukan dari halaman. Tanggal yang sama dengan
+cetakan berbeda digabung, jadi 162 cenderung hitungan bawah. Angka ini bisa bertambah bila lintasan kedua disetujui.
+
+**Result:** — (menunggu presisi, recall dan R2)
 
 **Conclusion:** —
 

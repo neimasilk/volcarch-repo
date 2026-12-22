@@ -9,9 +9,9 @@
 >   on all 17 checked; C109) · model name now `deepseek-flash` · smoke outputs moved to `results/smoke_20261130/`.
 > - **Step 2, extraction — ✅ done 22 Dec** (DeepSeek without reasoning, as pre-registered: A2). 1,284 chunks, 1,009 raw records.
 >   Open, PI: a second pass with reasoning (≤ ± USD 4.4)? To be settled **before** the recall reading.
-> - **Step 3, checks — ▶ in progress 22 Dec.** `04` done with the corrected quote guard (A3): 215 distinct pre-400 candidates + 14
->   to look up, **automatic count, not a result**. Hand check by five readers on page images (`06_handcheck_packs.py`, 12
->   decoys; key in `results/handcheck_key.csv`). Then `05`; 100 % hand check of the pre-400 candidates; precision 100; recall by a separate reader that
+> - **Step 3, checks — ▶ in progress 22 Dec.** `04` done with the corrected quote guard (A3): hand check of all 229 candidates
+>   done (12/12 decoys caught): **162 distinct pre-400 dates, interim** (147 from a human context, 78 site names;
+>   `results/register_pre400.csv`). No verdict yet: precision, recall and R2 are open, waiting on the second-pass decision. `05`; 100 % hand check of the pre-400 candidates; precision 100; recall by a separate reader that
 >   never sees pipeline output (random 60 + strong 60); R2 against C1–C4; R3 with the Gunung Sewu control.
 > - **Related work to cite:** "Tegiszhol" (LLM mining of Russian/Kazakh journals for ¹⁴C dates; no recall measured).
 > - **E238** done 30 Nov, **NEGATIVE** (4 % of charter names match in their own region vs 7 % in far controls); E226 parked.

@@ -1,0 +1,51 @@
+{
+  "records_page_checked": 229,
+  "excluded": 12,
+  "distinct_dates": 162,
+  "by_flag": {
+    "ok": 147,
+    "doubt": 8,
+    "fossil": 3,
+    "soil": 4
+  },
+  "distinct_sites_ok": 78,
+  "strict_guard_only": 146,
+  "own": 34,
+  "with_lab_code": 46,
+  "by_island": {
+    "Sumatra": 27,
+    "Bali-Nusa Tenggara": 12,
+    "Jawa": 51,
+    "Kalimantan": 32,
+    "Maluku": 6,
+    "Papua": 7,
+    "Sulawesi": 27
+  },
+  "by_island_ok": {
+    "Sumatra": 27,
+    "Bali-Nusa Tenggara": 10,
+    "Jawa": 44,
+    "Kalimantan": 29,
+    "Maluku": 6,
+    "Papua": 7,
+    "Sulawesi": 24
+  },
+  "r3_landlocked": [
+    "Gua Kidang (Blora): 7770±220 BP [ok]",
+    "Gua Kidang (Blora): 9440±220 BP [ok]",
+    "Gua Kidang (Blora): 9600±160 BP [ok]",
+    "Gua Kidang (Blora): 5719-5578 cal BP [ok]",
+    "Ngandong, teras Bengawan Solo (Blora): 82±7 ka [fossil]",
+    "Ngandong, teras Bengawan Solo (Blora): 31 +3/-2 ka [fossil]",
+    "Ngandong, teras Bengawan Solo (Blora): 101 +12/-10 ka [fossil]",
+    "Liangan (Temanggung): 234±50 AD [ok]",
+    "Liangan (Temanggung): 181±34 AD [soil]",
+    "Liangan (Temanggung): 23±28 BC [soil]",
+    "Liangan (Temanggung): 1113±60 BC [soil]",
+    "Liangan (Temanggung): 2231±25 BP [soil]",
+    "Ponjen (Purbalingga): 3570±210 BP [ok]",
+    "Gua Lawa (Ponorogo): 3920±100 BP [ok]",
+    "Gua Lawa (Ponorogo): 9640±140 BP [ok]"
+  ],
+  "gunung_sewu_control": 22
+}

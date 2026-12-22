@@ -1,0 +1,165 @@
+# One line per distinct date, merged by hand from the page readings (2026-12-22): site ; province ; regency ; date ; ids ; flag
+# flag: ok = laboratory date from a human/archaeological context; soil = soil sample or context said not to date people;
+#       fossil = hominin/fossil terrace; doubt = the page does not settle what was dated. Conflicting prints of one date are merged.
+Loyang Mendale ; Aceh ; Aceh Tengah ; 7525±70 BP ; 22 ; ok
+Loyang Mendale ; Aceh ; Aceh Tengah ; 7400±140 BP ; 132 ; ok
+Loyang Mendale ; Aceh ; Aceh Tengah ; 5040±130 BP ; 131 ; ok
+Loyang Mendale ; Aceh ; Aceh Tengah ; 3580±100 BP ; 23 184 ; ok
+Loyang Mendale ; Aceh ; Aceh Tengah ; 3115±30 BP ; 24 ; ok
+Loyang Mendale / Ujung Karang ; Aceh ; Aceh Tengah ; 2590±120 BP ; 25 123 ; ok
+Loyang Ujung Karang ; Aceh ; Aceh Tengah ; 4400±120 BP ; 124 ; ok
+Bukit Kerang Pangkalan ; Aceh ; Aceh Tamiang ; 3870±140 BP ; 191 ; ok
+Bukit Kerang Pangkalan ; Aceh ; Aceh Tamiang ; 12550±290 BP ; 198 ; ok
+? (sekam padi, Bali) ; Bali ; ? ; 2660±100 tahun ; 202 ; ok
+Gilimanuk ; Bali ; Jembrana ; 2320±146 BP ; 2 4 170 ; ok
+Gilimanuk ; Bali ; Jembrana ; 2399±56 BP ; 168 ; doubt
+Gilimanuk ; Bali ; Jembrana ; 2583±55 BP ; 169 ; doubt
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 33100±1260 BP ; 196 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 15520±250 BP ; 192 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 12200±160 BP ; 190 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 12060±180 BP ; 16 153 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 9780±230 BP ; 157 231 128 9 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 9150±390 BP ; 130 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 8760±170 BP ; 230 159 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 6620±110 BP ; 155 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 4120±100 BP ; 38 ; ok
+Gua Braholo ; DI Yogyakarta ; Gunungkidul ; 3050±100 BP ; 129 ; ok
+Gunung Wingko ; DI Yogyakarta ; Bantul ; 1990±90 BP ; 135 ; ok
+Bukit Arat ; Jambi ; Kerinci ; 1390±260 BC ; 66 ; ok
+Bukit Arat ; Jambi ; Kerinci ; 1205±270 BC ; 68 ; ok
+Ceruk Landai ; Jambi ; Merangin ; 2956±183 cal BP ; 67 ; ok
+Tianko Panjang ; Jambi ; Merangin ; 10250±140 BP ; 6 78 84 ; ok
+Tianko Panjang ; Jambi ; Merangin ; 9210±130 BP ; 65 ; ok
+Siulak Tenang ; Jambi ; Kerinci ; 486±186 BC ; 57 ; ok
+Siulak Tenang ; Jambi ; Kerinci ; 116±40 BC ; 58 ; ok
+Pasir Angin ; Jawa Barat ; Bogor ; 4370±1190 BP ; 37 ; ok
+Segaran II, Batujaya ; Jawa Barat ; Karawang ; 90 BC-80 AD ; 1 ; ok
+Tanjungsari ; Jawa Barat ; Karawang ; 4716±260 BP ; 185 ; ok
+Gua Bedug ; Jawa Tengah ; Rembang ; 6012-5895 cal BP ; 224 ; ok
+Gua Bedug ; Jawa Tengah ; Rembang ; 8777-8542 cal BP ; 225 ; ok
+Gua Kidang ; Jawa Tengah ; Blora ; 7770±220 BP ; 206 229 ; ok
+Gua Kidang ; Jawa Tengah ; Blora ; 9440±220 BP ; 207 233 ; ok
+Gua Kidang ; Jawa Tengah ; Blora ; 9600±160 BP ; 227 ; ok
+Gua Kidang ; Jawa Tengah ; Blora ; 5719-5578 cal BP ; 232 ; ok
+Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 82±7 ka ; 179 181 ; fossil
+Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 31 +3/-2 ka ; 180 ; fossil
+Ngandong, teras Bengawan Solo ; Jawa Tengah ; Blora ; 101 +12/-10 ka ; 182 ; fossil
+Leran ; Jawa Tengah ; Rembang ; 2640±150 BP ; 113 133 134 ; ok
+Liangan ; Jawa Tengah ; Temanggung ; 234±50 AD ; 116 ; ok
+Liangan ; Jawa Tengah ; Temanggung ; 181±34 AD ; 117 ; soil
+Liangan ; Jawa Tengah ; Temanggung ; 23±28 BC ; 114 ; soil
+Liangan ; Jawa Tengah ; Temanggung ; 1113±60 BC ; 118 ; soil
+Liangan ; Jawa Tengah ; Temanggung ; 2231±25 BP ; 109 120 ; soil
+Ponjen ; Jawa Tengah ; Purbalingga ; 3570±210 BP ; 32 ; ok
+Gua Arca ; Jawa Timur ; Sumenep ; 5850±44 BP ; 88 ; ok
+Gua karst Campurdarat ; Jawa Timur ; Tulungagung ; 6560±140 BP ; 81 ; ok
+Gua Lawa ; Jawa Timur ; Ponorogo ; 3920±100 BP ; 13 ; ok
+Gua Lawa ; Jawa Timur ; Ponorogo ; 9640±140 BP ; 14 ; ok
+Mulyosari ; Jawa Timur ; Banyuwangi ; 3390±30 BP ; 106 ; ok
+Song Gentong ; Jawa Timur ; Tulungagung ; 7090±70 BP ; 125 ; ok
+Song Gentong ; Jawa Timur ; Tulungagung ; 8760±70 BP ; 126 158 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 24420±1000 BP ; 200 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 15880±540 BP ; 163 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 8870±210 BP ; 162 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 8230±220 BP ; 15 154 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 7580±210 BP ; 165 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 7020±180 BP ; 137 234 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 6466±142 BP ; 164 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 5900±180 BP ; 8 127 235 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 4510±90 BP ; 156 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 3260±110 BP ; 33 40 ; ok
+Song Keplek ; Jawa Timur ; Pacitan ; 3053±65 cal BP ; 136 138 ; ok
+Song Perahu ; Jawa Timur ; Tuban ; 7041±79 BP ; 151 ; ok
+Song Perahu ; Jawa Timur ; Tuban ; 6971±80 BP ; 152 ; ok
+Song Terus ; Jawa Timur ; Pacitan ; 9330±90 BP ; 228 ; ok
+Banua Asam ; Kalimantan Selatan ; Hulu Sungai Tengah ; 539-695 BC ; 218 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 4828±28 BP ; 95 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 5571±30 BP ; 98 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 5148±34 BP ; 100 ; ok
+Gua Batu ; Kalimantan Selatan ; ? ; 4954±33 BP ; 101 ; ok
+Candi Agung ; Kalimantan Selatan ; Hulu Sungai Utara ; 242-226 BC ; 215 223 ; ok
+Diang Kaung ; Kalimantan Barat ; Kapuas Hulu ; 3613-2779 cal BP ; 204 ; ok
+Gua Babi / Gua Tengkorak ; Kalimantan Selatan ; Tabalong ; 5050±100 BP ; 77 220 93 212 ; ok
+Gua Batu Aji ; Kalimantan Timur ; Kutai Timur ; 8680±50 BP ; 144 ; ok
+Gua Batu Baras ; Kalimantan Selatan ; ? ; 10050±40 BP ; 236 ; ok
+Gua Batu Baras ; Kalimantan Selatan ; ? ; 10480±40 BP ; 237 ; ok
+Gua Batu Baras ; Kalimantan Selatan ; ? ; 3930±30 BP ; 238 ; ok
+Gua Cililin 1 ; Kalimantan Selatan ; Kotabaru ; 1720-1560 cal BP ; 241 ; ok
+Gua Ilas Kenceng ; Kalimantan Timur ; Kutai Timur ; 10310±50 BP ; 145 ; ok
+Gua Payung ; Kalimantan Selatan ; Tanah Bumbu ; 3070±130 BP ; 96 222 213 ; ok
+Gua Payung ; Kalimantan Selatan ; Tanah Bumbu ; 2970±130 BP ; 97 221 ; ok
+Gua Tengkorak ; Kalimantan Timur ; Kutai Timur ; 11750±50 BP ; 147 ; ok
+Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 2922±45 BP ; 209 217 ; ok
+Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 17953±81 BP ; 210 ; doubt
+Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 19427±97 BP ; 208 ; doubt
+Jambu Hilir ; Kalimantan Selatan ; Hulu Sungai Selatan ; 33730±315 BP ; 211 ; doubt
+Kuta Bataguh ; Kalimantan Tengah ; Kapuas ; 2740±30 BP ; 104 ; ok
+Kuta Bataguh ; Kalimantan Tengah ; Kapuas ; 1840±30 BP ; 105 ; ok
+Liang Bangkai 10 ; Kalimantan Selatan ; Tanah Bumbu ; 6573-6424 cal BP ; 94 ; ok
+Liang Bangkai 10 ; Kalimantan Selatan ; Tanah Bumbu ; 10506-10286 cal BP ; 99 ; ok
+Liang Jon ; Kalimantan Timur ; Kutai Timur ; 10240±50 BP ; 146 ; ok
+Liang Kawung ; Kalimantan Barat ; ? ; 3030±180 BP ; 35 ; ok
+Nanga Balang ; Kalimantan Barat ; Kapuas Hulu ; 2550±100 BP ; 31 ; ok
+Nanga Balang ; Kalimantan Barat ; Kapuas Hulu ; 2872±76 BP ; 150 ; ok
+Pelajau ; Kalimantan Selatan ; Hulu Sungai Tengah ; 117-130 BC ; 216 ; ok
+Pelajau ; Kalimantan Selatan ; Hulu Sungai Tengah ; 201-372 BC ; 219 ; ok
+Sungai Terate ; Kalimantan Selatan ; Hulu Sungai Selatan ; 429-465 BC ; 214 ; ok
+Gorua I ; Maluku Utara ; Halmahera Utara ; 2197±19 BP ; 69 ; ok
+Gorua I ; Maluku Utara ; Halmahera Utara ; 2187±20 BP ; 72 ; ok
+Gorua I ; Maluku Utara ; Halmahera Utara ; 2162±20 BP ; 75 ; ok
+Gorua I ; Maluku Utara ; Halmahera Utara ; 2189±19 BP ; 76 ; ok
+Gorua II ; Maluku Utara ; Halmahera Utara ; 1859±19 BP ; 70 ; ok
+Gorua II ; Maluku Utara ; Halmahera Utara ; 1878±19 BP ; 73 ; ok
+Lambanapu ; Nusa Tenggara Timur ; Sumba Timur ; 2148±95 BP ; 19 20 ; ok
+Lewoleba ; Nusa Tenggara Timur ; Lembata ; 2990±160 BP ; 34 139 ; ok
+Liang Bua ; Nusa Tenggara Timur ; Manggarai ; 3394±24 BP ; 110 ; ok
+Liang Bua ; Nusa Tenggara Timur ; Manggarai ; 3809±20 BP ; 111 ; ok
+Liang Bua ; Nusa Tenggara Timur ; Manggarai ; 3390±270 BP ; 148 ; ok
+Liang Bua ; Nusa Tenggara Timur ; Manggarai ; 3830±120 BP ; 149 201 ; ok
+Liang Bua ; Nusa Tenggara Timur ; Manggarai ; 9830±490 tahun lalu ; 193 ; ok
+Melolo ; Nusa Tenggara Timur ; Sumba Timur ; 2870±60 BP ; 3 161 ; ok
+Gunung Srobu ; Papua ; Kota Jayapura ; 3870±240 BP ; 55 ; ok
+Yomokho ; Papua ; Jayapura ; 2590±120 BP ; 205 ; ok
+Gua Kria ; Papua Barat Daya ; Maybrat ; 9680±180 tahun lalu ; 18 ; ok
+Gua Toe ; Papua Barat Daya ; Maybrat ; 25940±180 BP ; 199 ; ok
+Gua Toe ; Papua Barat Daya ; Maybrat ; 20320±110 BP ; 11 ; ok
+Emok Tum ; Papua Pegunungan ; Pegunungan Bintang ; 2140±30 BP ; 10 ; ok
+Emok Tum ; Papua Pegunungan ; Pegunungan Bintang ; 1850±30 BP ; 12 ; ok
+? (ANU-391) ; Sulawesi Selatan ; ? ; 870±210 BC ; 107 ; doubt
+? (ANU-390) ; Sulawesi Selatan ; ? ; 1470±400 BC ; 108 ; doubt
+Cappalombo 1 ; Sulawesi Selatan ; Bone ; 5569±20 BP ; 91 ; ok
+Cappalombo 1 ; Sulawesi Selatan ; Bone ; 6640±19 BP ; 92 ; ok
+Entovera ; Sulawesi Tengah ; Poso ; 2460±120 BP ; 42 142 ; ok
+Entovera ; Sulawesi Tengah ; Poso ; 2890±120 BP ; 43 143 ; ok
+Kamassi ; Sulawesi Barat ; Mamuju ; 5830±140 BP ; 63 ; doubt
+Kamassi ; Sulawesi Barat ; Mamuju ; 2700±150 BP ; 64 ; ok
+Leang Batti ; Sulawesi Selatan ; ? ; 6260±19 BP ; 102 ; ok
+Leang Batti ; Sulawesi Selatan ; ? ; 7991±20 BP ; 103 ; ok
+Leang Burung 2 ; Sulawesi Selatan ; Maros ; 32160±330 BP ; 173 174 ; ok
+Leang Burung 2 ; Sulawesi Selatan ; Maros ; 20150±250 BP ; 175 ; ok
+Leang Jarie ; Sulawesi Selatan ; Maros ; 5091±14 BP (Wk-49525) ; 44 ; ok
+Leang Jarie ; Sulawesi Selatan ; Maros ; 6973±21 BP (Wk-49527) ; 45 89 ; ok
+Leang Jarie ; Sulawesi Selatan ; Maros ; 7212±18 BP (Wk-47597) ; 46 50 52 ; ok
+Leang Jarie ; Sulawesi Selatan ; Maros ; 2692±17 BP (Wk-47599) ; 47 51 ; ok
+Leang Jarie ; Sulawesi Selatan ; Maros ; 6985±20 BP (Wk-47598) ; 48 49 54 90 ; ok
+Ulu Leang ; Sulawesi Selatan ; Maros ; 10740±50 BP ; 172 177 ; ok
+Ulu Leang ; Sulawesi Selatan ; Maros ; 5740±230 BP ; 171 178 ; ok
+Malawa ; Sulawesi Selatan ; Maros ; 3580±130 BP ; 26 ; ok
+Minanga Sipakko ; Sulawesi Barat ; Mamuju ; 2570±110 BP ; 27 ; ok
+Minanga Sipakko ; Sulawesi Barat ; Mamuju ; 3446±51 BP ; 28 86 ; ok
+Minanga Sipakko ; Sulawesi Barat ; Mamuju ; 3343±46 BP ; 30 85 ; ok
+Pantaraan ; Sulawesi Barat ; Mamuju ; 2850±50 BP ; 59 ; ok
+Pantaraan ; Sulawesi Barat ; Mamuju ; 2505±25 BP ; 60 ; ok
+Pokekea ; Sulawesi Tengah ; Poso ; 2170±120 BP ; 141 ; ok
+Telling ; Sulawesi Utara ; Minahasa ; 3100±120 BP ; 41 ; ok
+Banyubiru ; Sumatera Selatan ; Ogan Komering Ilir ; 2760±134 cal BP ; 203 ; ok
+Bawah Parit ; Sumatera Barat ; Lima Puluh Kota ; 3500±100 BP ; 119 ; ok
+Benua Keling ; Sumatera Selatan ; ? ; 3560±220 BP ; 80 ; ok
+Bukit Kerang Hinai / Sukajadi ; Sumatera Utara ; Langkat ; 7340±360 BP ; 5 7 186 ; ok
+Sukajadi ; Sumatera Utara ; Langkat ; 12885±131 BP ; 82 ; ok
+Sukajadi ; Sumatera Utara ; Langkat ; 5055±65 BP ; 188 ; ok
+Gua Pandan ; Sumatera Selatan ; Ogan Komering Ulu ; 9270±380 BP ; 195 ; ok
+Gua Pandan ; Sumatera Selatan ; Ogan Komering Ulu ; 6950±260 BP ; 197 ; ok
+Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 4620±290 BP ; 189 79 87 ; ok
+Gua Selabe ; Sumatera Selatan ; Ogan Komering Ulu ; 2730±290 BP ; 36 183 ; ok
+Togi Ndrawa ; Sumatera Utara ; Gunungsitoli ; 12170±400 BP ; 83 ; ok

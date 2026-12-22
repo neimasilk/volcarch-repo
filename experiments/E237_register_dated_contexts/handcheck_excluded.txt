@@ -1,0 +1,13 @@
+# id ; reason a page-checked record does not enter the register of distinct pre-400 dates
+39 ; occupation span of dates already listed (Bukit Arat, ca. 1650-800 BC)
+61 ; occupation span, not a dated sample (Minanga Sipakko, c. 2500-3000 cal BP)
+62 ; occupation span, not a dated sample (Minanga Sipakko, c. 3000-3600 cal BP)
+112 ; span of six dates without the single values (Batujaya, 1st c. BC - 3rd c. AD)
+140 ; Gilimanuk quoted for comparison under Pemuteran; occupation span 60 BC - AD 800
+160 ; occupation span reaching the 9th c. AD (Gilimanuk)
+166 ; site and country not on the page (PRYW9104)
+167 ; occupation span 60 BC - AD 800 (Gilimanuk)
+176 ; estimate from pottery style, not a laboratory date
+187 ; occupation span, not a dated sample (Sukajadi, 5000-7000 BC)
+239 ; calibrated 5th-10th c. AD: not pre-400 (Kawal Darat)
+240 ; span of the four Gua Batu dates already listed
