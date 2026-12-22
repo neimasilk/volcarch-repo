@@ -12482,6 +12482,6 @@ tidak ada dari Go Frendi.
 - **Keputusan PI (hari yang sama):** "silahkan, ya deepseek" → N1 DeepSeek; N2 register = karya utama; N3 aturan bawaan;
   commit dan push. Amandemen A1 di-push sebelum ekstraksi dimulai.
 - **Langkah 2 tertahan (11.45 WIB):** percobaan pertama berhenti dengan 0 panggilan; saldo DeepSeek USD 0,00 (30 Nov: USD 5,79;
-  E237 memakai USD 0,023, sisanya terpakai di luar proyek ini). Kunci diperiksa: tidak ada di berkas terlacak maupun riwayat
+  E237 memakai USD 0,023; pemakai sisanya belum diketahui). Kunci diperiksa: tidak ada di berkas terlacak maupun riwayat
   git. ME#21 menulis "saldonya sudah ada" tanpa mengecek ulang; itu keliru. Menunggu isi ulang PI.
 - **Langkah 4 didahulukan sebagian:** pembacaan kritis independen (G9) atas P2 v0.5 oleh agen baru.
