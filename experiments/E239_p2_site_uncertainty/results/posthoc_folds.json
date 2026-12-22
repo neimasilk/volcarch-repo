@@ -1,0 +1,88 @@
+{
+ "all": {
+  "sites_per_fold": [
+   [
+    29,
+    29
+   ],
+   [
+    68,
+    86
+   ],
+   [
+    233,
+    251
+   ],
+   [
+    20,
+    20
+   ],
+   [
+    10,
+    10
+   ]
+  ],
+  "gain_per_fold": [
+   -0.001,
+   0.001,
+   0.009,
+   0.005,
+   -0.074
+  ],
+  "gain": {
+   "equal_folds": -0.0122,
+   "equal_positive": "0/10",
+   "equal_sites": 0.004,
+   "sites_positive": "8/10"
+  },
+  "infl_h": {
+   "equal_folds": 0.037,
+   "equal_positive": "10/10",
+   "equal_sites": 0.0408,
+   "sites_positive": "10/10"
+  }
+ },
+ "clean": {
+  "sites_per_fold": [
+   [
+    9,
+    9
+   ],
+   [
+    26,
+    34
+   ],
+   [
+    113,
+    121
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "gain_per_fold": [
+   -0.003,
+   0.02,
+   0.008,
+   0.109,
+   0.137
+  ],
+  "gain": {
+   "equal_folds": 0.0544,
+   "equal_positive": "10/10",
+   "equal_sites": 0.0132,
+   "sites_positive": "7/10"
+  },
+  "infl_h": {
+   "equal_folds": 0.0343,
+   "equal_positive": "9/10",
+   "equal_sites": 0.0546,
+   "sites_positive": "10/10"
+  }
+ }
+}

@@ -95,7 +95,7 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
   This file stays ≤ 120 lines: replace lines, do not stack dated blocks.
 - **Gates:** `docs/SUBMISSION_INTEGRITY_GATE.md` (G1–G16). G13: at most 2 in review, 1 in drafting. G16: the PI writes
   manuscript prose; Claude never drafts or disguises it. **F9** do not count channels · **F10** do not cite the manifesto.
-- **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C110**). No new letter families for codes (C012).
+- **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C112**). No new letter families for codes (C012).
 - **Mata Elang:** only on a journal decision, a new submission, or 14 days. Records in `docs/research_notes/`.
 - **Stop list (K9, as amended 30 Nov):** no new computational experiment for the burial thesis without partner data ·
   P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234 and E238 done; nothing new before its step 3 verdict); E232
