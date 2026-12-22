@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = Path(__file__).resolve().parent
-RUNS = ["none_1", "none_2", "low", "high"]
+RUNS = sys.argv[1].split(",") if len(sys.argv) > 1 else ["none_1", "none_2", "low", "high"]
 num = lambda s: re.sub(r"[.,\s]", "", str(s or ""))
 found, info, tot = collections.defaultdict(set), {}, collections.Counter()
 page_ok, quote_ok = collections.Counter(), collections.Counter()

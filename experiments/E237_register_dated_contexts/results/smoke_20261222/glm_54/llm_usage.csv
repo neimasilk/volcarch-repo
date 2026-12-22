@@ -1,0 +1,6 @@
+file,chunk,chars,model,ok,input_tokens,output_tokens,thinking_tokens,seconds,error
+purbawidya_78,7c5563be2925,9197,glm-5.4[1m],1,3861,912,0,12.1,
+purbawidya_78,f9398c1d9353,9504,glm-5.4[1m],1,4208,4265,0,47.8,
+purbawidya_78,7a2aa8738b77,5968,glm-5.4[1m],1,3086,189,0,9.3,
+berkalaarkeologi_4201,6c806f407674,11711,glm-5.4[1m],1,3770,8705,0,136.5,
+purbawidya_78,1fe02bde18c6,9276,glm-5.4[1m],1,4067,22532,0,261.0,

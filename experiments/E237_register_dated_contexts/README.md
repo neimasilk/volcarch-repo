@@ -218,6 +218,26 @@ kedua untuk sampel recall juga harus berbeda dari pengekstraksi: bila ekstraksi 
 2. ✅ Keputusan PI: DeepSeek. ⏸ `03_llm_extract.py --go` menunggu isi ulang saldo.
 3. `04`, `05`, lalu cek tangan, sampel presisi, pembacaan recall, R2 dan R3.
 
+## A4. Lintasan kedua dengan GLM (2026-12-22), ditulis sebelum dijalankan dan sebelum sampel recall diundi
+
+**Keputusan PI:** lintasan kedua dengan mode berpikir disetujui ("ya semua"), lalu dialihkan dari DeepSeek ke langganan GLM (z.ai);
+DeepSeek hanya cadangan bila kuota GLM habis. Lintasan kedua DeepSeek belum sempat berjalan.
+
+**Cara** (`03b_glm_extract.py`): 1.284 potongan dan perintah yang sama; satu kalimat ditambahkan ("Return the JSON object only"). Model
+`glm-5.3-flash` pada setelan bawaannya. Ketentuan z.ai membatasi kuota langganan pada alat yang didukung, tidak untuk skrip yang memanggil API.
+Jadi tiap potongan dibaca lewat Claude Code dengan peluncur milik PI, tanpa alat apa pun. Dokumentasinya tidak menyebut mode `-p`.
+
+**Uji 13 potongan** (dibandingkan dengan tabel A2; `results/smoke_20261222/`): GLM bawaan 54 tanggal berbeda, semua kutipan ada di teks,
+keenam tanggal pendahuluan `purbawidya_78` ditemukan. GLM "low" 46 dan melewatkan satu potongan. `glm-5.4` tidak selesai dalam batas
+waktu uji (sampai 261 detik per potongan) dan tidak dinilai.
+
+**Aturan yang ditetapkan sekarang:**
+- Register = **gabungan** kedua lintasan. Penjaga kutipan A3, aturan kelas dan penggabungan berlaku sama untuk keduanya.
+- Kandidat pra-400 yang baru diperiksa ke gambar halaman seperti yang pertama, dengan pengecoh baru.
+- Sampel presisi 100 diambil dari gabungan. Sampel recall tetap menurut benih yang sudah ditetapkan.
+- **Recall dilaporkan tiga kali:** lintasan 1 dengan penjaga lama · lintasan 1 dengan A3 · gabungan dengan A3. **Vonis memakai yang
+  ketiga**; dua yang lain menunjukkan apa jadinya tanpa amandemen.
+
 ## Hasil sementara cek tangan (2026-12-22) — recall dan presisi BELUM ada, jadi belum ada vonis
 
 **Ketelitian pembaca.** Lima agen (Claude Sonnet) membaca 241 rekaman terhadap gambar halaman: **12 dari 12 pengecoh tertangkap**,

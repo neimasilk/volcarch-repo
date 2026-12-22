@@ -12498,3 +12498,6 @@ tidak ada dari Go Frendi.
   karangan. Digabung tangan menjadi **162 tanggal pra-400 M berbeda (sementara)**, 147 dari konteks manusia. Pedalaman Jawa: delapan
   tanggal dari empat situs; yang dari Liangan (234 ± 50 M, arang) sudah dikenal (C037) dan tetap tanpa konteks. H1b tetap parkir.
   Presisi, recall dan R2 belum ada; recall ditahan sampai PI memutuskan lintasan kedua.
+- **PI menyetujui ("ya semua"):** lintasan kedua E237; uji tingkat situs P2 (E239); kalimat "every analysis" diperbaiki di ronde
+  berikutnya. Sesudahnya: pakai langganan GLM, DeepSeek hanya cadangan. Ketentuan z.ai melarang panggilan API langsung dari skrip dengan
+  kuota langganan → GLM dijalankan lewat Claude Code (`claude-glm.bat`). Aturan gabungan dan recall ditulis sebelum run (A4).
