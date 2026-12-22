@@ -66,7 +66,7 @@ The preprint at [10.5281/zenodo.19081502](https://doi.org/10.5281/zenodo.1908150
 
 ```
 lines/          entry layer: one folder per line of inquiry (contract + current state, pointers only)
-experiments/    230 numbered experiments (E001–E238), each with a README: hypothesis, method, data, result, status
+experiments/    231 numbered experiments (E001–E239), each with a README: hypothesis, method, data, result, status
 papers/         manuscripts and their revision records; parked papers keep a PARKED.md with unpark conditions
 data/           raw (never modified) and processed data; sources and licences in data/sources.md
 tools/          shared scripts (document-sync check, experiment index, text pipelines)

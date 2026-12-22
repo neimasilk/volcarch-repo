@@ -271,9 +271,24 @@ Purbalingga (3570 ± 210 BP) · Liangan, Temanggung (234 ± 50 M).
 - Gua Kidang dan Gua Lawa adalah gua, bukan permukaan yang tertimbun endapan gunung api.
 
 **Batas.** Provinsi dan kabupaten sebagian berasal dari pengetahuan pembaca, bukan dari halaman. Tanggal yang sama dengan
-cetakan berbeda digabung, jadi 162 cenderung hitungan bawah. Angka ini bisa bertambah bila lintasan kedua disetujui.
+cetakan berbeda digabung, jadi 162 cenderung hitungan bawah. Angka ini bisa bertambah dari lintasan kedua (A4).
 
-**Result:** — (menunggu presisi, recall dan R2)
+## Pembacaan recall (2026-12-22): daftar acuan terkunci, angka sementara
+
+Sampel diundi dengan benih yang sudah ditetapkan: 60 acak dan 60 tanda kuat, 116 dokumen berbeda, 1.747 halaman. Sepuluh pembaca Sonnet yang
+terpisah membaca teks lengkap, dengan gambar halaman untuk tanggal dan tabel, tanpa akses ke folder ini (`RECALL_READING.md`). Hasilnya
+156 baris kelas A, 158 B, 35 C. Delapan baris kelas A di luar Indonesia, jadi penyebutnya **148**. Pengendali memeriksanya tanpa melihat keluaran
+pipeline (`recall_controller_check.txt`), lalu daftar itu di-push (572060c) sebelum dibandingkan.
+
+| Lintasan 1 saja (DeepSeek) | ditemukan | recall tertimbang | selang 90 % |
+|---|---|---|---|
+| penjaga lama | 110 dari 148 | 0,67 | 0,53–0,82 |
+| penjaga A3 | 118 dari 148 | 0,72 | 0,57–0,87 |
+
+**Sementara:** vonis memakai gabungan dengan lintasan GLM (A4). Yang terlewat terutama tanggal tanpa ±, rentang abad, dan lima tanggal yang hanya ada
+di gambar (tidak mungkin terbaca dari teks).
+
+**Result:** — (menunggu lintasan GLM, presisi, recall gabungan dan R2)
 
 **Conclusion:** —
 

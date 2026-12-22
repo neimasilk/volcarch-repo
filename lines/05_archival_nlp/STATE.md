@@ -8,11 +8,13 @@
 >   stratum; C108) · corpus facts (393 records are not articles; 105 of 125 *Kalpataru* articles have no galley, login page
 >   on all 17 checked; C109) · model name now `deepseek-flash` · smoke outputs moved to `results/smoke_20261130/`.
 > - **Step 2, extraction — ✅ done 22 Dec** (DeepSeek without reasoning, as pre-registered: A2). 1,284 chunks, 1,009 raw records.
->   Open, PI: a second pass with reasoning (≤ ± USD 4.4)? To be settled **before** the recall reading.
+>   **Second pass (A4):** the same chunks read by GLM (PI's subscription, through Claude Code), running since 12:54, 22 Dec. Rules fixed before
+>   the run: register = union; recall reported for pass 1 alone and for the union; the verdict uses the union.
 > - **Step 3, checks — ▶ in progress 22 Dec.** `04` done with the corrected quote guard (A3): hand check of all 229 candidates
 >   done (12/12 decoys caught): **162 distinct pre-400 dates, interim** (147 from a human context, 78 site names;
->   `results/register_pre400.csv`). No verdict yet: precision, recall and R2 are open, waiting on the second-pass decision. `05`; 100 % hand check of the pre-400 candidates; precision 100; recall by a separate reader that
->   never sees pipeline output (random 60 + strong 60); R2 against C1–C4; R3 with the Gunung Sewu control.
+>   `results/register_pre400.csv`). **Recall reading done:** 116 documents read by ten separate agents, 156 class A dates (148 Indonesian), locked before
+>   any comparison (`RECALL_READING.md`, `results/recall_listed.csv`). Pass 1 alone: 0.72 [0.57, 0.87], interim. **Next, after the GLM pass:**
+>   `04` on the union → hand check of new candidates with decoys → `05_samples.py precision` → `11_recall.py` → R2 against C1–C4 → verdict.
 > - **Related work to cite:** "Tegiszhol" (LLM mining of Russian/Kazakh journals for ¹⁴C dates; no recall measured).
 > - **E238** done 30 Nov, **NEGATIVE** (4 % of charter names match in their own region vs 7 % in far controls); E226 parked.
 > - **P23** parked (PI, 30 Nov); data v2026-11-30 in its folder; ME#21 proposes it as a second case in the register paper.

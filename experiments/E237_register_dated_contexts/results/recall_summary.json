@@ -1,0 +1,68 @@
+{
+ "p1_strict": {
+  "primary": {
+   "dates": 148,
+   "found": 110,
+   "recall_weighted": 0.671,
+   "ci90": [
+    0.531,
+    0.818
+   ]
+  },
+  "without_soft": {
+   "dates": 138,
+   "found": 110,
+   "recall_weighted": 0.715,
+   "ci90": [
+    0.569,
+    0.865
+   ]
+  },
+  "random_60_only_unweighted": [
+   28,
+   34
+  ],
+  "pre400_bp_rows": {
+   "dates": 71,
+   "found": 56,
+   "recall_weighted": 0.645,
+   "ci90": [
+    0.426,
+    0.915
+   ]
+  }
+ },
+ "p1_A3": {
+  "primary": {
+   "dates": 148,
+   "found": 118,
+   "recall_weighted": 0.72,
+   "ci90": [
+    0.574,
+    0.872
+   ]
+  },
+  "without_soft": {
+   "dates": 138,
+   "found": 117,
+   "recall_weighted": 0.76,
+   "ci90": [
+    0.607,
+    0.912
+   ]
+  },
+  "random_60_only_unweighted": [
+   31,
+   34
+  ],
+  "pre400_bp_rows": {
+   "dates": 71,
+   "found": 58,
+   "recall_weighted": 0.668,
+   "ci90": [
+    0.447,
+    0.932
+   ]
+  }
+ }
+}

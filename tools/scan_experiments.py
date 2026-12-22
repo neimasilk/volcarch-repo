@@ -130,6 +130,7 @@ LINE_MAP = {
     "E233": ["05_archival_nlp", "04_language_text"],
     "E237": ["05_archival_nlp"],
     "E238": ["05_archival_nlp", "04_language_text"],
+    "E239": ["01_spatial"],
     "E234": ["03_paleoenv"],
     # --- 06 thesis / synthesis ---------------------------------------------
     "E048": ["06_thesis"], "E055": ["06_thesis"], "E060": ["06_thesis"],

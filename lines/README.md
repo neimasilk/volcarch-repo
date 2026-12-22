@@ -28,7 +28,7 @@ costs two files, not a migration.
 
 | # | Line | Question | Papers | Exp | State |
 |---|---|---|---|---|---|
-| **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 80 | 🟢 P2 with JCAA reviewers (new round since 2026-11-30) |
+| **01** | [`01_spatial`](01_spatial/) | Where were the settlements, and can a model find them? | P2, ~~P17~~, ~~P11~~ | 81 | 🟢 P2 with JCAA reviewers (new round since 2026-11-30) |
 | **02** | [`02_taphonomy`](02_taphonomy/) | Does volcanism actually destroy or hide the record? | P1, D2, ~~P7~~, ~~P3~~ | 47 | 🅿 H1b parked (K6); C024 audit owed before P1 |
 | **03** | [`03_paleoenv`](03_paleoenv/) | Can a paleo-environmental measurement *falsify* the thesis? | ~~(E216 → VHA)~~ | 4 | 🅿 E216 parked 2026-11-30 after E234 withdrew its headline; E214 re-read owed |
 | **04** | [`04_language_text`](04_language_text/) | What do language and texts preserve of the substrate? | P8, P9, ~~P5~~, P19, ~~P16~~ | 70 | 🟢 P8 R1 in second review; E232 designed |
@@ -40,8 +40,8 @@ costs two files, not a migration.
 (H1b) is parked with unpark triggers in `docs/TRIGGER_MAP.md`. Live status of each line: its `STATE.md`.
 
 Strikethrough = discontinued or parked; the folder and its record stay.
-**All 230 local experiments are mapped** (E001–E238; 8 numbers never created: E021, E045–E047,
-E072, E077, E180, E212). Counts sum above 230 because 20 experiments serve two lines.
+**All 231 local experiments are mapped** (E001–E239; 8 numbers never created: E021, E045–E047,
+E072, E077, E180, E212). Counts sum above 231 because 20 experiments serve two lines.
 The population-evidence channel (E053 → 02+06, E203 → 06) was a separate repo 2026-06-10 → 2026-09
 and was **re-merged 2026-10-01**; see `docs/COMPANION_REPOS.md`.
 Authoritative per-line lists: `docs/EXPERIMENT_INDEX.md` §"By Line of Inquiry".

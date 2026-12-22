@@ -12501,3 +12501,10 @@ tidak ada dari Go Frendi.
 - **PI menyetujui ("ya semua"):** lintasan kedua E237; uji tingkat situs P2 (E239); kalimat "every analysis" diperbaiki di ronde
   berikutnya. Sesudahnya: pakai langganan GLM, DeepSeek hanya cadangan. Ketentuan z.ai melarang panggilan API langsung dari skrip dengan
   kuota langganan → GLM dijalankan lewat Claude Code (`claude-glm.bat`). Aturan gabungan dan recall ditulis sebelum run (A4).
+- **E239 selesai (P2, tingkat situs): FRAGILE, dan pemeriksaan susulan melemahkannya lagi.** Selang bootstrap blok +0,030 [−0,051; +0,117].
+  Tandanya berbalik tanpa blok Trowulan–Penanggungan. Ditemukan sesudahnya: validasi silang P2 merata-ratakan lima lipatan dengan bobot
+  sama, padahal dua di antaranya hanya berisi lima situs; dengan bobot per situs kenaikannya +0,013. Pembacaan pertama saya untuk bagian 3
+  ("bukan ukuran sampel, 0 dari 200") ikut gugur karena itu dan sudah ditarik di README. Hasil utama P2 bertahan (C110, C111).
+- **Pembacaan recall E237 selesai:** 116 dokumen, 1.747 halaman, sepuluh pembaca terpisah; 156 tanggal kelas A, 148 di Indonesia. Dikunci
+  dan di-push sebelum dibandingkan. Lintasan 1 saja: 0,72 [0,57; 0,87] tertimbang (penjaga lama 0,67). Yang terlewat terutama tanggal tanpa ±
+  dan tanggal yang hanya ada di gambar. Sementara: vonis memakai gabungan dengan GLM, yang masih berjalan.

@@ -1,12 +1,12 @@
 # Experiment Index
 
-**Generated:** 2026-12-22 11:26
-**Total:** 230 experiments
+**Generated:** 2026-12-22 13:08
+**Total:** 231 experiments
 **Regenerate:** `python tools/scan_experiments.py`
 
 ## Status Summary
 
-- **SUCCESS:** 139
+- **SUCCESS:** 140
 - **UNKNOWN:** 33
 - **INFO NEG:** 16
 - **REVISIT:** 10
@@ -29,7 +29,7 @@
 
 > **How to read SUCCESS.** The label was given by the project itself when the experiment was run: the
 > script finished and the criterion set at that time was met. It is **not** an independent check, and it does
-> not mean that the claim still stands. 124 of the 139 date from the first ten weeks (E001–E211) and were
+> not mean that the claim still stands. 124 of the 140 date from the first ten weeks (E001–E211) and were
 > not audited one by one. Before using a result, read the correction notes in its README and
 > `docs/CRITIQUE_LEDGER.md`. The number of experiments is a cost figure, not evidence.
 
@@ -41,7 +41,7 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 
 ### `01_spatial` — Predictive modelling & site distribution
 
-**80** experiments (73 primary): E001 · E003 · E004 · E005 · E006 · E007 · E008 · E009 · E010 · E011 · E012 · E013 · E014 · E015 · E016 · E019 · E031 · E059 · E065 · E066 · E076 · E080 · E082 · E084 · E097 · E100 · E103 · E104 · E106 · E108 · E109 · E110 · E115 · E116 · E118 · E120 · E121 · E122 · E124 · E126 · E129 · E139 · E151 · E152 · E153 · E155 · E159 · E163 · E166 · E167 · E171 · E172 · E175 · E176 · E179 · E182 · E183 · E184 · E185 · E187 · E189 · E190 · E191 · E192 · E194 · E195 · E196 · E202 · E209 · E210 · E217 · E218 · E219 · E220 · E221 · E222 · E223 · E224 · E235 · E236
+**81** experiments (74 primary): E001 · E003 · E004 · E005 · E006 · E007 · E008 · E009 · E010 · E011 · E012 · E013 · E014 · E015 · E016 · E019 · E031 · E059 · E065 · E066 · E076 · E080 · E082 · E084 · E097 · E100 · E103 · E104 · E106 · E108 · E109 · E110 · E115 · E116 · E118 · E120 · E121 · E122 · E124 · E126 · E129 · E139 · E151 · E152 · E153 · E155 · E159 · E163 · E166 · E167 · E171 · E172 · E175 · E176 · E179 · E182 · E183 · E184 · E185 · E187 · E189 · E190 · E191 · E192 · E194 · E195 · E196 · E202 · E209 · E210 · E217 · E218 · E219 · E220 · E221 · E222 · E223 · E224 · E235 · E236 · E239
 
 ### `02_taphonomy` — Burial, erosion, exposure
 
@@ -301,6 +301,7 @@ the table below. `experiments/` itself stays flat and shared; it is never partit
 | E236 | P2's real-data results on a cleaned presence set ( | SUCCESS | 01_spatial |  | P2 |  |
 | E237 | Register pertanggalan radiometrik dari lima jurnal | PRE-REGISTERED (DESI | 05_archival_nlp |  |  |  |
 | E238 | Mencocokkan nama desa prasasti dengan nama desa se | FAILED | 05_archival_nlp,04_language_text |  | P23 |  |
+| E239 | Is P2's gain on the cleaned sites (+0.051) a prope | SUCCESS | 01_spatial |  | P2 |  |
 
 ## Revisit Candidates
 

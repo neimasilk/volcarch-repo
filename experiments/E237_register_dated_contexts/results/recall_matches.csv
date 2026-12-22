@@ -1,0 +1,297 @@
+version,id,doc,page,site,age,error,unit,range,soft,found,record
+p1_strict,R001,amerta_14972,6,Kawasan Batujaya (Kebudayaan Buni),,,century,abad ke-2 SM hingga abad ke-2 Masehi,1,0,
+p1_strict,R003,amerta_14972,7,"Situs Segaran II, Batujaya",,,BCE/CE,90 tahun Sebelum Masehi sampai 80 tahun Masehi (sekitas 2.000 tahun yang lalu),0,0,
+p1_strict,R006,amerta_15125,19,"Kota Cina, Medan",,,century CE,abad 12-14 masehi,1,0,
+p1_strict,R007,amerta_15137,3,Kota Cina,1080,,M,± 1080 M,0,0,
+p1_strict,R012,amerta_15205,3,"Bukit Kerang Hinai, pesisir timur Sumatera Utara",7340,360,BP,7340 ± 360 BP,0,1,Bukit Kerang Hinai 7.340±360 BP | 
+p1_strict,R015,amerta_15205,5,"Kep. Talaud, Sulawesi Utara",5.500,,BP,5.500 BP,0,1,Kep. Talaud 5.500± BP | 
+p1_strict,R016,amerta_15205,5,"Ulu Leang, Sulawesi Selatan",5.800,,BP,5.800 BP,0,1,Ulu Leang 5.800± BP | 
+p1_strict,R017,amerta_15205,5,"Song Perahu, Tuban (Jawa Timur)",6.971,,BP,6.971 BP,0,1,Song Perahu 6.971± BP | 
+p1_strict,R018,amerta_15205,5,"Bukit Kerang danau Tondano, Sulawesi Utara",8.000,,BP,8.000 BP,0,1,Bukit Kerang Danau Tondano 8.000± BP | 
+p1_strict,R019,amerta_15205,5,"Toala, Sulawesi Selatan",9.000,,BP,9.000 BP,0,1,Toala 9.000± BP | 
+p1_strict,R020,amerta_15205,5,"Tianko Panjang, Jambi",10.250,140,BP,10.250 ± 140 BP,0,1,Tianko Panjang 10.250±140 BP | 
+p1_strict,R024,amerta_15243,1,"Song Keplek, Pacitan",5900,180,BP,,0,0,
+p1_strict,R025,amerta_15243,2,"Song Braholo, Gunung Kidul",9780,320,BP,,0,1,Song Braholo 9780±320 BP | 
+p1_strict,R026,amerta_21,4,Bongal,,,AD,680–750 A.D.,0,1,Bongal 680± AD | 680–750 A.D.
+p1_strict,R027,amerta_21,4,Bongal,,,AD,770–890 A.D,0,1,Bongal 770± AD | 770–890 A.D
+p1_strict,R028,amerta_21,4,Bongal,,,AD,880–990 A.D.,0,1,Bongal 880± AD | 880–990 A.D.
+p1_strict,R046,amerta_3166,15,"Situs Passo, Minahasa (Neolithic layer, upper)",2770,120,BP,2770±120 BP,0,0,
+p1_strict,R047,amerta_3166,15,"Situs Passo, Minahasa (Neolithic layer, lower)",3100,120,BP,3100±120 BP,0,0,
+p1_strict,R049,amerta_3205,3,Gua Pawon,"5,600-9,500",,BP,"between 5,600 BP and 9,500 BP",0,1,"Gua Pawon 5,600± BP | "
+p1_strict,R051,amerta_3210,1,Batujaya,,,,sekitar abad 1 SM dan 3 Masehi,0,0,
+p1_strict,R052,amerta_3210,2,Plawangan,400,,Masehi,400 Masehi,0,1,Plawangan 400± Masehi | 
+p1_strict,R053,amerta_3210,14,Leran,2.640,150,BP,2.640 ± 150BP,0,1,Situs Leran 2.640±150 BP | 
+p1_strict,R057,amerta_3303,3,"Situs Gunung Srobu, Jayapura",3870,240,BP,3870 + 240 BP belum terkalibrasi,0,1,Gunung Srobu 3870±240 BP | 
+p1_strict,R058,amerta_3303,3,"Situs Gunung Srobu, Jayapura",,,AD,"320 - 640 AD (Sigma-2), sekitar abad ke-4",0,1,Gunung Srobu 320± AD | 320 – 640 AD
+p1_strict,R059,amerta_3303,3,"Situs Gunung Srobu, Jayapura",,,AD,"320 - 640 AD (Sigma-2), hingga ke-7 Masehi",0,1,Gunung Srobu 320± AD | 320 – 640 AD
+p1_strict,R060,amerta_3303,5,"Situs Gunung Srobu, Jayapura (charcoal under dolmen, Area I)",,,cal AD,323 -- 424 AD,0,0,
+p1_strict,R071,amerta_3447,6,"Pain Haka, East Flores",,,BP,2700-2500 BP,0,1,sejumlah gua lainnya 2500-2000± SM | ca. 2500-2000 SM
+p1_strict,R072,amerta_3447,7,"Lewoleba, Lembata",2990,160,BP,,0,1,Lewoleba 2990±160 BP | 
+p1_strict,R074,amerta_3449,4,"Renah Kemumu (Desa Renah Kemumu, Merangin, Jambi)",810,120,BP,tahun 1020-1260 M,0,1,"Desa Renah Kemumu, Kecamatan Jangkat, Kabupaten Merangin 810±120 BP | tahun 1020-1260 M"
+p1_strict,R075,amerta_3449,4,Bukit Batu Larung (Jambi),970,140,BP,tahun 840-1120M,0,1,Situs Bukit Batu Larung 970±140 BP | tahun 840-1120M
+p1_strict,R093,amerta_712,3,"Doro Mpana, Dompu, NTB",673,21,BP,673 ± 21 BP; 671-562 calBP,0,1,Doro Mpana 673±21 BP | 671-562
+p1_strict,R094,amerta_712,4,"Doro Mpana, Dompu, NTB",599,21,BP,599 ± 21 BP; 646-547 calBP,0,1,Doro Mpana 646± cal BP | 646-547 calBP
+p1_strict,R095,amerta_712,4,"Doro Mpana, Dompu, NTB",620,21,BP,620 ± 21 BP; 650-553 calBP,0,1,Doro Mpana 620±21 BP | 650-553
+p1_strict,R096,amerta_712,4,"Doro Mpana, Dompu, NTB",614,20,BP,614 ± 20 BP; 650-551 calBP,0,1,Doro Mpana 620±21 BP | 650-553
+p1_strict,R097,amerta_712,4,"Doro Mpana, Dompu, NTB",609,21,BP,609 ± 21 BP; 649-550 calBP,0,1,Doro Mpana 609±21 BP | 649-550
+p1_strict,R098,amerta_712,4,"Doro Mpana, Dompu, NTB",685,21,BP,685 ± 21 BP; 674-566 calBP,0,1,Doro Mpana 685±21 BP | 674-566
+p1_strict,R099,amerta_712,4,"Doro Mpana, Dompu, NTB",447,21,BP,447 ± 21 BP; 525-486 calBP,0,1,Doro Mpana 447±21 BP | 525-486
+p1_strict,R103,berkalaarkeologi_4162,2,Gua Arca (oldest remains on Pulau Kangean),5850,44,BP,5850±44 BP,0,1,Gua Arca 5850±44 BP | 
+p1_strict,R106,berkalaarkeologi_4175,2,Panningnge (printed Panningnge),"7,200-7,100",,calBP,"7,200-7,100 calBP",0,0,
+p1_strict,R107,berkalaarkeologi_4175,5,Leang Jarie,"6,985",20,BP,"7,870-7,750 calBP",0,1,"Leang Jarie 6,985±20 BP | 7,870-7,750 calBP"
+p1_strict,R108,berkalaarkeologi_4175,5,Leang Jarie,"6,973",21,BP,"78,870-7,730 calBP",0,1,"Leang Jarie 6,973±21 BP | 78,870-7,730 calBP"
+p1_strict,R109,berkalaarkeologi_4175,6,Leang Jarie,8060-7960,,calBP,8060-7960 calBP,0,0,
+p1_strict,R110,berkalaarkeologi_4175,6,Leang Jarie,5830-5750,,calBP,5830-5750 calBP,0,0,
+p1_strict,R111,berkalaarkeologi_4175,6,Leang Jarie,550-510,,calBP,550-510 calBP,0,0,
+p1_strict,R112,berkalaarkeologi_4175,6,Cappalombo 1,"5,569",20,BP,"6,396-6,305 calBP",0,0,
+p1_strict,R113,berkalaarkeologi_4175,6,Cappalombo 1,"6,640",19,BP,"7,580-7,460 calBP",0,1,"Cappalombo 1 6,640±19 BP | 7,580-7,460 calBP"
+p1_strict,R114,berkalaarkeologi_4196,4,Gua Payung,3007-3013,,calBP,3007-3013 calBP,0,0,
+p1_strict,R115,berkalaarkeologi_4196,4,"Bukit Batubuli (Gua Babi, Gua Tengkorak, Gua Cupu)",5050,100,BP,5688-5898 calBP,0,1,"Gua Babi, Gua Tengkorak, Gua Cupu (Bukit Batubuli) 5050±100 BP | 5688-5898 calBP"
+p1_strict,R116,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),5471,30,BP,6065-5650 calBP,0,1,Batu Cave 5471±30 BP | 6065-5650
+p1_strict,R117,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),5148,34,BP,5683-5311 calBP,0,1,Batu Cave 5148±34 BP | 5683-5311
+p1_strict,R118,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),4954,33,BP,5520-5040 calBP,0,1,Batu Cave 4954±33 BP | 5520-5040
+p1_strict,R119,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),4828,28,BP,5316-4868 calBP,0,1,Batu Cave 4828±28 BP | 5316-4868
+p1_strict,R122,berkalaarkeologi_4196,12,Liang Bangkai 10,10286-10506,,cal BP,10286-10506 cal BP,0,1,Liang Bangkai 10 10286-10506± cal BP | 10286-10506 cal BP
+p1_strict,R123,berkalaarkeologi_4196,12,Liang Bangkai 10,6424-6573,,calBP,6424-6573 calBP,0,1,Liang Bangkai 10 6424-6573± cal BP | 6424-6573 calBP
+p1_strict,R124,berkalaarkeologi_4196,12,Gua Payung,3070,130,BP,3082-3408 calBP,0,1,Gua Payung 3070±130 BP | 3082-3408 calBP
+p1_strict,R125,berkalaarkeologi_4196,12,Gua Payung,2970,130,BP,2973-3308 calBP,0,1,Gua Payung 2970±130 BP | 2973-3308 calBP
+p1_strict,R126,berkalaarkeologi_4196,14,Liang Bangkai 1,5920-6045,,calBP,5920-6045 calBP,0,0,
+p1_strict,R130,berkalaarkeologi_4197,2,Maros-Pangkep karst (Maros point technology),8000,,cal. BP,since 8000 cal. BP,1,0,
+p1_strict,R132,berkalaarkeologi_4197,3,Leang Jarie,8000-7000,,cal. BP,8000-7000 cal. BP,0,0,
+p1_strict,R133,berkalaarkeologi_4197,3,Leang Lompoa,18-17,,thousand calBP,18-17 thousand calBP,0,0,
+p1_strict,R135,berkalaarkeologi_4197,9,Leang Batti,7991,20,BP,9000-8770 calBP,0,0,
+p1_strict,R136,berkalaarkeologi_4197,9,Leang Batti,6260,19,BP,7260-7160 cal BP,0,1,"Leang Batti 6260±19 BP | 7260-7160 cal BP (95.4%, 6260 ±19BP)"
+p1_strict,R137,berkalaarkeologi_4197,9,Leang Batti,1767,20,BP,1740-1610 calBP,0,1,"Leang Batti 1767±20 BP | 1740-1610 calBP (95.4%, 1767 ± 20 BP)"
+p1_strict,R138,berkalaarkeologi_4197,9,Mallawa,3500,,calBP,not less than 3500 calBP,1,0,
+p1_strict,R139,berkalaarkeologi_4197,14,Leang Burung 2,"50,000",,calBP,"more than 50,000 calBP",0,0,
+p1_strict,R140,berkalaarkeologi_4197,18,Cappalombo 1,6500,,calBP,at least around 6500 calBP,0,0,
+p1_strict,R145,berkalaarkeologi_4200,2,"Punjulharjo boat, Rembang, Central Java",,,CE,660–780 C.E.,0,1,Punjulharjo 660–780± CE | 660–780 CE
+p1_strict,R151,berkalaarkeologi_4216,3,"Tondowongso Temple (and Gurah), Kediri",1025,10,,1025 ± 10 absolute or the 11th century,0,1,Tondowongso Temple 1025±10 AD | 
+p1_strict,R152,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 1",,,century CE,awal Masehi,1,0,
+p1_strict,R153,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 2",,,century CE,abad ke-6 ... abad ke-10 Masehi,1,0,
+p1_strict,R154,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 3",,,century CE,abad ke-10 Masehi,1,0,
+p1_strict,R155,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 4",,,century CE,abad ke-17 Masehi,1,0,
+p1_strict,R157,berkalaarkeologi_4403,3,Plawangan,400,,M,400 M,0,1,Plawangan 400± AD | 
+p1_strict,R158,berkalaarkeologi_4403,3,Batujaya,1 SM - 3 M,,century (abad),abad 1 SM - 3 M,0,0,
+p1_strict,R159,berkalaarkeologi_4403,8,Leran,2.640,150,BP,2.640 ± 150 BP,0,1,Leran 2.640±150 BP | 
+p1_strict,R166,berkalaarkeologi_4424,17,"Sati Site, Skeleton-1",1.370,170,BP,4th - 5th centuries CE (1.370 ± 170 BP),0,1,Sati Site 1.370±170 BP | 
+p1_strict,R167,berkalaarkeologi_4424,17,"Sati Site, Skeleton-2",1.730,140,BP,1st - 4th centuries CE (1.730 ± 140 BP),0,1,Sati Site 1.730±140 BP | 
+p1_strict,R168,berkalaarkeologi_4424,17,Bawah Parit Site,3500,100,BP,3500 ± 100 BP,0,1,Bawah Parit Site 3500±100 BP | 
+p1_strict,R169,berkalaarkeologi_4424,17,Bawah Parit Site,3000,1500,BP,3000 ± 1500 BP,0,1,Bawah Parit Site 3000±1500 BP | 
+p1_strict,R170,berkalaarkeologi_4424,17,Bawah Parit Site,2070,2130,BP,2070 ± 2130 BP,0,1,Bawah Parit Site 2070±2130 BP | 
+p1_strict,R171,berkalaarkeologi_4424,17,Guguk Nunang Site,980,120,BP,980 ± 120 BP,0,1,Guguk Nunang Site 980±120 BP | 
+p1_strict,R173,berkalaarkeologi_4428,3,"Leran burial site, Sluke, Rembang",2640,150,BP,2640 ± 150 BP,0,1,Leran 2640±150 BP | 
+p1_strict,R180,berkalaarkeologi_4440,3,"Pasir Angin, Bogor",4370,1190,BP,,0,1,Pasir Angin 4370±1190 BP | 
+p1_strict,R181,berkalaarkeologi_4440,3,"Pasir Angin, Bogor",1050,160,BP,,0,1,Pasir Angin 1050±160 BP | 
+p1_strict,R183,berkalaarkeologi_4442,12,"Liangan (burial feature, individual Liangan F1)",2231,25,BP,sekitar abad 2-3 Sebelum Masehi,0,1,Liangan 2231±25 BP | 
+p1_strict,R187,berkalaarkeologi_4479,11,"Bukit Batu Larung megalith site, Jambi highland",970,140,BP,970±140 BP (1950),0,1,Bukit Batu Larung 970±140 BP | 
+p1_strict,R188,berkalaarkeologi_4479,11,"Bukit Batu Larung megalith site, Jambi highland",1200,,AD,1200 AD,0,0,
+p1_strict,R189,berkalaarkeologi_4479,11,"Renah Kemumu jar burial, Jambi highland",810,120,BP,810±120 BP (1950),0,1,Renah Kemumu 810±120 BP | 
+p1_strict,R190,berkalaarkeologi_4479,11,"Renah Kemumu jar burial, Jambi highland",850,110,BP,850±110 BP,0,1,Renah Kemumu 850±110 BP | 
+p1_strict,R201,berkalaarkeologi_4508,5,Loyang Ujung Karang,4400,120,BP,sebelum 4400 + 120 BP,0,1,Loyang Ujung Karang 4400±120 BP | 
+p1_strict,R202,berkalaarkeologi_4508,5,Loyang Ujung Karang,2590,120,BP,2590 + 120 BP,0,1,Loyang Ujung Karang 2590±120 BP | 
+p1_strict,R203,berkalaarkeologi_4508,5,Loyang Ujung Karang,1900,100,BP,1900 +100 BP,0,1,Loyang Ujung Karang 1900±100 BP | 
+p1_strict,R204,berkalaarkeologi_4514,1,Loyang Ujung Karang,4400,120,BP,,0,1,Loyang Ujung Karang 4400±120 BP | 
+p1_strict,R205,berkalaarkeologi_4514,1,Loyang Ujung Karang,2590,120,BP,,0,1,Loyang Ujung Karang 2590±120 BP | 
+p1_strict,R206,berkalaarkeologi_4514,1,Loyang Ujung Karang,1900,100,BP,,0,1,Loyang Ujung Karang 1900±100 BP | 
+p1_strict,R207,berkalaarkeologi_4514,2,Gua Braholo,9150,390,BP,,0,1,Gua Braholo 9150±390 BP | 
+p1_strict,R208,berkalaarkeologi_4514,2,Gua Braholo,3050,100,BP,,0,1,Gua Braholo 3050±100 BP | 
+p1_strict,R209,berkalaarkeologi_4514,2,Song Keplek,7020,180,BP,,0,1,Song Keplek 7020±180 BP | 
+p1_strict,R214,berkalaarkeologi_4514,5,Loyang Mendale,7400,140,BP,,0,1,Loyang Mendale 7400±140 BP | 
+p1_strict,R215,berkalaarkeologi_4514,5,Loyang Mendale,5040,130,BP,,0,1,Loyang Mendale 5040±130 BP | 
+p1_strict,R216,berkalaarkeologi_4514,5,Loyang Mendale,3580,100,BP,,0,1,Loyang Mendale 3580±100 BP | 
+p1_strict,R217,berkalaarkeologi_4514,5,Loyang Mendale,1900,110,BP,,0,1,Loyang Ujung Karang 1900±100 BP | 
+p1_strict,R218,berkalaarkeologi_4514,5,Loyang Mendale,1870,170,BP,,0,1,Loyang Mendale 1870±170 BP | 
+p1_strict,R219,berkalaarkeologi_4514,5,Loyang Mendale,1740,100,BP,,0,1,Loyang Mendale 1740±100 BP | 
+p1_strict,R243,berkalaarkeologi_4573,1,"Gua Balangingi (Karakelong, Talaud)",950,130,BP,,0,1,Gua Balangingi 950±130 BP | 
+p1_strict,R248,berkalaarkeologi_4576,11,Gua Kidang,7.000-8.000,,BP,7.000-8.000 BP,0,1,Gua Kidang 7.000± BP | 7.000-8.000 BP
+p1_strict,R250,berkalaarkeologi_4576,12,Ngandong,500,12,ka,antara 500 ± 12 ka,0,0,
+p1_strict,R255,berkalaarkeologi_4595,3,"Punjulharjo (ancient boat, Rembang)",7-8,,abad Masehi,abad 7 - 8 Masehi,0,0,
+p1_strict,R268,berkalaarkeologi_4619,9,Gua Mbia Hudale,11.000,,BP,11.000 BP,0,1,Gua Mbia Hudale 11.000± BP | 
+p1_strict,R271,berkalaarkeologi_4675,10,"Situs Krajan, Situbondo",1250,240,BP,1250 ± 240 BP atau sekitar 1000 - 1500 tahun lalu (abad VI-X M),0,1,Situs Krajan 1250±240 BP | sekitar 1000 - 1500 tahun lalu (abad VI-X M)
+p1_strict,R272,berkalaarkeologi_4675,10,"Situs Doplang, Jember",580,100,BP,580± 100 BP (abad XIV-XVI M),0,1,Situs Doplang 580±100 BP | 
+p1_strict,R274,berkalaarkeologi_4703,15,Buni-culture settlement site near Cilincing (contemporary with Pejaten),1000 s.M.-500 M,,BC/AD,1000 s.M.- 500 M,1,0,
+p1_strict,R281,berkalaarkeologi_5078,9,Gua Braholo,9780,230,BP,,0,1,Gua Braholo 9780±230 BP | 
+p1_strict,R282,berkalaarkeologi_5078,9,Gua Braholo,8760,170,BP,,0,1,Gua Braholo 8.760±170 BP | 
+p1_strict,R283,berkalaarkeologi_5080,11,"Gua Babi, Tabalong (cultural layer B)",5.050,100,BP,,0,1,Gua Babi 5.050±100 BP | 
+p1_strict,R289,berkalaarkeologi_5097,7,Plawangan,302,73,BP,302 ± 73 BP,0,1,Plawangan 302±73 BP | 
+p1_strict,R291,berkalaarkeologi_5097,8,Melolo,2870,60,BP,2870 ± 60 BP,0,1,Melolo 2870±60 BP | 
+p1_strict,R316,kalpataru_2585,7,Candi Bojongmenje,1300,,BP,1300 BP atau 650 M,0,1,Candi Bojongmenje 1300± BP | 
+p1_strict,R317,kalpataru_2711,2,"Kolam Pinisi, Palembang (boat remains)",V-VII,,abad Masehi,abad V hingga VII Masehi,0,0,
+p1_strict,R318,kalpataru_2711,7,"Situs Bongal (timber, sample BB/S/P/2020/5)",1260,30,BP,668 - 779 cal AD,0,1,Situs Bukit Bongal 1260±30 BP | 668 – 779 cal AD
+p1_strict,R319,kalpataru_2711,7,"Situs Bongal (ijuk rope, sample BB/S/P/2019/004)",1270,30,BP,663 - 778 cal AD,0,1,Situs Bukit Bongal 1270±30 BP | 663 – 778 cal AD
+p1_strict,R324,kalpataru_278,3,"Diang Kaung rock shelter, Kapuas Hulu",,,cal BP,around 3613-2779 years cal.BP,0,1,Diang Kaung 3613-2779± cal BP | 3613-2779 years cal.BP
+p1_strict,R326,nw_4866,3,"Kuta Baginda (TP-03 lower layer), Berau",,,cal AD,1300â€“1400 cal-AD,0,1,Kuta Baginda 1300± cal AD | 1300–1400 cal-AD
+p1_strict,R329,nw_5652,2,Gua Jauharlin 1,1576,15,BP,1576±15 BP; 1410 cal. BP (sekitar 500 M),0,0,
+p1_strict,R335,nw_5711,5,Jambu Hilir,33.730,315,BP,,0,1,Jambu Hilir 33.730±315 BP | 
+p1_strict,R336,nw_5711,5,Jambu Hilir,17.953,81,BP,,0,1,Jambu Hilir 17.953±81 BP | 
+p1_strict,R337,nw_5711,5,Jambu Hilir,2.922,45,BP,1040-1210 SM,0,1,Jambu Hilir 2.922±45 BP | 1040-1210 SM
+p1_strict,R338,nw_5711,5,Jambu Hilir,19.427,97,BP,,0,1,Jambu Hilir 19.427±97 BP | 
+p1_strict,R339,nw_5711,5,Jambu Hulu,940,110,BP,900-1120 M,0,0,
+p1_strict,R340,nw_5711,5,Candi Laras,,,M,1240-1426 M,0,0,
+p1_strict,R341,nw_5711,5,Pematang Bata,,,M,1014-1267 M,0,0,
+p1_strict,R360,nw_5711,19,Gua Tengkorak,5050,100,BP,,0,1,Gua Tengkorak 5050±100 BP | 
+p1_strict,R362,nw_5711,19,Gua Payung,,,cal BP,3007-3013 cal BP,0,1,Gua Payung 3007-3013± cal BP | 3007-3013 cal BP
+p1_strict,R365,nw_6340,2,Lampung lowland archaeological sites (pottery),abad ke-12 hingga 20,,M,abad ke-12 hingga 20 M,1,0,
+p1_strict,R371,purbawidya_4894,5,"Candi Agung, Amuntai (charcoal)","110,63","50,05",sebelum masehi,"242-226 sebelum masehi (95,4%)",0,1,"Situs Candi Agung 110,63±50,05 BC | 242-226 sebelum masehi"
+p1_strict,R372,purbawidya_4894,5,"Candi Agung, Amuntai (ulin wood)","762,55","51,21",masehi,"708-742 masehi (95,4%)",0,1,"Situs Candi Agung 762,55±51,21 AD | 708-742 masehi"
+p1_strict,R373,purbawidya_4894,6,"Candi Laras, Margasari",648,78,Before Present,"1240-1426 masehi (95,4 %)",0,1,Situs Candi Laras 648±78 BP | 1240-1426 masehi
+p1_strict,R379,purbawidya_6016,13,Gua Batu Baras,3930,30,BP,4420-4230 calBP,0,1,Gua Batu Baras 3930±30 BP | 4420-4230 calBP
+p1_strict,R380,purbawidya_6016,13,Gua Batu Baras,10050,40,BP,11639-11277 calBP,0,1,Gua Batu Baras 10050±40 BP | 11639-11277 calBP
+p1_strict,R381,purbawidya_6016,13,Gua Batu Baras,10480,40,BP,12402-12151 calBP,0,1,Gua Batu Baras 10480±40 BP | 12402-12151 calBP
+p1_strict,R382,purbawidya_6016,13,Gua Batu,5571,30,BP,6065-5650 calBP,0,1,Gua Batu 5571±30 BP | 6065-5650 calBP
+p1_strict,R383,purbawidya_6016,13,Gua Cililin 1,1724,15,BP,1560+/-1700 calBP,0,1,Gua Cililin 1 1724±15 BP | 1560+/-1700 calBP
+p1_strict,R384,purbawidya_6016,13,Gua Jauharlin 1,1576,15,BP,1530+/-1410 calBP,0,1,Gua Jauharlin 1 1576±15 BP | 1530+/-1410 calBP
+p1_strict,R389,purbawidya_76,5,"Mulyosari, Banyuwangi (Sector I)",,,cal BC/AD; cal BP,323-424 cal AD (1627-1526 cal BP),0,1,Mulyosari 323-424± cal AD | 323-424 cal AD (1627-1526 cal BP)
+p1_strict,R390,purbawidya_76,5,"Mulyosari, Banyuwangi (Sector I)",,,cal BC/AD; cal BP,1697-1530 cal BC (3646-3479 cal BP),0,1,Mulyosari 1697-1530± cal BC | 1697-1530 cal BC (3646-3479 cal BP)
+p1_strict,R391,purbawidya_76,5,"Mulyosari, Banyuwangi (Sector I)",,,cal BC/AD; cal BP,322-417 cal AD (1628-1533 cal BP),0,1,Mulyosari 322-417± cal AD | 322-417 cal AD (1628-1533 cal BP)
+p1_strict,R395,purbawidya_877,8,Doro Bente,206,16,BP,"300-140 cal. BP (OxCal, 95,4 %); 1652-1801 cal.AD (Calib 8.20)",0,1,Doro Bente 300± cal BP | 300 - 140 cal.BP
+p1_strict,R396,purbawidya_877,8,Doro Bente,883,16,BP,"660-310 BP (OxCal 95,4 %)",0,1,Situs Doro Bente 883±16 BP | 660-310 BP
+p1_A3,R001,amerta_14972,6,Kawasan Batujaya (Kebudayaan Buni),,,century,abad ke-2 SM hingga abad ke-2 Masehi,1,0,
+p1_A3,R003,amerta_14972,7,"Situs Segaran II, Batujaya",,,BCE/CE,90 tahun Sebelum Masehi sampai 80 tahun Masehi (sekitas 2.000 tahun yang lalu),0,0,
+p1_A3,R006,amerta_15125,19,"Kota Cina, Medan",,,century CE,abad 12-14 masehi,1,0,
+p1_A3,R007,amerta_15137,3,Kota Cina,1080,,M,± 1080 M,0,0,
+p1_A3,R012,amerta_15205,3,"Bukit Kerang Hinai, pesisir timur Sumatera Utara",7340,360,BP,7340 ± 360 BP,0,1,Bukit Kerang Hinai 7.340±360 BP | 
+p1_A3,R015,amerta_15205,5,"Kep. Talaud, Sulawesi Utara",5.500,,BP,5.500 BP,0,1,Kep. Talaud 5.500± BP | 
+p1_A3,R016,amerta_15205,5,"Ulu Leang, Sulawesi Selatan",5.800,,BP,5.800 BP,0,1,Ulu Leang 5.800± BP | 
+p1_A3,R017,amerta_15205,5,"Song Perahu, Tuban (Jawa Timur)",6.971,,BP,6.971 BP,0,1,Song Perahu 6.971± BP | 
+p1_A3,R018,amerta_15205,5,"Bukit Kerang danau Tondano, Sulawesi Utara",8.000,,BP,8.000 BP,0,1,Bukit Kerang Danau Tondano 8.000± BP | 
+p1_A3,R019,amerta_15205,5,"Toala, Sulawesi Selatan",9.000,,BP,9.000 BP,0,1,Toala 9.000± BP | 
+p1_A3,R020,amerta_15205,5,"Tianko Panjang, Jambi",10.250,140,BP,10.250 ± 140 BP,0,1,Tianko Panjang 10.250±140 BP | 
+p1_A3,R024,amerta_15243,1,"Song Keplek, Pacitan",5900,180,BP,,0,1,Song Keplek 5900±180 BP | 
+p1_A3,R025,amerta_15243,2,"Song Braholo, Gunung Kidul",9780,320,BP,,0,1,Song Braholo 9780±320 BP | 
+p1_A3,R026,amerta_21,4,Bongal,,,AD,680–750 A.D.,0,1,Bongal 680± AD | 680–750 A.D.
+p1_A3,R027,amerta_21,4,Bongal,,,AD,770–890 A.D,0,1,Bongal 770± AD | 770–890 A.D
+p1_A3,R028,amerta_21,4,Bongal,,,AD,880–990 A.D.,0,1,Bongal 880± AD | 880–990 A.D.
+p1_A3,R046,amerta_3166,15,"Situs Passo, Minahasa (Neolithic layer, upper)",2770,120,BP,2770±120 BP,0,0,
+p1_A3,R047,amerta_3166,15,"Situs Passo, Minahasa (Neolithic layer, lower)",3100,120,BP,3100±120 BP,0,0,
+p1_A3,R049,amerta_3205,3,Gua Pawon,"5,600-9,500",,BP,"between 5,600 BP and 9,500 BP",0,1,"Gua Pawon 5,600± BP | "
+p1_A3,R051,amerta_3210,1,Batujaya,,,,sekitar abad 1 SM dan 3 Masehi,0,0,
+p1_A3,R052,amerta_3210,2,Plawangan,400,,Masehi,400 Masehi,0,1,Plawangan 400± Masehi | 
+p1_A3,R053,amerta_3210,14,Leran,2.640,150,BP,2.640 ± 150BP,0,1,Situs Leran 2.640±150 BP | 
+p1_A3,R057,amerta_3303,3,"Situs Gunung Srobu, Jayapura",3870,240,BP,3870 + 240 BP belum terkalibrasi,0,1,Gunung Srobu 3870±240 BP | 
+p1_A3,R058,amerta_3303,3,"Situs Gunung Srobu, Jayapura",,,AD,"320 - 640 AD (Sigma-2), sekitar abad ke-4",0,1,Gunung Srobu 320± AD | 320 – 640 AD
+p1_A3,R059,amerta_3303,3,"Situs Gunung Srobu, Jayapura",,,AD,"320 - 640 AD (Sigma-2), hingga ke-7 Masehi",0,1,Gunung Srobu 320± AD | 320 – 640 AD
+p1_A3,R060,amerta_3303,5,"Situs Gunung Srobu, Jayapura (charcoal under dolmen, Area I)",,,cal AD,323 -- 424 AD,0,1,Area I Megalitik Srobu 323± AD | 323 -- 424 AD
+p1_A3,R071,amerta_3447,6,"Pain Haka, East Flores",,,BP,2700-2500 BP,0,1,sejumlah gua lainnya 2500-2000± SM | ca. 2500-2000 SM
+p1_A3,R072,amerta_3447,7,"Lewoleba, Lembata",2990,160,BP,,0,1,Lewoleba 2990±160 BP | 
+p1_A3,R074,amerta_3449,4,"Renah Kemumu (Desa Renah Kemumu, Merangin, Jambi)",810,120,BP,tahun 1020-1260 M,0,1,"Desa Renah Kemumu, Kecamatan Jangkat, Kabupaten Merangin 810±120 BP | tahun 1020-1260 M"
+p1_A3,R075,amerta_3449,4,Bukit Batu Larung (Jambi),970,140,BP,tahun 840-1120M,0,1,Situs Bukit Batu Larung 970±140 BP | tahun 840-1120M
+p1_A3,R093,amerta_712,3,"Doro Mpana, Dompu, NTB",673,21,BP,673 ± 21 BP; 671-562 calBP,0,1,Doro Mpana 673±21 BP | 671-562
+p1_A3,R094,amerta_712,4,"Doro Mpana, Dompu, NTB",599,21,BP,599 ± 21 BP; 646-547 calBP,0,1,Doro Mpana 646± cal BP | 646-547 calBP
+p1_A3,R095,amerta_712,4,"Doro Mpana, Dompu, NTB",620,21,BP,620 ± 21 BP; 650-553 calBP,0,1,Doro Mpana 620±21 BP | 650-553
+p1_A3,R096,amerta_712,4,"Doro Mpana, Dompu, NTB",614,20,BP,614 ± 20 BP; 650-551 calBP,0,1,Doro Mpana 620±21 BP | 650-553
+p1_A3,R097,amerta_712,4,"Doro Mpana, Dompu, NTB",609,21,BP,609 ± 21 BP; 649-550 calBP,0,1,Doro Mpana 609±21 BP | 649-550
+p1_A3,R098,amerta_712,4,"Doro Mpana, Dompu, NTB",685,21,BP,685 ± 21 BP; 674-566 calBP,0,1,Doro Mpana 674± cal BP | 674-566 calBP
+p1_A3,R099,amerta_712,4,"Doro Mpana, Dompu, NTB",447,21,BP,447 ± 21 BP; 525-486 calBP,0,1,Doro Mpana 447±21 BP | 525-486
+p1_A3,R103,berkalaarkeologi_4162,2,Gua Arca (oldest remains on Pulau Kangean),5850,44,BP,5850±44 BP,0,1,Gua Arca 5850±44 BP | 
+p1_A3,R106,berkalaarkeologi_4175,2,Panningnge (printed Panningnge),"7,200-7,100",,calBP,"7,200-7,100 calBP",0,0,
+p1_A3,R107,berkalaarkeologi_4175,5,Leang Jarie,"6,985",20,BP,"7,870-7,750 calBP",0,1,"Leang Jarie 6,985±20 BP | 7,870-7,750 calBP"
+p1_A3,R108,berkalaarkeologi_4175,5,Leang Jarie,"6,973",21,BP,"78,870-7,730 calBP",0,1,"Leang Jarie 6,973±21 BP | 78,870-7,730 calBP"
+p1_A3,R109,berkalaarkeologi_4175,6,Leang Jarie,8060-7960,,calBP,8060-7960 calBP,0,0,
+p1_A3,R110,berkalaarkeologi_4175,6,Leang Jarie,5830-5750,,calBP,5830-5750 calBP,0,0,
+p1_A3,R111,berkalaarkeologi_4175,6,Leang Jarie,550-510,,calBP,550-510 calBP,0,0,
+p1_A3,R112,berkalaarkeologi_4175,6,Cappalombo 1,"5,569",20,BP,"6,396-6,305 calBP",0,0,
+p1_A3,R113,berkalaarkeologi_4175,6,Cappalombo 1,"6,640",19,BP,"7,580-7,460 calBP",0,1,"Cappalombo 1 6,640±19 BP | 7,580-7,460 calBP"
+p1_A3,R114,berkalaarkeologi_4196,4,Gua Payung,3007-3013,,calBP,3007-3013 calBP,0,0,
+p1_A3,R115,berkalaarkeologi_4196,4,"Bukit Batubuli (Gua Babi, Gua Tengkorak, Gua Cupu)",5050,100,BP,5688-5898 calBP,0,1,"Gua Babi, Gua Tengkorak, Gua Cupu (Bukit Batubuli) 5050±100 BP | 5688-5898 calBP"
+p1_A3,R116,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),5471,30,BP,6065-5650 calBP,0,1,Batu Cave 5471±30 BP | 6065-5650
+p1_A3,R117,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),5148,34,BP,5683-5311 calBP,0,1,Batu Cave 5148±34 BP | 5683-5311
+p1_A3,R118,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),4954,33,BP,5520-5040 calBP,0,1,Batu Cave 4954±33 BP | 5520-5040
+p1_A3,R119,berkalaarkeologi_4196,12,Gua Batu (Batu Cave),4828,28,BP,5316-4868 calBP,0,1,Batu Cave 4828±28 BP | 5316-4868
+p1_A3,R122,berkalaarkeologi_4196,12,Liang Bangkai 10,10286-10506,,cal BP,10286-10506 cal BP,0,1,Liang Bangkai 10 10286-10506± cal BP | 10286-10506 cal BP
+p1_A3,R123,berkalaarkeologi_4196,12,Liang Bangkai 10,6424-6573,,calBP,6424-6573 calBP,0,1,Liang Bangkai 10 6424-6573± cal BP | 6424-6573 calBP
+p1_A3,R124,berkalaarkeologi_4196,12,Gua Payung,3070,130,BP,3082-3408 calBP,0,1,Gua Payung 3070±130 BP | 3082-3408 calBP
+p1_A3,R125,berkalaarkeologi_4196,12,Gua Payung,2970,130,BP,2973-3308 calBP,0,1,Gua Payung 2970±130 BP | 2973-3308 calBP
+p1_A3,R126,berkalaarkeologi_4196,14,Liang Bangkai 1,5920-6045,,calBP,5920-6045 calBP,0,0,
+p1_A3,R130,berkalaarkeologi_4197,2,Maros-Pangkep karst (Maros point technology),8000,,cal. BP,since 8000 cal. BP,1,0,
+p1_A3,R132,berkalaarkeologi_4197,3,Leang Jarie,8000-7000,,cal. BP,8000-7000 cal. BP,0,0,
+p1_A3,R133,berkalaarkeologi_4197,3,Leang Lompoa,18-17,,thousand calBP,18-17 thousand calBP,0,0,
+p1_A3,R135,berkalaarkeologi_4197,9,Leang Batti,7991,20,BP,9000-8770 calBP,0,1,"Leang Batti 7991±20 BP | 9000-8770 calBP (95.4%, 7991 ± 20 BP)"
+p1_A3,R136,berkalaarkeologi_4197,9,Leang Batti,6260,19,BP,7260-7160 cal BP,0,1,"Leang Batti 6260±19 BP | 7260-7160 cal BP (95.4%, 6260 ±19BP)"
+p1_A3,R137,berkalaarkeologi_4197,9,Leang Batti,1767,20,BP,1740-1610 calBP,0,1,"Leang Batti 1767±20 BP | 1740-1610 calBP (95.4%, 1767 ± 20 BP)"
+p1_A3,R138,berkalaarkeologi_4197,9,Mallawa,3500,,calBP,not less than 3500 calBP,1,0,
+p1_A3,R139,berkalaarkeologi_4197,14,Leang Burung 2,"50,000",,calBP,"more than 50,000 calBP",0,0,
+p1_A3,R140,berkalaarkeologi_4197,18,Cappalombo 1,6500,,calBP,at least around 6500 calBP,0,0,
+p1_A3,R145,berkalaarkeologi_4200,2,"Punjulharjo boat, Rembang, Central Java",,,CE,660–780 C.E.,0,1,Punjulharjo 660–780± CE | 660–780 CE
+p1_A3,R151,berkalaarkeologi_4216,3,"Tondowongso Temple (and Gurah), Kediri",1025,10,,1025 ± 10 absolute or the 11th century,0,1,Tondowongso Temple 1025±10 AD | 
+p1_A3,R152,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 1",,,century CE,awal Masehi,1,0,
+p1_A3,R153,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 2",,,century CE,abad ke-6 ... abad ke-10 Masehi,1,0,
+p1_A3,R154,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 3",,,century CE,abad ke-10 Masehi,1,0,
+p1_A3,R155,berkalaarkeologi_4244,5,"Gunungwingko, Bantul - cultural layer 4",,,century CE,abad ke-17 Masehi,1,0,
+p1_A3,R157,berkalaarkeologi_4403,3,Plawangan,400,,M,400 M,0,1,Plawangan 400± AD | 
+p1_A3,R158,berkalaarkeologi_4403,3,Batujaya,1 SM - 3 M,,century (abad),abad 1 SM - 3 M,0,0,
+p1_A3,R159,berkalaarkeologi_4403,8,Leran,2.640,150,BP,2.640 ± 150 BP,0,1,Leran 2.640±150 BP | 
+p1_A3,R166,berkalaarkeologi_4424,17,"Sati Site, Skeleton-1",1.370,170,BP,4th - 5th centuries CE (1.370 ± 170 BP),0,1,Sati Site 1.370±170 BP | 
+p1_A3,R167,berkalaarkeologi_4424,17,"Sati Site, Skeleton-2",1.730,140,BP,1st - 4th centuries CE (1.730 ± 140 BP),0,1,Sati Site 1.730±140 BP | 
+p1_A3,R168,berkalaarkeologi_4424,17,Bawah Parit Site,3500,100,BP,3500 ± 100 BP,0,1,Bawah Parit Site 3500±100 BP | 
+p1_A3,R169,berkalaarkeologi_4424,17,Bawah Parit Site,3000,1500,BP,3000 ± 1500 BP,0,1,Bawah Parit Site 3000±1500 BP | 
+p1_A3,R170,berkalaarkeologi_4424,17,Bawah Parit Site,2070,2130,BP,2070 ± 2130 BP,0,1,Bawah Parit Site 2070±2130 BP | 
+p1_A3,R171,berkalaarkeologi_4424,17,Guguk Nunang Site,980,120,BP,980 ± 120 BP,0,1,Guguk Nunang Site 980±120 BP | 
+p1_A3,R173,berkalaarkeologi_4428,3,"Leran burial site, Sluke, Rembang",2640,150,BP,2640 ± 150 BP,0,1,Leran 2640±150 BP | 
+p1_A3,R180,berkalaarkeologi_4440,3,"Pasir Angin, Bogor",4370,1190,BP,,0,1,Pasir Angin 4370±1190 BP | 
+p1_A3,R181,berkalaarkeologi_4440,3,"Pasir Angin, Bogor",1050,160,BP,,0,1,Pasir Angin 1050±160 BP | 
+p1_A3,R183,berkalaarkeologi_4442,12,"Liangan (burial feature, individual Liangan F1)",2231,25,BP,sekitar abad 2-3 Sebelum Masehi,0,1,Liangan 2231±25 BP | 
+p1_A3,R187,berkalaarkeologi_4479,11,"Bukit Batu Larung megalith site, Jambi highland",970,140,BP,970±140 BP (1950),0,1,Bukit Batu Larung 970±140 BP | 
+p1_A3,R188,berkalaarkeologi_4479,11,"Bukit Batu Larung megalith site, Jambi highland",1200,,AD,1200 AD,0,1,Bukit Batu Larung 1200± AD | 
+p1_A3,R189,berkalaarkeologi_4479,11,"Renah Kemumu jar burial, Jambi highland",810,120,BP,810±120 BP (1950),0,1,Renah Kemumu 810±120 BP | 
+p1_A3,R190,berkalaarkeologi_4479,11,"Renah Kemumu jar burial, Jambi highland",850,110,BP,850±110 BP,0,1,Renah Kemumu 850±110 BP | 
+p1_A3,R201,berkalaarkeologi_4508,5,Loyang Ujung Karang,4400,120,BP,sebelum 4400 + 120 BP,0,1,Loyang Ujung Karang 4400±120 BP | 
+p1_A3,R202,berkalaarkeologi_4508,5,Loyang Ujung Karang,2590,120,BP,2590 + 120 BP,0,1,Loyang Ujung Karang 2590±120 BP | 
+p1_A3,R203,berkalaarkeologi_4508,5,Loyang Ujung Karang,1900,100,BP,1900 +100 BP,0,1,Loyang Ujung Karang 1900±100 BP | 
+p1_A3,R204,berkalaarkeologi_4514,1,Loyang Ujung Karang,4400,120,BP,,0,1,Loyang Ujung Karang 4400±120 BP | 
+p1_A3,R205,berkalaarkeologi_4514,1,Loyang Ujung Karang,2590,120,BP,,0,1,Loyang Ujung Karang 2590±120 BP | 
+p1_A3,R206,berkalaarkeologi_4514,1,Loyang Ujung Karang,1900,100,BP,,0,1,Loyang Ujung Karang 1900±100 BP | 
+p1_A3,R207,berkalaarkeologi_4514,2,Gua Braholo,9150,390,BP,,0,1,Gua Braholo 9150±390 BP | 
+p1_A3,R208,berkalaarkeologi_4514,2,Gua Braholo,3050,100,BP,,0,1,Gua Braholo 3050±100 BP | 
+p1_A3,R209,berkalaarkeologi_4514,2,Song Keplek,7020,180,BP,,0,1,Song Keplek 7020±180 BP | 
+p1_A3,R214,berkalaarkeologi_4514,5,Loyang Mendale,7400,140,BP,,0,1,Loyang Mendale 7400±140 BP | 
+p1_A3,R215,berkalaarkeologi_4514,5,Loyang Mendale,5040,130,BP,,0,1,Loyang Mendale 5040±130 BP | 
+p1_A3,R216,berkalaarkeologi_4514,5,Loyang Mendale,3580,100,BP,,0,1,Loyang Mendale 3580±100 BP | 
+p1_A3,R217,berkalaarkeologi_4514,5,Loyang Mendale,1900,110,BP,,0,1,Loyang Ujung Karang 1900±100 BP | 
+p1_A3,R218,berkalaarkeologi_4514,5,Loyang Mendale,1870,170,BP,,0,1,Loyang Mendale 1870±170 BP | 
+p1_A3,R219,berkalaarkeologi_4514,5,Loyang Mendale,1740,100,BP,,0,1,Loyang Mendale 1740±100 BP | 
+p1_A3,R243,berkalaarkeologi_4573,1,"Gua Balangingi (Karakelong, Talaud)",950,130,BP,,0,1,Gua Balangingi 950±130 BP | 
+p1_A3,R248,berkalaarkeologi_4576,11,Gua Kidang,7.000-8.000,,BP,7.000-8.000 BP,0,1,Gua Kidang 7.000± BP | 7.000-8.000 BP
+p1_A3,R250,berkalaarkeologi_4576,12,Ngandong,500,12,ka,antara 500 ± 12 ka,0,0,
+p1_A3,R255,berkalaarkeologi_4595,3,"Punjulharjo (ancient boat, Rembang)",7-8,,abad Masehi,abad 7 - 8 Masehi,0,0,
+p1_A3,R268,berkalaarkeologi_4619,9,Gua Mbia Hudale,11.000,,BP,11.000 BP,0,1,Gua Mbia Hudale 11.000± BP | 
+p1_A3,R271,berkalaarkeologi_4675,10,"Situs Krajan, Situbondo",1250,240,BP,1250 ± 240 BP atau sekitar 1000 - 1500 tahun lalu (abad VI-X M),0,1,Situs Krajan 1250±240 BP | sekitar 1000 - 1500 tahun lalu (abad VI-X M)
+p1_A3,R272,berkalaarkeologi_4675,10,"Situs Doplang, Jember",580,100,BP,580± 100 BP (abad XIV-XVI M),0,1,Situs Doplang 580±100 BP | 
+p1_A3,R274,berkalaarkeologi_4703,15,Buni-culture settlement site near Cilincing (contemporary with Pejaten),1000 s.M.-500 M,,BC/AD,1000 s.M.- 500 M,1,1,Cilincing 1000± SM | 1000 s.M.-500 M
+p1_A3,R281,berkalaarkeologi_5078,9,Gua Braholo,9780,230,BP,,0,1,Gua Braholo 9780±230 BP | 
+p1_A3,R282,berkalaarkeologi_5078,9,Gua Braholo,8760,170,BP,,0,1,Gua Braholo 8.760±170 BP | 
+p1_A3,R283,berkalaarkeologi_5080,11,"Gua Babi, Tabalong (cultural layer B)",5.050,100,BP,,0,1,Gua Babi 5.050±100 BP | 
+p1_A3,R289,berkalaarkeologi_5097,7,Plawangan,302,73,BP,302 ± 73 BP,0,1,Plawangan 302±73 BP | 
+p1_A3,R291,berkalaarkeologi_5097,8,Melolo,2870,60,BP,2870 ± 60 BP,0,1,Melolo 2870±60 BP | 
+p1_A3,R316,kalpataru_2585,7,Candi Bojongmenje,1300,,BP,1300 BP atau 650 M,0,1,Candi Bojongmenje 1300± BP | 
+p1_A3,R317,kalpataru_2711,2,"Kolam Pinisi, Palembang (boat remains)",V-VII,,abad Masehi,abad V hingga VII Masehi,0,0,
+p1_A3,R318,kalpataru_2711,7,"Situs Bongal (timber, sample BB/S/P/2020/5)",1260,30,BP,668 - 779 cal AD,0,1,Situs Bukit Bongal 1260±30 BP | 668 – 779 cal AD
+p1_A3,R319,kalpataru_2711,7,"Situs Bongal (ijuk rope, sample BB/S/P/2019/004)",1270,30,BP,663 - 778 cal AD,0,1,Situs Bukit Bongal 1270±30 BP | 663 – 778 cal AD
+p1_A3,R324,kalpataru_278,3,"Diang Kaung rock shelter, Kapuas Hulu",,,cal BP,around 3613-2779 years cal.BP,0,1,Diang Kaung 3613-2779± cal BP | 3613-2779 years cal.BP
+p1_A3,R326,nw_4866,3,"Kuta Baginda (TP-03 lower layer), Berau",,,cal AD,1300â€“1400 cal-AD,0,1,Kuta Baginda 1300± cal AD | 1300–1400 cal-AD
+p1_A3,R329,nw_5652,2,Gua Jauharlin 1,1576,15,BP,1576±15 BP; 1410 cal. BP (sekitar 500 M),0,0,
+p1_A3,R335,nw_5711,5,Jambu Hilir,33.730,315,BP,,0,1,Jambu Hilir 33.730±315 BP | 
+p1_A3,R336,nw_5711,5,Jambu Hilir,17.953,81,BP,,0,1,Jambu Hilir 17.953±81 BP | 
+p1_A3,R337,nw_5711,5,Jambu Hilir,2.922,45,BP,1040-1210 SM,0,1,Jambu Hilir 2.922±45 BP | 1040-1210 SM
+p1_A3,R338,nw_5711,5,Jambu Hilir,19.427,97,BP,,0,1,Jambu Hilir 19.427±97 BP | 
+p1_A3,R339,nw_5711,5,Jambu Hulu,940,110,BP,900-1120 M,0,1,Jambu Hulu 940±110 BP | 900-1120 M
+p1_A3,R340,nw_5711,5,Candi Laras,,,M,1240-1426 M,0,1,Candi Laras ±  | 1240-1426 M
+p1_A3,R341,nw_5711,5,Pematang Bata,,,M,1014-1267 M,0,1,Pematang Bata ±  | 1014-1267 M
+p1_A3,R360,nw_5711,19,Gua Tengkorak,5050,100,BP,,0,1,Gua Tengkorak 5050±100 BP | 
+p1_A3,R362,nw_5711,19,Gua Payung,,,cal BP,3007-3013 cal BP,0,1,Gua Payung 3007-3013± cal BP | 3007-3013 cal BP
+p1_A3,R365,nw_6340,2,Lampung lowland archaeological sites (pottery),abad ke-12 hingga 20,,M,abad ke-12 hingga 20 M,1,0,
+p1_A3,R371,purbawidya_4894,5,"Candi Agung, Amuntai (charcoal)","110,63","50,05",sebelum masehi,"242-226 sebelum masehi (95,4%)",0,1,"Situs Candi Agung 110,63±50,05 BC | 242-226 sebelum masehi"
+p1_A3,R372,purbawidya_4894,5,"Candi Agung, Amuntai (ulin wood)","762,55","51,21",masehi,"708-742 masehi (95,4%)",0,1,"Situs Candi Agung 762,55±51,21 AD | 708-742 masehi"
+p1_A3,R373,purbawidya_4894,6,"Candi Laras, Margasari",648,78,Before Present,"1240-1426 masehi (95,4 %)",0,1,Situs Candi Laras 648±78 BP | 1240-1426 masehi
+p1_A3,R379,purbawidya_6016,13,Gua Batu Baras,3930,30,BP,4420-4230 calBP,0,1,Gua Batu Baras 3930±30 BP | 4420-4230 calBP
+p1_A3,R380,purbawidya_6016,13,Gua Batu Baras,10050,40,BP,11639-11277 calBP,0,1,Gua Batu Baras 10050±40 BP | 11639-11277 calBP
+p1_A3,R381,purbawidya_6016,13,Gua Batu Baras,10480,40,BP,12402-12151 calBP,0,1,Gua Batu Baras 10480±40 BP | 12402-12151 calBP
+p1_A3,R382,purbawidya_6016,13,Gua Batu,5571,30,BP,6065-5650 calBP,0,1,Gua Batu 5571±30 BP | 6065-5650 calBP
+p1_A3,R383,purbawidya_6016,13,Gua Cililin 1,1724,15,BP,1560+/-1700 calBP,0,1,Gua Cililin 1 1724±15 BP | 1560+/-1700 calBP
+p1_A3,R384,purbawidya_6016,13,Gua Jauharlin 1,1576,15,BP,1530+/-1410 calBP,0,1,Gua Jauharlin 1 1576±15 BP | 1530+/-1410 calBP
+p1_A3,R389,purbawidya_76,5,"Mulyosari, Banyuwangi (Sector I)",,,cal BC/AD; cal BP,323-424 cal AD (1627-1526 cal BP),0,1,Mulyosari 323-424± cal AD | 323-424 cal AD (1627-1526 cal BP)
+p1_A3,R390,purbawidya_76,5,"Mulyosari, Banyuwangi (Sector I)",,,cal BC/AD; cal BP,1697-1530 cal BC (3646-3479 cal BP),0,1,Mulyosari 1697-1530± cal BC | 1697-1530 cal BC (3646-3479 cal BP)
+p1_A3,R391,purbawidya_76,5,"Mulyosari, Banyuwangi (Sector I)",,,cal BC/AD; cal BP,322-417 cal AD (1628-1533 cal BP),0,1,Mulyosari 322-417± cal AD | 322-417 cal AD (1628-1533 cal BP)
+p1_A3,R395,purbawidya_877,8,Doro Bente,206,16,BP,"300-140 cal. BP (OxCal, 95,4 %); 1652-1801 cal.AD (Calib 8.20)",0,1,Situs Doro Bente 206±16 BP | 300-140 cal. BP
+p1_A3,R396,purbawidya_877,8,Doro Bente,883,16,BP,"660-310 BP (OxCal 95,4 %)",0,1,Situs Doro Bente 883±16 BP | 660-310 BP

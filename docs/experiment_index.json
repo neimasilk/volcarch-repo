@@ -3305,5 +3305,19 @@
       "05_archival_nlp",
       "04_language_text"
     ]
+  },
+  {
+    "id": "E239",
+    "dir": "E239_p2_site_uncertainty",
+    "has_readme": true,
+    "title": "Is P2's gain on the cleaned sites (+0.051) a property of the sites?",
+    "status": "SUCCESS",
+    "papers": [
+      "P2"
+    ],
+    "date": "2026-12-22",
+    "lines": [
+      "01_spatial"
+    ]
   }
 ]

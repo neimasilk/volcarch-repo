@@ -31,8 +31,8 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 🅿 Parked by the PI (unchanged): PhD correspondence (Verberne, Lamqaddam, Cohen, Vossen) · P7 preprint notice.
 
-**Scorecard: 0 final acceptances · 1 conditional (P8) · 1 in round 2 (P2) · 7 rejections · 1 withdrawn (P17) · 230 experiments**
-(E001–E238; next free **E239**). Data DOIs: D1 `10.5281/zenodo.21882007`, D2 `10.5281/zenodo.21882247`, P8 release
+**Scorecard: 0 final acceptances · 1 conditional (P8) · 1 in round 2 (P2) · 7 rejections · 1 withdrawn (P17) · 231 experiments**
+(E001–E239; next free **E240**). Data DOIs: D1 `10.5281/zenodo.21882007`, D2 `10.5281/zenodo.21882247`, P8 release
 `10.5281/zenodo.23202245`. The experiment count is a cost figure, not an achievement: 201 of them date from Feb–Apr.
 
 ## 2. Clock
@@ -48,17 +48,21 @@ version this replaces (Oct–Nov 2026, 691 lines) is `docs/archive/WORKSTATE_sna
 
 | # | Line | State | Next action | Owner |
 |---|---|---|---|---|
-| 01 | [spatial](../lines/01_spatial/STATE.md) | 🟢 waiting | P2 with reviewers since 30 Nov. Roadmap step 4, while waiting: independent read of v0.5 (Claude), then a new abstract and conclusion written by the PI and kept for the next round (C102, C107) | Claude, PI |
+| 01 | [spatial](../lines/01_spatial/STATE.md) | 🟢 waiting | P2 with reviewers since 30 Nov. **E239 (22 Dec): the +0.051 gain on the cleaned sites is not established (C110); the main result, inflation on the own background, stands.** Next: site-weighted check of P2's other contrasts (C111, Claude), then a new abstract and conclusion by the PI, kept for the next round | Claude, PI |
 | 02 | [taphonomy](../lines/02_taphonomy/STATE.md) | 🅿 H1b parked | C024 audit of the burial-rate anchors is owed before any P1 submission; P1 stays held | Claude, when warm |
 | 03 | [paleoenv](../lines/03_paleoenv/STATE.md) | 🅿 E216 parked | E234 (30 Nov) withdrew E216's headline: the "0.000" came from an uncited 1/100 factor; only two of seven cores have an established 0–500 CE section, and every terrestrial record that covers the window is in West Java (`experiments/E234_e216_source_route/results/headline_status.md`). E216 parked by the PI. Owed: re-read E214's Dieng leg (C106) | Claude, when warm |
 | 04 | [language_text](../lines/04_language_text/STATE.md) | 🟢 waiting | P8 R1 in second review. E232 designed, runs only after round 2 and the PI's read of the design | journal |
-| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237 (roadmap steps 1–3):** step 1 ✅ 22 Dec (1,546 PDFs, 1,366 readable); amendment A1 (recall sample + 60 documents) written before extraction; step 2 ✅; step 3: hand check ✅, **162 distinct pre-400 dates (interim)**; precision and recall wait on the PI (second pass?). E238 NEGATIVE; P23 parked | Claude |
+| 05 | [archival_nlp](../lines/05_archival_nlp/STATE.md) | ▶ research | **E237 (roadmap steps 1–3):** step 1 ✅ 22 Dec (1,546 PDFs, 1,366 readable); amendment A1 (recall sample + 60 documents) written before extraction; step 2 ✅; step 3: hand check ✅, **162 distinct pre-400 dates (interim)**; independent recall reading ✅ (116 documents); second pass with GLM running (A4), verdict after it. E238 NEGATIVE; P23 parked | Claude |
 | 06 | [thesis](../lines/06_thesis/STATE.md) | 🛑 fallow | Manifesto §1–§2 in the PI's words, whenever he has time. Nothing else | PI |
 | 07 | [career](../lines/07_career/STATE.md) | ✅ clear | Waiting on journals. After P23: **Naskah B** (Indonesian synthesis, national zero-APC journal) | — |
 
 ## 4. Decisions waiting on the PI (at most three per sitting)
 
 1. Ledger item 2 above (a reading).
+
+**Decided 2026-12-22, later the same day ("ya semua"):** second extraction pass for E237 · site-level test of P2 (E239, an exception to
+the queue rule) · P2's "every analysis" sentence waits for the next round, no letter to the editor · **LLM work runs on the PI's GLM
+subscription; DeepSeek only when its quota is used up.**
 
 **Decided 2026-12-22 (ME#21 §6):** N1 DeepSeek extracts E237 · N2 the register (E237) is the program's main work · N3
 **default rule:** a decision that costs ≤ USD 5, is reversible and is pre-registered runs on its default after three days
@@ -98,7 +102,7 @@ before the repository; the start date was not recorded). Earlier decisions (K1�
 - **Critiques:** `docs/CRITIQUE_LEDGER.md` (next **C112**). No new letter families for codes (C012).
 - **Mata Elang:** only on a journal decision, a new submission, or 14 days. Records in `docs/research_notes/`.
 - **Stop list (K9, as amended 30 Nov):** no new computational experiment for the burial thesis without partner data ·
-  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234 and E238 done; nothing new before its step 3 verdict); E232
+  P20–P22, AutoResearch, MASTERPIECE and WS-B stay closed · the experiment queue is **E237** (E234, E238, E239 done; nothing new before its step 3 verdict); E232
   waits for P8's second round · no date is promised to anyone outside that needs more than the measured writing rate
   (November: eight sittings in four weeks).
 - **Ideas are kept, not chased:** `docs/IDEA_REGISTRY.md` · `docs/TRIGGER_MAP.md` · `papers/*/PARKED.md` · `docs/drafts/`.

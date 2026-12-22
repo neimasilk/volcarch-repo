@@ -23,6 +23,9 @@
 - **Claim set (K1, 2 Nov):** both presence sets are reported; the claim is what holds in both. On the 378 compiled
   records the design gain on a common background is −0.014; on the 161 cleaned sites it is +0.051 (E236, ten-seed
   extension). Own-background scoring inflates the apparent gain in both.
+- **E239 (22 Dec): do not repeat the +0.051 as a finding.** Site interval +0.030 [−0.051, +0.117]; reversed without the Trowulan–Penanggungan
+  block (89 of 161 sites); +0.013 when every site counts equally, because two of the five test folds hold five sites together (C110).
+  The inflation result holds under site weights (+0.041 and +0.055; 10 of 10 seeds). Sentences to change next round: E239 README §4.
 - **Fee:** £651; no waiver can be reserved before acceptance. PI, 21 Oct: apply on acceptance; if refused he funds it
   himself (the only exception to zero-APC).
 
@@ -32,6 +35,7 @@
 |---|---|---|
 | each session | Mailbox and the portal's Review Discussion: the editor's answer or a decision | Claude |
 | while waiting (roadmap step 4, ME#21) | ✅ Independent critical read of v0.5 done 22 Dec (the G9 that was skipped); notes kept local until the journal decides: `papers/P2_settlement_model/private/G9_READ_20261222.md` (git-ignored). Next: the PI writes a new abstract and conclusion (± 350 words, Indonesian), kept for the next round; internal codes E0xx/E2xx get descriptive names (C107) | Claude, then PI |
+| while waiting, next | **C111:** recompute P2's other contrasts with site weights (TGB, beta sweep E220, synthetic worlds E222, E224, Table S9) and the sites per fold | Claude |
 | if another round | The PI writes the full Introduction himself first (facts: `rewrite_r3/LEMBAR_TULIS_S9_20261130.docx`, part D) → independent read (G9) → rest period (G14) → G1 → upload → G12 | PI, then Claude |
 | if accepted | Waiver application the same day; final-file checks against the JCAA template | PI + Claude |
 | if rejected | Record the decision the same day (WORKSTATE, here, JOURNAL, ledger); choose the next venue first (G15) before touching the text | PI |
