@@ -12491,3 +12491,6 @@ tidak ada dari Go Frendi.
 - **Saldo DeepSeek diisi PI (USD 9,99).** Uji empat dokumen menemukan kelalaian Claude: pergantian nama model pagi harinya
   menyalakan mode berpikir (suhu 0 diabaikan, biaya ± 4 kali). Setelan pra-registrasi dipulihkan sebelum ekstraksi korpus;
   perbandingannya di README E237, "Setelan model" (A2). Ekstraksi korpus dimulai sesudah commit ini.
+- **Langkah 2 selesai (± 12.33 WIB):** 1.284 potongan, 1.009 rekaman mentah, di bawah USD 1. Penjaga kutipan ternyata menggugurkan
+  kutipan yang benar (87 dari 120) karena spasi dan ± yang hilang di teks PDF → A3, dicatat sebelum cek tangan. Hitungan
+  otomatis: 215 kandidat pra-400 M berbeda. **Belum hasil:** cek tangan, presisi dan recall belum ada.

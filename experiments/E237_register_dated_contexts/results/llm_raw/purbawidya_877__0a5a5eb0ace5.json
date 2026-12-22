@@ -1,0 +1,52 @@
+{
+  "dates": [
+    {
+      "site": "Situs Doro Bente",
+      "country": "Indonesia",
+      "admin_location": null,
+      "coordinates_as_stated": null,
+      "method": "AMS",
+      "lab_code": "Wk-53534",
+      "age_value": "206",
+      "age_error": "16",
+      "age_unit": "BP",
+      "era": null,
+      "range_start": "300",
+      "range_start_unit": "cal BP",
+      "range_end": "140",
+      "range_end_unit": "cal BP",
+      "calibrated_range_as_stated": "300-140 cal. BP",
+      "material": "fragmen gerabah berarang",
+      "context": "Spit 9, kotak B28U18",
+      "context_is_archaeological": true,
+      "own_or_cited": "own",
+      "cited_from": null,
+      "page": 8,
+      "quote": "Hasil pertanggalan absolut dari sampel gerabah berjelaga adalah 206±16 BP (Wk-53534) dengan hasil kalibrasi 300-140 cal. BP"
+    },
+    {
+      "site": "Situs Doro Bente",
+      "country": "Indonesia",
+      "admin_location": null,
+      "coordinates_as_stated": null,
+      "method": "AMS",
+      "lab_code": "Wk-53535",
+      "age_value": "883",
+      "age_error": "16",
+      "age_unit": "BP",
+      "era": null,
+      "range_start": "660",
+      "range_start_unit": "BP",
+      "range_end": "310",
+      "range_end_unit": "BP",
+      "calibrated_range_as_stated": "660-310 BP",
+      "material": "cangkang kerang",
+      "context": "Spit 9, kotak B28U18",
+      "context_is_archaeological": true,
+      "own_or_cited": "own",
+      "cited_from": null,
+      "page": 8,
+      "quote": "sampel cangkang kerang adalah 883±16 BP (Wk-53535) atau 660-310 BP (OxCal 95,4 %)"
+    }
+  ]
+}

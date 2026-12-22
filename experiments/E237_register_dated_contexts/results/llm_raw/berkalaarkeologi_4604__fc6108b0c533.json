@@ -1,0 +1,52 @@
+{
+  "dates": [
+    {
+      "site": "Entovera Site",
+      "country": "Indonesia",
+      "admin_location": "Besoa Valley, Poso Regency, Central Sulawesi",
+      "coordinates_as_stated": null,
+      "method": "C14",
+      "lab_code": null,
+      "age_value": "2170",
+      "age_error": null,
+      "age_unit": "BP",
+      "era": null,
+      "range_start": null,
+      "range_start_unit": null,
+      "range_end": null,
+      "range_end_unit": null,
+      "calibrated_range_as_stated": null,
+      "material": null,
+      "context": "inhabited since",
+      "context_is_archaeological": true,
+      "own_or_cited": "unclear",
+      "cited_from": null,
+      "page": 1,
+      "quote": "C-14dating shows thatoneofthesitesatBesoaValley,EntoveraSite,hasbeeninhabited since2170 BP."
+    },
+    {
+      "site": "Pokekea site",
+      "country": "Indonesia",
+      "admin_location": "Besoa Valley, Poso Regency, Central Sulawesi",
+      "coordinates_as_stated": null,
+      "method": "C14",
+      "lab_code": null,
+      "age_value": "2170",
+      "age_error": "120",
+      "age_unit": "BP",
+      "era": null,
+      "range_start": null,
+      "range_start_unit": null,
+      "range_end": null,
+      "range_end_unit": null,
+      "calibrated_range_as_stated": null,
+      "material": "charcoal",
+      "context": "spits 6-11, near urn burial and kalamba",
+      "context_is_archaeological": true,
+      "own_or_cited": "own",
+      "cited_from": null,
+      "page": 7,
+      "quote": "From thedating resultsofC-14 atPokekea site,charcoal was taken fromspits6-11,and itisnearurnburialandkalamba,andweobtainadate of 2170 ± 120 BP after calibrated"
+    }
+  ]
+}

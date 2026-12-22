@@ -13,6 +13,10 @@ Rules, fixed in DESIGN §3 before any extraction:
              age - 2*error >= 1750 BP (cal BP point age: age - 2*error > 1550). No error and no stated range: not
              counted, listed apart. Near the threshold (1450-1750 BP; 1350-1550 cal BP): "near", not counted.
   guard    = the quote occurs verbatim in the document text and the age (or, with no age, the range end) is in the quote.
+             Amendment A3 (README, 2026-12-22): "verbatim" is compared on letters and digits, because PDF text layers and OCR
+             lose spaces and the ± sign; column quote_match says which comparison passed (verbatim / letters_digits / no).
+             Pre-400 candidates whose quote fails even that go to candidates_unmatched.csv: the hand check looks at the PDF
+             page, and they enter the register only if the date is printed there.
   de-dup   = lab code upper-cased without spaces, hyphens and dots; without a lab code: site + age + error.
 """
 import csv, json, re, sys
@@ -33,6 +37,10 @@ UNITS_BP = {"bp", "cal bp", "years ago"}
 def ws(s):
     s = (s or "").replace("­", "").replace("-\n", "").replace("‑", "-")
     return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def an(s):
+    return re.sub(r"[\W_]+", "", (s or "").replace("­", "")).lower()
 
 
 def num(x, unit=""):
@@ -130,7 +138,7 @@ def classify(rec):
 
 def main():
     readable = {Path(r["file"]).stem for r in csv.DictReader((HERE / "results" / "text_log.csv").open(encoding="utf-8")) if r["readable"] == "1"}
-    texts = {}
+    texts, texts_an = {}, {}
     rows, unparsed = [], []
     for raw in sorted(RAW.glob("*.json")):
         stem, chunk = raw.stem.split("__")
@@ -144,12 +152,14 @@ def main():
             continue
         if stem not in texts:
             texts[stem] = ws(" ".join(json.loads((TXT_DIR / (stem + ".json")).read_text(encoding="utf-8"))["pages"]))
+            texts_an[stem] = an(texts[stem])
         text = texts[stem]
         for rec in data.get("dates", []) or []:
             quote = ws(rec.get("quote"))
             unit = str(rec.get("age_unit") or "")
             age = num(rec.get("age_value"), unit)
-            in_text = bool(quote) and quote in text
+            strict = bool(quote) and quote in text
+            in_text = strict or (len(an(quote)) >= 12 and an(quote) in texts_an[stem])
             if age is not None:
                 num_ok = digits_in(age, rec.get("age_value"), quote)
             else:
@@ -178,6 +188,7 @@ def main():
                 "calibrated_range_as_stated": rec.get("calibrated_range_as_stated"), "material": rec.get("material"),
                 "context": rec.get("context"), "archaeological": int(arch), "own_or_cited": rec.get("own_or_cited"),
                 "cited_from": rec.get("cited_from"), "page": rec.get("page"), "quote": (rec.get("quote") or "")[:300],
+                "quote_match": "verbatim" if strict else ("letters_digits" if in_text else "no"),
                 "quote_in_text": int(in_text), "number_in_quote": int(num_ok), "verified": int(in_text and num_ok),
                 "radiometric": radiometric, "pre400": pre, "reason": why,
                 "young_end_ce": None if young is None else round(young), "in_window_800bce_600ce": window,
@@ -234,7 +245,10 @@ def main():
     near.sort(key=lambda x: (-x["same_age"], -x["inserted_digit"], x["code_a"]))
 
     out = HERE / "results"
-    for name, data in (("e237_records.csv", rows), ("candidates_pre400.csv", cand), ("near_duplicate_codes.csv", near)):
+    unmatched = [r for r in rows if not r["verified"] and r["radiometric"] == "yes" and r["pre400"] == "yes"
+                 and r["archaeological"] and r["indonesia"] != "no"]
+    for name, data in (("e237_records.csv", rows), ("candidates_pre400.csv", cand), ("near_duplicate_codes.csv", near),
+                       ("candidates_unmatched.csv", unmatched)):
         with (out / name).open("w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(data[0]) if data else ["empty"])
             w.writeheader()
@@ -246,6 +260,8 @@ def main():
         "verified_radiometric": len(radio),
         "verified_radiometric_indonesia_or_unclear": sum(1 for r in radio if r["indonesia"] != "no"),
         "pre400_class_counts": {p: sum(1 for r in radio if r["pre400"] == p) for p in ("yes", "near", "no", "no_error")},
+        "quote_match": {m: sum(1 for r in rows if r["quote_match"] == m) for m in ("verbatim", "letters_digits", "no")},
+        "candidates_unmatched_for_hand_check": len(unmatched),
         "candidate_records": sum(r["candidate"] for r in rows), "candidate_distinct": len(cand),
         "candidate_distinct_with_own": sum(r["any_own"] for r in cand),
         "candidate_distinct_country_unclear": sum(1 for r in cand if r["indonesia"] == "unclear"),

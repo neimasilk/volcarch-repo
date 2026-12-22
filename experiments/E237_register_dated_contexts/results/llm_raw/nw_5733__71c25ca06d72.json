@@ -1,0 +1,28 @@
+{
+  "dates": [
+    {
+      "site": "Patih Muhur",
+      "country": "Indonesia",
+      "admin_location": null,
+      "coordinates_as_stated": null,
+      "method": "C14",
+      "lab_code": null,
+      "age_value": "640",
+      "age_error": "110",
+      "age_unit": "BP",
+      "era": null,
+      "range_start": "1200",
+      "range_start_unit": "AD",
+      "range_end": "1420",
+      "range_end_unit": "AD",
+      "calibrated_range_as_stated": "1200-1420 Masehi",
+      "material": "kayu galam",
+      "context": "kayu galam sebagai penahan kalang agar tidak bergeser",
+      "context_is_archaeological": true,
+      "own_or_cited": "own",
+      "cited_from": null,
+      "page": 8,
+      "quote": "Berdasarkan hasil analisis di laboratorium terhadap sampel kayu galam tersebut diketahui umurnya adalah sebagai berikut, 640 ± 110 B.P. (1950)."
+    }
+  ]
+}

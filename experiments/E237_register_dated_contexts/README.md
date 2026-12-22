@@ -159,6 +159,32 @@ dikutip di pendahuluan tanpa nama metode bisa terlewat; uji recall mengukurnya. 
 ± USD 4,4 di jam murah) hanya boleh ditambahkan sebagai amandemen **sebelum** pembacaan recall, bukan sesudah melihat hasilnya.
 Empat dokumen uji ini ditandai bila terpilih dalam sampel recall. Keluaran uji: `results/smoke_20261222/`.
 
+## Ekstraksi korpus dan penjaga kutipan (A3, 2026-12-22)
+
+**Ekstraksi selesai 22 Des, ± 12.33 WIB:** 1.284 potongan, semua terjawab utuh (0 terpotong, 0 rusak, 0 token berpikir);
+1.009 rekaman mentah. Biaya menurut tarif sibuk USD 1,33; dijalankan di jam murah, jadi kira-kira separuhnya.
+
+**Masalah.** Penjaga kutipan `04` membandingkan kutipan dengan teks sesudah merapikan spasi saja. Lapisan teks PDF dan OCR
+sering kehilangan spasi dan tanda ±, sehingga kutipan yang benar ikut gugur: 120 dari 1.009.
+
+**Uji** (`a3_guard_check.py`): dibandingkan pada huruf dan angka saja, berurutan, **87 dari 120 ada di teksnya**. Kontrol
+negatif: 0 dari 1.009 kutipan cocok dengan artikel lain yang diacak.
+
+**Amandemen, ditulis sesudah ekstraksi, sebelum pemeriksaan tangan dan sebelum sampel recall diundi:**
+- Penjaga memakai perbandingan huruf dan angka; kolom `quote_match` mencatat mana yang lolos. Syarat angka tetap.
+- Kandidat pra-400 yang masih gugur (14, umumnya baris tabel yang dirapikan model) dilihat di halaman PDF; hanya masuk bila
+  tanggalnya memang tercetak.
+- Arahnya menaikkan recall, jadi **recall dilaporkan menurut kedua penjaga** (lama dan A3).
+
+| Hitungan otomatis (belum hasil) | Penjaga lama | A3 |
+|---|---|---|
+| Rekaman gugur | 139 | 53 |
+| Radiometrik terverifikasi | 687 | 762 |
+| Kandidat pra-400 berbeda, Indonesia | 203 | 215 |
+
+**Pemeriksaan tangan** (`06_handcheck_packs.py`): 215 + 14 kandidat dibaca terhadap gambar halaman PDF oleh agen pembaca
+(Claude), dengan 12 rekaman pengecoh yang satu angkanya diubah, untuk mengukur ketelitian pembaca. Pengendali memeriksa ulang.
+
 ## Ekstraksi ditahan 30 Nov – 22 Des (riwayat)
 
 PI: "jangan jalankan deepseek sekarang, untuk pembacaan ntar kita pikirkan mana yg murah, pakai haiku atau pakai
