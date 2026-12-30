@@ -12517,3 +12517,11 @@ tidak ada dari Go Frendi.
   artikel, 148 baris uji kelengkapan, README, isian formulir. **Belum diterbitkan.** Pencocokan ulang semua baris dengan bacaan halaman menemukan satu
   salah pilih (Gua Selabe 4620 → 4520±290). Kelengkapan untuk tanggal pra-400 saja (0,75) disebut di samping 0,81. Kutipan dan koordinat tidak
   dirilis (hak cipta; L1 §8). Tertulis di README rilis: pemeriksaan halaman dilakukan model bahasa, belum oleh ahli.
+
+## 2026-12-30 (Rabu) — Manik Jatim: tanggal dolmen Mulyosari ditambahkan (I-153)  [line 05, dari sesi di Mac rumah]
+
+- PI menyetujui penambahan ini. Catatan `docs/research_notes/JATIM_BEADS_LEAD_2026_06_08.md` mendapat adendum: lima hasil penanggalan dari situs
+  dolmen Mulyosari (Kalibaru, Banyuwangi), tiga di antaranya sudah ada di E237 (R0288–R0290), dua baru dari Taniardi 2024 (SPAFA).
+- Kalibrasi ulang 1720 ± 30 dan 1730 ± 30 BP: peluang sebelum 400 M 0,80–0,86 (SHCal20) dan 0,94–0,96 (IntCal20).
+- Hubungan manik dengan tanggal baru setingkat kotak gali, belum setingkat lapisan; lapisannya juga bercampur. Laporan lapangan 2019 dan
+  2021 tidak ditemukan daring. H1b tetap parkir; register E237 tidak diubah.

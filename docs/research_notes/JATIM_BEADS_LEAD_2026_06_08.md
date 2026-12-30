@@ -101,6 +101,7 @@ Each item was checked at its source on 2026-10-15.
    - an excavated workshop;
    - a composition for any excavated bead from these graves;
    - a date tied to a bead-bearing grave in the 4th–7th century window. Krajan's ±240 is too wide to place it.
+     (Partly answered on 2026-12-30: see the Mulyosari addendum below.)
 
 ### What it means (calibrated)
 
@@ -123,3 +124,65 @@ Each item was checked at its source on 2026-10-15.
 - Find the Museum Batavia inventory number for the beads (*Notulen* of the Bataviaasch Genootschap 1921; Museum Nasional catalogue).
 - Read van Heekeren 1958:46 and Soejono 1984.
 - OCR the three scanned BRIN papers.
+
+---
+
+## Addendum 2026-12-30 — Mulyosari: dates from the same dolmen zone
+
+**Why:** the October list of what was "not found" included a date for a bead-bearing grave. The excavation team has published dates for
+the Mulyosari site (Malangsari plantation, Kalibaru, Banyuwangi), the same place Kasnowihardjo dug in 2016. Our E237 register already
+holds the 2019 dates (R0288–R0290); this note had not used them. Locations are given here only to kecamatan level because the
+dolmens are being looted.
+
+### What is published
+
+| Sample | Context as stated | Result as stated | Source |
+|---|---|---|---|
+| Pottery sherd / burned soil, Beta Analytic | Sector 1, box S1T2, spit 10 | 1720 ± 30 BP; 323–424 cal AD | Taniardi et al. 2021, p. 16 |
+| Charcoal, Beta Analytic | S1T2, spit 11 | 1730 ± 30 BP; 322–417 cal AD | same |
+| Charcoal, Beta Analytic | S1T2, spit 10 | 3390 ± 30 BP; 1697–1530 cal BC | same |
+| Not stated, University of Waikato | S1T2, "same depth and context" | "3rd century CE"; no BP value, no lab code | Taniardi 2024, p. 11 |
+| Charcoal, laboratory not stated | Sector 5, box S1B2, spit 12 (120 cm), inside a two-level dolmen (Lots 1 and 2) | "between the 3rd and 6th centuries CE"; no BP value, no lab code | Taniardi 2024, p. 12 |
+
+- Taniardi et al. 2021, *Berkala Arkeologi* 41(1):15–34, https://ejournal.brin.go.id/berkalaarkeologi/article/view/4220
+- Taniardi et al. 2022, *Purbawidya* 11(1):28–45, https://ejournal.brin.go.id/purbawidya/article/view/76 (repeats the Beta dates)
+- Taniardi 2024, SPAFA, https://doi.org/10.26721/spafa.p663o83rkr-1 (adds the 2021 season)
+- **Not read:** the two field reports behind them (Balai Arkeologi Yogyakarta, 2019 and 2021). A search on 2026-12-30 found no online copy.
+
+### Are the two fourth-century dates earlier than 400 CE?
+
+Probably yes. The printed ranges are only the largest part of each calibrated range. Recalibrated here from the published BP values:
+
+| Date | Curve | 95.4 % ranges (cal CE) | Probability before 400 CE |
+|---|---|---|---|
+| 1720 ± 30 | SHCal20 | 253–299, 323–423 | 0.80 |
+| 1720 ± 30 | IntCal20 | 251–294, 309–411 | 0.94 |
+| 1730 ± 30 | SHCal20 | 252–300, 321–417 | 0.86 |
+| 1730 ± 30 | IntCal20 | 248–298, 306–405 | 0.96 |
+
+This is the probability for the *sample*, not for the grave. Charcoal can be older than its use (old wood).
+
+### Are the beads tied to the dates?
+
+**At the level of the box, yes; at the level of the layer, not shown.**
+
+- Box S1T2 yielded both the dated samples and beads (2021, p. 16). The 2024 paper calls pottery and beads the material "accompanying the
+  dolmens" of Sector 1 and says most of the beads are glass.
+- No source gives the spit, number, type or composition of the beads.
+- The 2019 samples came from "the rock feature to the southeast of the dolmen", so from beside the grave, not from the chamber.
+- The Sector 5 date does come from inside a dolmen, but no beads are reported there.
+- Spit 10 also held charcoal some 1,700 years older, so the layer is mixed. The 2024 paper does not mention that result.
+- The 2024 paper is not consistent about the span: 3rd–6th century (abstract), 2nd–6th (conclusion).
+
+### What it changes
+
+- **Stronger:** dolmens, pottery and glass beads in far-eastern Java around the 3rd–6th century CE, with four of the five results in that window
+  from two sectors. This is earlier than the other dated megalithic sites of East Java (Krajan, Dawuhan, Pedaringan, Doplang).
+- **Not shown:** that these beads are Jatim beads, or that they were made there. I-153 stays as it is.
+- **H1b stays parked.** The site is a burial ground on old marine rock (Sukamade Formation) at the edge of Meru Betiri, not in the
+  volcanic interior, and the dolmens were built below ground, so the depth of 1.0–1.2 m is not a burial rate. Whether it counts as a
+  trigger is the PI's decision.
+- **Questions for the excavators:** lab codes and BP values for the Waikato and Sector 5 dates; the spit and type of the beads in S1T2; whether
+  any bead can be analysed.
+- **Garahan (1921) is still undated.** Van Heekeren (1958:46), as cited by Taniardi 2024, adds an earlier find from the same railway zone:
+  a dolmen with 72 beads reported by Hubenet in 1903.
