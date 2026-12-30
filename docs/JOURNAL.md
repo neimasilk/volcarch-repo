@@ -3725,7 +3725,7 @@ Key sources identified: KITLV/Leiden TBG (vols 1-86), Internet Archive (Krom, Ve
 - **TOP 10 cluster around Kelud volcano** (13.1 mm/yr sedimentation)
 - Pre-Hindu sites at 400 CE buried under **21+ meters** of tephra
 - 6-7 candi within 10km proves historical occupation
-- GPS coordinates generated: -7.9964, 112.2716 (Target #1)
+- GPS coordinates generated: -8.00, 112.27 (Target #1; dibulatkan 2026-12-30, L1 §8)
 - Recommended: GPR survey + deep soil coring (>2m)
 
 ### Running: E058 Kakawin NLP (background agent)
@@ -12525,3 +12525,10 @@ tidak ada dari Go Frendi.
 - Kalibrasi ulang 1720 ± 30 dan 1730 ± 30 BP: peluang sebelum 400 M 0,80–0,86 (SHCal20) dan 0,94–0,96 (IntCal20).
 - Hubungan manik dengan tanggal baru setingkat kotak gali, belum setingkat lapisan; lapisannya juga bercampur. Laporan lapangan 2019 dan
   2021 tidak ditemukan daring. H1b tetap parkir; register E237 tidak diubah.
+
+## 2026-12-30 (Rabu) — Surat-menyurat dan titik prediksi persis dipindah ke repo privat  [orbit, dari sesi di Mac rumah]
+
+- Keputusan PI. `docs/correspondence/` (35 berkas) dan titik prediksi E059, E167, E209 (5 berkas) dipindah ke `volcarch-privat`, dicocokkan
+  dengan hash git. Alasannya: privasi surat, dan L1 §8 (titik persis hanya untuk lembaga berwenang).
+- E080 dan E194 tetap di sini karena kisinya ± 2,2 km. Tabel di README E059 dibulatkan ke ± 1 km.
+- Riwayat git tidak ditulis ulang, jadi versi lama masih bisa dilihat. **Belum diputuskan:** 50 titik persis di E097.

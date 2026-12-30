@@ -69,7 +69,8 @@ for doing a line's work — enter the line for that.
   blind from raw data. Adopted 2026-06-08 after the P7/Antiquity rejection + E214 counter-evidence.
 - **F9:** do not count "N converging channels" as strength — the channels are correlated.
 - **F10:** do not cite `docs/drafts/manifesto.md` as evidence. It is a claim, not a source.
-- **Public-repo hygiene:** this repo is public. Never record portal links with personal tokens, passwords, or verbatim reviewer/editor text
+- **Public-repo hygiene:** this repo is public. Letters, the CV, proposals and exact predicted site points go to the private repo
+  `volcarch-privat` (same paths), never here; public predicted points are no finer than a 500 m grid (L1 §8). Never record portal links with personal tokens, passwords, or verbatim reviewer/editor text
   (paraphrase; keep the originals in the PI's mailbox). Journal decisions go to `docs/WORKSTATE.md`, the line `STATE.md`, `JOURNAL.md`
   and memory the same day; a revision follows the gates (G1, G14, G15, G16) and the PI writes the prose.
 
@@ -155,7 +156,7 @@ volcarch-repo/
 │   ├── IDEA_REGISTRY.md · TRIGGER_MAP.md · COMPANION_REPOS.md
 │   ├── HANDOFF_<latest>.md ← current handoff only
 │   ├── archive/            ← superseded handoffs, WORKSTATE/STATE snapshots, L2/L3/EVAL (`superseded/`)
-│   ├── correspondence/ · research_notes/ · bibliography/ · funding/ · HKI/ · drafts/
+│   ├── correspondence/ (pointer only; letters are in the private repo `volcarch-privat`) · research_notes/ · bibliography/ · funding/ · HKI/ · drafts/
 ├── experiments/ENNN_*/     ← flat, global, SHARED across lines (2.2 GB)
 ├── papers/PNN_*/           ← manuscripts, canonical (383 MB)
 ├── data/{raw,processed}/   ← SHARED (7.9 GB). raw/ is never modified.

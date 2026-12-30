@@ -1,6 +1,7 @@
 # Companion Repositories
 
-**Current state (2026-10-01): there are no companion repositories.** Every evidence channel lives in
+**Current state (2026-12-30): one private companion, `volcarch-privat`.** It holds the letters, the CV, the PhD proposals and the exact
+predicted points of E059, E167 and E209, at the same paths as they had here. It holds no evidence channel: every channel lives in
 this repo. This file is kept as the record of the one time a channel was split out, and why it came
 back.
 

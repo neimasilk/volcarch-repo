@@ -19,14 +19,14 @@ ALL top 10 targets cluster around **Gunung Kelud** (East Java):
 - **6-7 candi within 10 km** (proven historical occupation)
 - Kabupaten pre-Hindu ratio: 18-50% (moderate Indianization = important area)
 
-### GPS Coordinates for Survey:
+### Approximate locations (rounded to about 1 km on 2026-12-30; L1 §8, site protection)
 | Rank | Lat | Lon | Dist(km) | Candi | Kab |
 |------|-----|-----|----------|-------|-----|
-| 1 | -7.9964 | 112.2716 | 8 | 6 | Kab. Blitar |
-| 2 | -7.9340 | 112.2352 | 8 | 6 | Kota Blitar |
-| 3 | -8.0510 | 112.2398 | 15 | 7 | Kab. Blitar |
-| 4 | -7.9881 | 112.2135 | 12 | 6 | Kota Blitar |
-| 5 | -7.9964 | 112.3444 | 8 | 4 | Kab. Blitar |
+| 1 | -8.00 | 112.27 | 8 | 6 | Kab. Blitar |
+| 2 | -7.93 | 112.24 | 8 | 6 | Kota Blitar |
+| 3 | -8.05 | 112.24 | 15 | 7 | Kab. Blitar |
+| 4 | -7.99 | 112.21 | 12 | 6 | Kota Blitar |
+| 5 | -8.00 | 112.34 | 8 | 4 | Kab. Blitar |
 
 ### Recommended Protocol:
 1. GPR survey at 500 MHz (2-3m penetration)
